@@ -1,7 +1,22 @@
 {
- "updated": "2026-11-27T19:14:10+00:00",
- "updatedLabel": "11/28 03:14",
+ "updated": "2026-11-28T19:16:00+00:00",
+ "updatedLabel": "11/29 03:16",
  "days": [
+  {
+   "date": "2026-11-29",
+   "label": "2026年11月29日（週日）",
+   "short": "11/29 週日",
+   "episodeCount": 6,
+   "shows": [
+    "Bloomberg Surveillance",
+    "Prof G Markets",
+    "20VC",
+    "Latent Space",
+    "Dwarkesh Podcast",
+    "Masters in Business"
+   ],
+   "file": "data/2026-11-29.json"
+  },
   {
    "date": "2026-11-28",
    "label": "2026年11月28日（週六）",
@@ -1754,5 +1769,5 @@
    ]
   }
  ],
- "count": 120
+ "count": 121
 }
