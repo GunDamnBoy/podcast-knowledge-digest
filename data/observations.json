@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "觀察點只收「可驗證的預測或檢驗點」。**免責聲明、來源標註、管線自檢、純敘述性總結一律不收**——2026-08-10 回填種子時未過濾，08-11 六條改判裡有四條在處理這類雜訊。新增前先問：這句話三個月後有可能被證明是錯的嗎？不能就不要收。",
  "items": [
   {
@@ -759,12 +759,12 @@
    "id": "obs-2026-08-25-3",
    "date": "2026-08-25",
    "due": "2026-11-25",
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": "",
+   "status": "無法驗證",
+   "verdict": "到期後兩輪各試不同來源仍取不到檢驗口徑：12-01 讀 247wallst（11-03 Alphabet 歐元債與 Oracle 100 億美元發行，只有對公債利差與票息）與 thenextweb（08-07 Alphabet）；12-02 讀 Bloomberg Government 的 Meta 發債報導（2026-04-30，開帳前）。缺的是 AI／資料中心發行人新券溢價（bp）與其次級利差相對同評等投資級指數的變化；口述與標題層級的方向訊號（利差擴大、借款量大）不據以判應驗。",
+   "verdictDate": "2026-12-02",
    "text": "AI 相關發行人的負自由現金流會反映在新發行利差上。Anne Walsh 說市場已意識到資料中心與 AI 交易的發行人目前自由現金流為負，而她要「付得多很多」才會進場，並以 1990 年代末光纖建置與金融海嘯前的發債潮類比。檢驗方式：比較 2026-08-25 之後超大規模雲端業者與資料中心相關的新發行投資等級債，其發行時的新券溢價與次級市場利差相對同評等指數的走勢，擴大記應驗、持平或收斂記落空（到期 2026-11-25）。",
-   "reviewNote": "2026-09-20 回訪（本條首次回訪）：未做外部新券利差查證（裁判是新發行溢價與次級市場利差相對同評等指數的走勢，需要初級市場資料，本輪無此來源）。今日 Odd Lots 的 Gene Sykes 提供了一個**對本條前提的結構性反駁**，值得在到期時一併判讀：他把這一輪與 2000–2001 年創投出資的光纖過剩對比，指出這次的出資者是自由現金流數千億美元的大型科技平台，稱之為「不可思議的翻轉」。若成立，Anne Walsh 講的「負自由現金流」主要發生在專營資料中心的發行人（CoreWeave、Oracle 那一類）而非平台本身，**利差擴大的訊號會集中在發行人層級而非整個類別**，到期時不宜拿類別平均來判。同集 Sykes 也承認「會不會蓋太多，我們就是不知道」。維持觀察中，due 2026-11-25。\n2026-10-22 回訪：讀 10-22 Compound 引述 Yardeni，CoreWeave、Oracle 等「較可疑借款人」信用利差擴大，方向符合 claim；但 claim 的檢驗口徑是投資等級新券溢價，今日素材沒有新券發行數據，未到期（2026-11-25），維持觀察中。\n2026-11-11 回訪：今日 Bloomberg Surveillance（CPI 那集）Barclays 來賓估明年超大規模業者發債量至少放大 1.5 倍、表外融資讓總供給看不清；First Citizens 固收策略刻意避開這類發行人；Bloomberg 電視版 Bill Dudley 亦指 AI 融資移往表外。方向與本條前提一致，但仍無新券溢價或相對同評等利差的數據，未到期（11-25），維持觀察中。\n2026-11-13 回訪：讀 11-13 期 The Market Huddle，Veritas 的 Scilipoti 點名 Meta 把約 450 億美元的 Hyperion 放在表外、輝達替資料中心租約與營收作保並給 12 個月付款期，與本條「負自由現金流」前提一致，但談的是會計與表外負債，不是新券溢價或相對同評等利差。仍無檢驗口徑的數據，未到期（11-25），維持觀察中。\n2026-11-19 回訪：讀 11-19 期 Bloomberg「Nvidia and the AI Trade」，MassMutual 的 Kelly Kowalski 稱超大規模業者已轉為負自由現金流須外部融資，投資級內高品質與邊緣 AI 發行人利差已拉開 140 個基點、預期緩步走寬；同日 Apollo 的 Jim Zelter（Bloomberg TV）只做三到五年頂層融資。方向與本條一致，但仍是相對同業利差的口述，非新券溢價對同評等指數的數據。未到期（11-25），維持觀察中。\n2026-11-25 回訪：到期日當天。讀本日 The Market Huddle：Kevin Muir 引 Apollo 的 Mark Rowan 稱市值四、六百億美元的公司以約 16% 利率借錢，BCA 的 Noah Weisberger 回應利差擴大一部分反映借款量太大、比較接近利率問題而非信用問題，Jason Glazer 說股票客戶也開始查 CDS。方向與本條前提一致，但仍是口述，非新券溢價相對同評等指數的數據；本輪未取得初級市場資料。維持觀察中，寬限期（至 2026-12-02）內若仍無檢驗口徑數據應考慮判無法驗證。\n2026-12-01 回訪：逾期 6 天（寬限期至 2026-12-02）。到期後第一個外部來源：WebSearch「hyperscaler bond new issue concession November 2026」，讀 247wallst（2026-11-03：11-02 Alphabet 歐元債 70 億、對德債 71.1–166.8bp；Oracle 100 億美元、對美債 240–335bp、票息 7.000%–8.650%）、thenextweb（2026-08-07：Alphabet 250 億美元、最長券對美債利差由 1.55 收至 1.3 個百分點、殖利率高於自身流通券）、investing.com（2025-11-19，開帳前，不計）。三篇都只有對公債利差與發行規模，沒有新券溢價（bp）也沒有相對同評等指數的次級利差變化，檢驗口徑仍未取得。維持觀察中；明日（逾期 7 天、寬限期最後一天）須再試一個不同來源（例如 247wallst 11-04／11-05 的 Meta 發債報導或 IFR），仍取不到即依第 5 步判無法驗證，否則 12-03 閘門 FAIL。",
-   "lastReviewed": "2026-12-01"
+   "reviewNote": "2026-09-20 回訪（本條首次回訪）：未做外部新券利差查證（裁判是新發行溢價與次級市場利差相對同評等指數的走勢，需要初級市場資料，本輪無此來源）。今日 Odd Lots 的 Gene Sykes 提供了一個**對本條前提的結構性反駁**，值得在到期時一併判讀：他把這一輪與 2000–2001 年創投出資的光纖過剩對比，指出這次的出資者是自由現金流數千億美元的大型科技平台，稱之為「不可思議的翻轉」。若成立，Anne Walsh 講的「負自由現金流」主要發生在專營資料中心的發行人（CoreWeave、Oracle 那一類）而非平台本身，**利差擴大的訊號會集中在發行人層級而非整個類別**，到期時不宜拿類別平均來判。同集 Sykes 也承認「會不會蓋太多，我們就是不知道」。維持觀察中，due 2026-11-25。\n2026-10-22 回訪：讀 10-22 Compound 引述 Yardeni，CoreWeave、Oracle 等「較可疑借款人」信用利差擴大，方向符合 claim；但 claim 的檢驗口徑是投資等級新券溢價，今日素材沒有新券發行數據，未到期（2026-11-25），維持觀察中。\n2026-11-11 回訪：今日 Bloomberg Surveillance（CPI 那集）Barclays 來賓估明年超大規模業者發債量至少放大 1.5 倍、表外融資讓總供給看不清；First Citizens 固收策略刻意避開這類發行人；Bloomberg 電視版 Bill Dudley 亦指 AI 融資移往表外。方向與本條前提一致，但仍無新券溢價或相對同評等利差的數據，未到期（11-25），維持觀察中。\n2026-11-13 回訪：讀 11-13 期 The Market Huddle，Veritas 的 Scilipoti 點名 Meta 把約 450 億美元的 Hyperion 放在表外、輝達替資料中心租約與營收作保並給 12 個月付款期，與本條「負自由現金流」前提一致，但談的是會計與表外負債，不是新券溢價或相對同評等利差。仍無檢驗口徑的數據，未到期（11-25），維持觀察中。\n2026-11-19 回訪：讀 11-19 期 Bloomberg「Nvidia and the AI Trade」，MassMutual 的 Kelly Kowalski 稱超大規模業者已轉為負自由現金流須外部融資，投資級內高品質與邊緣 AI 發行人利差已拉開 140 個基點、預期緩步走寬；同日 Apollo 的 Jim Zelter（Bloomberg TV）只做三到五年頂層融資。方向與本條一致，但仍是相對同業利差的口述，非新券溢價對同評等指數的數據。未到期（11-25），維持觀察中。\n2026-11-25 回訪：到期日當天。讀本日 The Market Huddle：Kevin Muir 引 Apollo 的 Mark Rowan 稱市值四、六百億美元的公司以約 16% 利率借錢，BCA 的 Noah Weisberger 回應利差擴大一部分反映借款量太大、比較接近利率問題而非信用問題，Jason Glazer 說股票客戶也開始查 CDS。方向與本條前提一致，但仍是口述，非新券溢價相對同評等指數的數據；本輪未取得初級市場資料。維持觀察中，寬限期（至 2026-12-02）內若仍無檢驗口徑數據應考慮判無法驗證。\n2026-12-01 回訪：逾期 6 天（寬限期至 2026-12-02）。到期後第一個外部來源：WebSearch「hyperscaler bond new issue concession November 2026」，讀 247wallst（2026-11-03：11-02 Alphabet 歐元債 70 億、對德債 71.1–166.8bp；Oracle 100 億美元、對美債 240–335bp、票息 7.000%–8.650%）、thenextweb（2026-08-07：Alphabet 250 億美元、最長券對美債利差由 1.55 收至 1.3 個百分點、殖利率高於自身流通券）、investing.com（2025-11-19，開帳前，不計）。三篇都只有對公債利差與發行規模，沒有新券溢價（bp）也沒有相對同評等指數的次級利差變化，檢驗口徑仍未取得。維持觀察中；明日（逾期 7 天、寬限期最後一天）須再試一個不同來源（例如 247wallst 11-04／11-05 的 Meta 發債報導或 IFR），仍取不到即依第 5 步判無法驗證，否則 12-03 閘門 FAIL。\n2026-12-02 回訪：逾期 7 天（寬限期最後一天）。到期後第二個不同來源：WebSearch「Meta bond sale new issue concession basis points November 2026」，WebFetch 讀 Bloomberg Government（news.bgov.com）〈Meta Sells $25 Billion of Debt as Investor Worry, Fatigue Builds〉——日期 2026-04-30（開帳前，不計），只說六檔多數風險溢價高於 Meta 10 月那一筆、全文付費牆截斷，沒有新券溢價（bp）也沒有相對同評等指數的次級利差。檢驗口徑仍未取得，依 DIGEST-PROMPT 第 5 步四條件判無法驗證。",
+   "lastReviewed": "2026-12-02"
   },
   {
    "id": "obs-2026-08-26-1",
@@ -781,12 +781,12 @@
    "id": "obs-2026-08-26-2",
    "date": "2026-08-26",
    "due": "2026-11-26",
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": "",
+   "status": "落空",
+   "verdict": "同一來源同一定義的 CY2026 年增率由 09-04 期的 31.5% 升至 11-06／11-13 期的 33.3%（CY2025 基期已固定），代表檢驗區間內 bottom-up EPS 淨上修約 1.4%，與「年度進行中不會往上調」相反。限制：起點為 09-04 期（約 08-31 資料）而非 08-26、終點為 11-13 期而非 11-26，以成長率推估 EPS 而非直接讀金額；兩端 Q4 EPS 與未來 12 個月 EPS 同期也上修，方向一致。",
+   "verdictDate": "2026-12-02",
    "text": "2026 年 S&P 500 全年 EPS 共識在年度進行中不會被往上調。DataTrek 共同創辦人 Nick Colas 在 The Compound and Friends 說今年指數漲幅百分之百來自盈餘上修、估值毫無貢獻，並附了一句機制性斷言：「分析師從來不會在年度進行中把數字往上調。」這兩句互相依賴——若共識在年中被上調，第二句直接落空，第一句的立論基礎也跟著鬆動。檢驗方式：以 2026-08-26 當日的 2026 全年 S&P 500 自下而上 EPS 共識為基準，比對 2026-11-26 的同一數字，持平或下修記應驗，淨上修記落空（到期 2026-11-26）。",
-   "reviewNote": "2026-09-21 回訪：查 2026 全年 S&P 500 自下而上 EPS 共識。找到 FactSet 系列的 2026 年 EPS 估計 309.22 美元（2025 年 12 月口徑），以及一則 2026 年 4 月「Barclays 與 FactSet 把 2026 年 EPS 成長預估上調至 16%」的報導——若屬實，Colas 那句「分析師從來不會在年度進行中把數字往上調」已經落空。但本條的檢驗方式錨在 2026-08-26 當日的共識值，而我取不到那個基準值，也無法確認那則四月報導的口徑與 FactSet 官方一致，所以不足以改判。維持觀察中，下次回訪要直接取 FactSet Earnings Insight 的週報數列比對 08-26 與當期值。\n2026-11-15 回訪：WebSearch「FactSet Earnings Insight November 2026 CY2026 S&P 500 EPS estimate」只得到標題層級結果（FactSet 稱分析師連續第三季上調季度 EPS 預估、11-06 財報季更新），方向對本條不利，但那是季度預估而非 2026 全年自下而上共識，也仍無 2026-08-26 基準值，未讀 PDF 內文。未到期（11-26），維持觀察中；到期時須取 08-26 前後與 11-26 前後兩期 Earnings Insight 的 CY2026 EPS 比對。\n2026-11-26 回訪（到期日當天）：web-fetch 讀 FactSet Earnings Insight 2026-09-04 期 PDF，原文「From June 30 through August 31, the CY 2026 bottom-up EPS estimate increased by 6.1% (to $361.38 from $340.49)」——這是年中上修的實例，但窗口在開帳日 08-26 之前、不是本條的檢驗區間；同時讀 11-13 期 PDF，CY2026 EPS 金額所在的 33–34 頁是圖片、文字未取得，只有 Q4 EPS 自 9-30 起上修 1.1%（93.49→94.49）。08-26 基準約可用 08-31 的 361.38 近似，但 11-26 當期值未取得。維持觀察中；寬限期（至 2026-12-03）內須取 11-20 或 11-26 期 Earnings Insight 的 CY2026 bottom-up EPS 與 361.38 比較。\n2026-11-27 回訪：逾期 1 天（寬限期至 2026-12-03）。WebSearch 找 FactSet Earnings Insight 11-20 期未見（最新為 11-13 期）；WebFetch 讀 EarningsInsight_111326.pdf 正文，CY2026 只寫「earnings growth of 33.3%」、bottom-up EPS 金額仍只在 33–34 頁圖片內，未取得；正文另寫 Q4 EPS 自 9-30 起上修 1.1%（93.49→94.49）、未來 12 個月 EPS 上修 3.3%，屬上修方向的旁證但非檢驗口徑。維持觀察中；須取 11-20 或 11-26 期的 CY2026 bottom-up EPS 與 08-31 的 361.38 近似基準比較。",
-   "lastReviewed": "2026-11-27"
+   "reviewNote": "2026-09-21 回訪：查 2026 全年 S&P 500 自下而上 EPS 共識。找到 FactSet 系列的 2026 年 EPS 估計 309.22 美元（2025 年 12 月口徑），以及一則 2026 年 4 月「Barclays 與 FactSet 把 2026 年 EPS 成長預估上調至 16%」的報導——若屬實，Colas 那句「分析師從來不會在年度進行中把數字往上調」已經落空。但本條的檢驗方式錨在 2026-08-26 當日的共識值，而我取不到那個基準值，也無法確認那則四月報導的口徑與 FactSet 官方一致，所以不足以改判。維持觀察中，下次回訪要直接取 FactSet Earnings Insight 的週報數列比對 08-26 與當期值。\n2026-11-15 回訪：WebSearch「FactSet Earnings Insight November 2026 CY2026 S&P 500 EPS estimate」只得到標題層級結果（FactSet 稱分析師連續第三季上調季度 EPS 預估、11-06 財報季更新），方向對本條不利，但那是季度預估而非 2026 全年自下而上共識，也仍無 2026-08-26 基準值，未讀 PDF 內文。未到期（11-26），維持觀察中；到期時須取 08-26 前後與 11-26 前後兩期 Earnings Insight 的 CY2026 EPS 比對。\n2026-11-26 回訪（到期日當天）：web-fetch 讀 FactSet Earnings Insight 2026-09-04 期 PDF，原文「From June 30 through August 31, the CY 2026 bottom-up EPS estimate increased by 6.1% (to $361.38 from $340.49)」——這是年中上修的實例，但窗口在開帳日 08-26 之前、不是本條的檢驗區間；同時讀 11-13 期 PDF，CY2026 EPS 金額所在的 33–34 頁是圖片、文字未取得，只有 Q4 EPS 自 9-30 起上修 1.1%（93.49→94.49）。08-26 基準約可用 08-31 的 361.38 近似，但 11-26 當期值未取得。維持觀察中；寬限期（至 2026-12-03）內須取 11-20 或 11-26 期 Earnings Insight 的 CY2026 bottom-up EPS 與 361.38 比較。\n2026-11-27 回訪：逾期 1 天（寬限期至 2026-12-03）。WebSearch 找 FactSet Earnings Insight 11-20 期未見（最新為 11-13 期）；WebFetch 讀 EarningsInsight_111326.pdf 正文，CY2026 只寫「earnings growth of 33.3%」、bottom-up EPS 金額仍只在 33–34 頁圖片內，未取得；正文另寫 Q4 EPS 自 9-30 起上修 1.1%（93.49→94.49）、未來 12 個月 EPS 上修 3.3%，屬上修方向的旁證但非檢驗口徑。維持觀察中；須取 11-20 或 11-26 期的 CY2026 bottom-up EPS 與 08-31 的 361.38 近似基準比較。\n2026-12-02 回訪：逾期 6 天。WebFetch 讀 FactSet Earnings Insight 2026-09-04 期 PDF，原文「For CY 2026, analysts are predicting (year-over-year) earnings growth of 31.5%」；WebFetch 讀 insight.factset.com 的 2026-11-06 earnings season update，原文「For CY 2026, analysts are predicting (year-over-year) earnings growth of 33.3%」（11-13 期 PDF 同為 33.3%，見 11-27 回訪）。CY2025 基期屆時已全部公布，年增率上升 1.8 個百分點即 CY2026 bottom-up EPS 約上修 1.4%。另讀 insight.factset.com〈Are industry analysts overestimating S&P 500 EPS for 2026〉，為 2025-12-05 舊文，不計。判落空。",
+   "lastReviewed": "2026-12-02"
   },
   {
    "id": "obs-2026-08-26-3",
@@ -3139,6 +3139,22 @@
    "source": "Bloomberg Surveillance｜Global Stocks Rise as AI Trade Extends Comeback, Huang’s Nvidia Comeback Tour",
    "status": "觀察中",
    "text": "Blue Ocean Technologies 的 Brian Hindman（Bloomberg Surveillance）說 12 月 6 日起 Nasdaq、紐約證交所等五家交易所加入夜間交易後，夜盤占美股合併成交量會在約六個月內從約 2% 升到 3% 到 4%，且是多來自亞太投資人的新增量、不會蠶食日盤。本條 claim：2027 年 6 月前，夜間時段（美東晚間 8 點至清晨 4 點）成交量占美股合併成交量達 3% 以上。檢驗方式：查交易所、Blue Ocean 或主要媒體在 2027-06-01 前公布的夜間交易占合併成交量比重；≥ 3% 記應驗，2.5% 至未滿 3% 記部分應驗，未滿 2.5% 記落空；查無此口徑的公開數字記無法驗證。（到期 2027-06-01）"
+  },
+  {
+   "id": "obs-20261202-1",
+   "date": "2026-12-02",
+   "due": "2027-03-02",
+   "source": "Prof G Markets｜Nvidia Is About To Clean House — Is Jensen Huang Safe?",
+   "status": "觀察中",
+   "text": "Semafor 的 Rohan Goswami（Prof G Markets）報導輝達正考慮增設席次或撤換董事、幾乎重組整個董事會；接近董事會的人事後對其他媒體表示沒有大規模改組計畫。本條 claim：2027-03-02 前，輝達至少有兩席董事異動（現任董事離任或宣布不尋求連任，或新任董事加入，合計）。檢驗方式：查 NVIDIA 於 2026-12-01 至 2027-03-02 期間的 8-K（Item 5.02）與公司新聞稿；董事異動合計 ≥ 2 席記應驗，恰 1 席記部分應驗，0 席記落空。（到期 2027-03-02）"
+  },
+  {
+   "id": "obs-20261202-2",
+   "date": "2026-12-02",
+   "due": "2027-03-31",
+   "source": "Prof G Markets｜Nvidia Is About To Clean House — Is Jensen Huang Safe?",
+   "status": "觀察中",
+   "text": "Flexport 執行長 Ryan Petersen（Prof G Markets）說，最高法院推翻 IEEPA 關稅後，政府改用 301 條款對 14 個貿易夥伴提議新關稅，意見聽證在 1 月 25 日，實施可能落在 2 月或 3 月。本條 claim：2027-03-31 前，美國貿易代表署依這一輪 301 案對 14 國中至少一國課徵的新關稅已正式生效。檢驗方式：查 USTR 公告與 Federal Register；至少一國的新增 301 關稅在 2027-03-31 前生效記應驗，已公告最終措施但生效日晚於 2027-03-31 記部分應驗，至 2027-03-31 仍未公告最終措施（或案件被撤回、遭法院禁制）記落空。（到期 2027-03-31）"
   }
  ]
 }
