@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T19:12:09+00:00",
- "updatedLabel": "12/2 03:12",
+ "updated": "2026-12-02T19:15:19+00:00",
+ "updatedLabel": "12/3 03:15",
  "days": [
+  {
+   "date": "2026-12-03",
+   "label": "2026年12月3日（週四）",
+   "short": "12/3 週四",
+   "episodeCount": 9,
+   "shows": [
+    "Bloomberg Surveillance",
+    "Unhedged (FT)",
+    "The Compound and Friends",
+    "Prof G Markets",
+    "Latent Space",
+    "In Good Company",
+    "Exchanges at Goldman Sachs"
+   ],
+   "file": "data/2026-12-03.json"
+  },
   {
    "date": "2026-12-02",
    "label": "2026年12月2日（週三）",
@@ -1804,5 +1820,5 @@
    ]
   }
  ],
- "count": 124
+ "count": 125
 }
