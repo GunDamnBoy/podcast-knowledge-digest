@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T00:32:18+00:00",
- "updatedLabel": "12/5 08:32",
+ "updated": "2026-12-05T19:12:21+00:00",
+ "updatedLabel": "12/6 03:12",
  "days": [
+  {
+   "date": "2026-12-06",
+   "label": "2026年12月6日（週日）",
+   "short": "12/6 週日",
+   "episodeCount": 9,
+   "shows": [
+    "All-In Podcast",
+    "Bloomberg Surveillance",
+    "Money Stuff: The Podcast",
+    "Prof G Markets",
+    "20VC",
+    "Latent Space",
+    "Masters in Business"
+   ],
+   "file": "data/2026-12-06.json"
+  },
   {
    "date": "2026-12-05",
    "label": "2026年12月5日（週六）",
@@ -1858,5 +1874,5 @@
    ]
   }
  ],
- "count": 127
+ "count": 128
 }
