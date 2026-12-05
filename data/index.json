@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-05T00:32:11+00:00",
+ "updated": "2026-12-05T00:32:18+00:00",
  "updatedLabel": "12/5 08:32",
  "days": [
+  {
+   "date": "2026-12-05",
+   "label": "2026年12月5日（週六）",
+   "short": "12/5 週六",
+   "episodeCount": 13,
+   "shows": [
+    "MacroVoices",
+    "Bloomberg Surveillance",
+    "Unhedged (FT)",
+    "The Compound and Friends",
+    "Odd Lots",
+    "Prof G Markets",
+    "Latent Space",
+    "In Good Company",
+    "Masters in Business",
+    "Exchanges at Goldman Sachs",
+    "Hard Fork"
+   ],
+   "file": "data/2026-12-05.json"
+  },
   {
    "date": "2026-12-04",
    "label": "2026年12月4日（週五）",
@@ -1838,5 +1858,5 @@
    ]
   }
  ],
- "count": 126
+ "count": 127
 }
