@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "note": "觀察點只收「可驗證的預測或檢驗點」。**免責聲明、來源標註、管線自檢、純敘述性總結一律不收**——2026-08-10 回填種子時未過濾，08-11 六條改判裡有四條在處理這類雜訊。新增前先問：這句話三個月後有可能被證明是錯的嗎？不能就不要收。",
  "items": [
   {
@@ -770,12 +770,12 @@
    "id": "obs-2026-08-26-1",
    "date": "2026-08-26",
    "due": "2026-11-26",
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": "",
+   "status": "無法驗證",
+   "verdict": "檢驗所需的分母（2026-08-26 至 11-26 同期全球新增 AI 資料中心容量）沒有公開數字。到期後試過三個不同來源：12-03 Epoch AI（只有 2025 年底的存量份額）、12-04 Data Center Frontier（只有兩家個別容量）與 BNEF（只有 2025-09 在建存量），都沒有同期新增。缺的是全球新增容量這個值，所以無法照檢驗方式計算份額。逾期已超過第 5 步四條件的時間窗，本判決由使用者在 2026-12-05 互動對話中要求處置後下的。",
+   "verdictDate": "2026-12-05",
    "text": "OpenAI 與 Anthropic 取得的新增算力份額會從今年約三成升到明年四到五成。SemiAnalysis 創辦人 Dylan Patel 在 Dwarkesh Podcast 主張兩家實驗室到 2028 年底將控制全世界多數可用的 FLOPs，支撐的機制是每 MW 營收——算力基礎成本約每 MW 一千萬至一千五百萬美元，Anthropic 目前已做到約五千萬，他預估 2027 年底可達七至八千萬，因此有能力把算力價格抬高、擠出其他買家。檢驗方式：以兩家公司公開揭露的資料中心承諾容量（GW 或 MW）與年化營收，計算 2026-08-26 至 2026-11-26 期間新宣布容量佔同期全球新增 AI 資料中心容量的比重，若明顯往四成以上移動記應驗，若停在三成上下或下降記落空（到期 2026-11-26）。",
-   "lastReviewed": "2026-12-03",
-   "reviewNote": "（2026-10-17 由 verdict 欄原文移入；回訪日期以內文為準，未寫日期者不明；早於下方各行）（尚未改判，2026-09-15 回訪）本條要求以兩家公開揭露的資料中心承諾容量（GW/MW）與年化營收計算新增容量佔比，本輪未查到 2026-08-26 以後任何一家的新容量承諾公告，該數字仍取不到。今日 Odd Lots 訪問 OpenAI 總裁 Greg Brockman，他稱算力配置是 OpenAI 最難的問題、並透露 GPT-5.5 發布前靠排序砍 rate limit 撐過去——這與 Patel「兩家有能力把算力價格抬高、擠出其他買家」的機制方向相容，**但屬於內部配置吃緊的證詞，不是容量份額的量測**，依保守判定不據以改判。維持觀察中。\n2026-09-20 回訪：未做外部容量查證（裁判是兩家公司公開揭露的承諾容量佔同期全球新增之比重，本輪無此來源）。今日 20VC 的 Thomas Sohmers 給了一個**相鄰但不同的指標**，特意記下以免到期時被誤用：他說前四大模型公司目前吃掉 **80% 到 85% 的 token**，而地端最多佔 5%。**token 份額不等於算力份額**——前者是需求側的使用量分布、含四家（不只 OpenAI 與 Anthropic），後者是供給側的新增容量承諾，兩者不可互相代入。他同時提出的機制與 Patel 方向一致：地端小模型會主動高頻呼叫雲端大模型，放大而非取代雲端用量，這對 Patel 的「有能力把算力價格抬高、擠出其他買家」是支持而非反對。維持觀察中，due 2026-11-26。\n2026-11-13 回訪：讀 11-13 期 Prof G Markets，Ramp 的 Kharazian 稱 SpaceX AI 晶片多到能租給 Anthropic，並預期兩強之爭會擴大成納入 SpaceX AI 與 Meta 的四強之爭——這是 Anthropic 向第三方取得算力的旁證，也是「其他買家」並未被擠出的反向訊號；仍無兩家新宣布容量佔全球新增比重的數字。未到期（11-26），維持觀察中。\n2026-11-22 回訪：讀 11-22 期 20VC（Kush Bavaria，Ornn）：他說選 OpenAI 而非 Anthropic 的理由是「算力更多」、台積電產能用錢買不快，並稱 neo-cloud 大量租給 neo-lab——屬兩強搶算力的定性旁證，仍無兩家新宣布容量佔同期全球新增容量比重的數字；同日 All-In 稱輝達收緊新雲融資，與「其他買家被擠出」方向一致但非量測。到期 11-26 未到，維持觀察中。\n2026-12-03 回訪：逾期 7 天（寬限期最後一天；明天 12-04 起 podcast.ledger_no_overdue 會 FAIL）。WebSearch「OpenAI Anthropic share of global AI data center capacity gigawatts November 2026」，WebFetch 讀 Epoch AI〈Frontier labs don’t use most AI compute (yet)〉：日期 2026-05-20，給的是 2025 年底存量份額（兩家合計約 15–20%），不是 08-26 至 11-26 新宣布容量佔同期全球新增的比重；搜尋結果另有 fourweekmba 等二手標題（「2027 年買下全球三成新增算力」），未採用。檢驗數字仍未取得。這是到期後第一輪外部查證，不符合「到期後兩輪各試不同來源」的條件，不能改判無法驗證，維持觀察中。"
+   "lastReviewed": "2026-12-05",
+   "reviewNote": "（2026-10-17 由 verdict 欄原文移入；回訪日期以內文為準，未寫日期者不明；早於下方各行）（尚未改判，2026-09-15 回訪）本條要求以兩家公開揭露的資料中心承諾容量（GW/MW）與年化營收計算新增容量佔比，本輪未查到 2026-08-26 以後任何一家的新容量承諾公告，該數字仍取不到。今日 Odd Lots 訪問 OpenAI 總裁 Greg Brockman，他稱算力配置是 OpenAI 最難的問題、並透露 GPT-5.5 發布前靠排序砍 rate limit 撐過去——這與 Patel「兩家有能力把算力價格抬高、擠出其他買家」的機制方向相容，**但屬於內部配置吃緊的證詞，不是容量份額的量測**，依保守判定不據以改判。維持觀察中。\n2026-09-20 回訪：未做外部容量查證（裁判是兩家公司公開揭露的承諾容量佔同期全球新增之比重，本輪無此來源）。今日 20VC 的 Thomas Sohmers 給了一個**相鄰但不同的指標**，特意記下以免到期時被誤用：他說前四大模型公司目前吃掉 **80% 到 85% 的 token**，而地端最多佔 5%。**token 份額不等於算力份額**——前者是需求側的使用量分布、含四家（不只 OpenAI 與 Anthropic），後者是供給側的新增容量承諾，兩者不可互相代入。他同時提出的機制與 Patel 方向一致：地端小模型會主動高頻呼叫雲端大模型，放大而非取代雲端用量，這對 Patel 的「有能力把算力價格抬高、擠出其他買家」是支持而非反對。維持觀察中，due 2026-11-26。\n2026-11-13 回訪：讀 11-13 期 Prof G Markets，Ramp 的 Kharazian 稱 SpaceX AI 晶片多到能租給 Anthropic，並預期兩強之爭會擴大成納入 SpaceX AI 與 Meta 的四強之爭——這是 Anthropic 向第三方取得算力的旁證，也是「其他買家」並未被擠出的反向訊號；仍無兩家新宣布容量佔全球新增比重的數字。未到期（11-26），維持觀察中。\n2026-11-22 回訪：讀 11-22 期 20VC（Kush Bavaria，Ornn）：他說選 OpenAI 而非 Anthropic 的理由是「算力更多」、台積電產能用錢買不快，並稱 neo-cloud 大量租給 neo-lab——屬兩強搶算力的定性旁證，仍無兩家新宣布容量佔同期全球新增容量比重的數字；同日 All-In 稱輝達收緊新雲融資，與「其他買家被擠出」方向一致但非量測。到期 11-26 未到，維持觀察中。\n2026-12-03 回訪：逾期 7 天（寬限期最後一天；明天 12-04 起 podcast.ledger_no_overdue 會 FAIL）。WebSearch「OpenAI Anthropic share of global AI data center capacity gigawatts November 2026」，WebFetch 讀 Epoch AI〈Frontier labs don’t use most AI compute (yet)〉：日期 2026-05-20，給的是 2025 年底存量份額（兩家合計約 15–20%），不是 08-26 至 11-26 新宣布容量佔同期全球新增的比重；搜尋結果另有 fourweekmba 等二手標題（「2027 年買下全球三成新增算力」），未採用。檢驗數字仍未取得。這是到期後第一輪外部查證，不符合「到期後兩輪各試不同來源」的條件，不能改判無法驗證，維持觀察中。\n2026-12-04 回訪：逾期 8 天（已超過 7 天寬限期，podcast.ledger_no_overdue 本日 FAIL）。到期後第二輪、換不同來源：WebFetch Data Center Frontier 2026-09-25〈Anthropic, OpenAI Keep Expanding the AI Data Center Map〉——列出 Anthropic 期間內的個別容量（Nscale Monarch 約 460 MW、TeraWulf 401 MW、Lambda/Hut 8 約 350 MW、Zerra 2.16 GW）與 OpenAI 的 Firmus（無容量數字），但沒有全球同期新增容量；WebFetch BNEF〈AI data center build advances at full speed〉——只有 2025-09 底在建 23.1 GW 的存量數字，沒有 2026 年 8–11 月的全球新增。檢驗所需的分母（同期全球新增 AI 資料中心容量）仍未取得。依 DIGEST-PROMPT 第 5 步「查不到結算數值」四條件，第（三）條（今天−due 為 6 或 7 天）已不成立，不能改判無法驗證，維持觀察中，需人處置。\n2026-12-05 回訪：逾期 9 天。本輪未再找到新來源（08-26 至 11-26 同期全球新增 AI 資料中心容量這個分母，仍沒有公開數字）。依第 5 步四條件，第（三）條已不成立，不能改判無法驗證；也沒有數值可以照檢驗方式判，所以維持觀察中。這一條讓 podcast.ledger_no_overdue 持續 FAIL，12-04 與 12-05 兩期的發布都被擋住，需要人在互動對話裡處置。\n2026-12-05 互動對話回訪：使用者回報網站兩天未更新、要求修正；本條是擋住 12-04 與 12-05 兩期發布的唯一一條。依上述三個來源都取不到分母，改判無法驗證（第 5 步四條件的時間窗已過，由使用者要求處置）。"
   },
   {
    "id": "obs-2026-08-26-2",
@@ -812,12 +812,12 @@
    "id": "obs-2026-08-27-2",
    "date": "2026-08-27",
    "due": "2026-11-27",
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": "",
+   "status": "應驗",
+   "verdict": "三項檢驗中兩項取得、方向一致：Nvidia 財報後 24 個目標價中位數 222.50 美元，低於 8-27 基準的共識 305 美元（淨下修）；費半 8-27→11-27 約 −19%（起點為由 9 月 SOXX 約 +11% 推估），S&P 500 同期 −5.6%，相對落後約 14 個百分點、未回補；前瞻本益比亦低於 S&P 500。依檢驗方式記應驗（循環降級）。註：期間內有黃仁勳離職又回任的治理事件干擾，目標價中位數取自二手彙整而非賣方共識資料庫。",
+   "verdictDate": "2026-12-04",
    "text": "Nvidia 的低倍數是循環評價降級，不是籌碼造成的錯價。The Compound and Friends 的 Josh Brown 主張投資大眾已在承認半導體終究是循環行業（股價約 212 美元、約 16 倍前瞻獲利，遠低於三年前的 30 至 40 倍），並直說共識目標價 305 美元距現價近 50%、意味著不會有調升目標價來救場的空間；Bloomberg Surveillance 8/26 那集給的版本是預估本益比約 18.8 倍、低於 S&P 500 也低於賀喜。同一組價格的另一種讀法是錯價——Bloomberg 8/25 指出共同基金為追績效歸因把換手率拉到偏高、資金流向能源與醫療保健、費半跌破 100 日均線、光通訊在沒有明確消息下遭到重創。兩條路徑互斥。檢驗方式：以 2026-08-27 為基準日，於 2026-11-27 比對三個數字——（一）Nvidia 賣方共識目標價中位數是淨下修還是淨上修；（二）Nvidia 前瞻本益比是否仍低於 S&P 500 前瞻本益比；（三）費城半導體指數相對 S&P 500 的相對報酬。目標價淨下修且相對報酬未回補，記應驗（循環降級）；目標價未下修而股價回補且前瞻本益比擴張，記落空（錯價修復）（到期 2026-11-27）。",
-   "reviewNote": "2026-10-21 回訪：以 WebSearch 查 Nvidia 賣方共識目標價現值，只得到 SEO 轉載頁與個別券商調整（JPMorgan、TipRanks 文），沒有可信的共識中位數可與 08-27 基準比對；旁證：10-21 版 Prof G Markets 的 John Murray 稱輝達遠期本益比不到 15 倍（低於 08-27 的約 16 倍），方向偏「倍數未擴張」，但三個檢驗數字都未取得。維持觀察中（due 2026-11-27）。\n2026-11-13 回訪：讀 11-13 期素材——Bloomberg 11-12 主集稱輝達董事會撤換黃仁勳、股價盤前跌逾一成，Rana 與 Mortenson 談讓價與毛利率壓力；Bloomberg 電視版 Emanuel 稱科技類股自 2010 年來首度以低於標普 500 的估值交易。方向偏「倍數未擴張」，但撤換事件使 11-27 的比對混入個股治理衝擊；三個檢驗數字（共識目標價中位數、前瞻本益比對比、費半相對報酬）仍未取得，未到期（11-27），維持觀察中，到期時須註明事件干擾。\n2026-11-14 回訪：讀 11-14 期素材——The Compound and Friends 的 Josh Brown 稱輝達十天重挫 23%、遠期本益比約 10 倍；Unhedged 稱股價從 240 跌到 160 美元；Bloomberg 主集 Dan Ives 給暫代格局合理價 225 美元（較 08-27 的共識目標價 305 低）。方向偏「倍數下降、目標價下修」，但黃仁勳離職屬個股治理事件，會讓 11-27 的比對混入非循環因素；三個檢驗數字仍未以可信資料取得，未到期，維持觀察中，到期時須註明事件干擾。\n2026-11-17 回訪：讀 11-17 期素材——Bloomberg Surveillance 稱輝達預估本益比約 11 倍（必需消費股 24 倍），Prof G Markets 稱前瞻本益比約 10 倍、低於寶僑與可口可樂；前瞻本益比低於 S&P 500 這一項方向明確，但共識目標價中位數與費半相對報酬仍未以可信資料取得，且黃仁勳離職屬治理事件干擾。未到期（11-27），維持觀察中。\n2026-11-28 回訪：逾期 1 天（寬限期至 2026-12-04）。讀本日 Prof G Markets（Patrick Boyle）：黃仁勳回任後輝達反彈約三成，兩人讀成市場在定價政治豁免、而非循環評價調整；Boyle 另指約一半銷售流向亞洲、出口管制是盈餘風險。仍未取得共識目標價中位數、前瞻本益比可信值與費半相對報酬三個檢驗數字，且治理事件干擾更重。維持觀察中。\n2026-12-03 回訪：逾期 6 天（寬限期至 12-04）。WebSearch「Nvidia consensus price target median analysts November 2026」，WebFetch 讀 fourweekmba 整理的 CNBC／Wall St Engine 11-18 財報後目標價彙整：24 個財報後目標價中位數 222.50 美元（7 家有前值者 5 降 2 升），低於 08-27 基準的共識 305 美元，第（一）項指向淨下修；第（二）項本日 Prof G（Mowry）稱半導體約 13 倍、低於 S&P 500 的 17 倍，Compound 稱輝達約 8 倍，方向明確；第（三）項費半相對 S&P 500 的報酬仍未取得。二手彙整、非賣方共識資料庫，且黃仁勳事件干擾，保守維持觀察中；明天是寬限期最後一天，需取得費半與 S&P 500 自 08-27 起的報酬後判。",
-   "lastReviewed": "2026-12-03"
+   "reviewNote": "2026-10-21 回訪：以 WebSearch 查 Nvidia 賣方共識目標價現值，只得到 SEO 轉載頁與個別券商調整（JPMorgan、TipRanks 文），沒有可信的共識中位數可與 08-27 基準比對；旁證：10-21 版 Prof G Markets 的 John Murray 稱輝達遠期本益比不到 15 倍（低於 08-27 的約 16 倍），方向偏「倍數未擴張」，但三個檢驗數字都未取得。維持觀察中（due 2026-11-27）。\n2026-11-13 回訪：讀 11-13 期素材——Bloomberg 11-12 主集稱輝達董事會撤換黃仁勳、股價盤前跌逾一成，Rana 與 Mortenson 談讓價與毛利率壓力；Bloomberg 電視版 Emanuel 稱科技類股自 2010 年來首度以低於標普 500 的估值交易。方向偏「倍數未擴張」，但撤換事件使 11-27 的比對混入個股治理衝擊；三個檢驗數字（共識目標價中位數、前瞻本益比對比、費半相對報酬）仍未取得，未到期（11-27），維持觀察中，到期時須註明事件干擾。\n2026-11-14 回訪：讀 11-14 期素材——The Compound and Friends 的 Josh Brown 稱輝達十天重挫 23%、遠期本益比約 10 倍；Unhedged 稱股價從 240 跌到 160 美元；Bloomberg 主集 Dan Ives 給暫代格局合理價 225 美元（較 08-27 的共識目標價 305 低）。方向偏「倍數下降、目標價下修」，但黃仁勳離職屬個股治理事件，會讓 11-27 的比對混入非循環因素；三個檢驗數字仍未以可信資料取得，未到期，維持觀察中，到期時須註明事件干擾。\n2026-11-17 回訪：讀 11-17 期素材——Bloomberg Surveillance 稱輝達預估本益比約 11 倍（必需消費股 24 倍），Prof G Markets 稱前瞻本益比約 10 倍、低於寶僑與可口可樂；前瞻本益比低於 S&P 500 這一項方向明確，但共識目標價中位數與費半相對報酬仍未以可信資料取得，且黃仁勳離職屬治理事件干擾。未到期（11-27），維持觀察中。\n2026-11-28 回訪：逾期 1 天（寬限期至 2026-12-04）。讀本日 Prof G Markets（Patrick Boyle）：黃仁勳回任後輝達反彈約三成，兩人讀成市場在定價政治豁免、而非循環評價調整；Boyle 另指約一半銷售流向亞洲、出口管制是盈餘風險。仍未取得共識目標價中位數、前瞻本益比可信值與費半相對報酬三個檢驗數字，且治理事件干擾更重。維持觀察中。\n2026-12-03 回訪：逾期 6 天（寬限期至 12-04）。WebSearch「Nvidia consensus price target median analysts November 2026」，WebFetch 讀 fourweekmba 整理的 CNBC／Wall St Engine 11-18 財報後目標價彙整：24 個財報後目標價中位數 222.50 美元（7 家有前值者 5 降 2 升），低於 08-27 基準的共識 305 美元，第（一）項指向淨下修；第（二）項本日 Prof G（Mowry）稱半導體約 13 倍、低於 S&P 500 的 17 倍，Compound 稱輝達約 8 倍，方向明確；第（三）項費半相對 S&P 500 的報酬仍未取得。二手彙整、非賣方共識資料庫，且黃仁勳事件干擾，保守維持觀察中；明天是寬限期最後一天，需取得費半與 S&P 500 自 08-27 起的報酬後判。\n2026-12-04 回訪：逾期 7 天（寬限期最後一天）。補第（三）項：WebFetch La Nación（AP）8-27 收盤稿，S&P 500 收 7,730.99；WebFetch Webull 轉載 247wallst 11-28 稿，11-27 收 7,297.49（−5.6%）。WebFetch 247wallst 12-01〈Chip Stocks Just Fell More Than 10% for a Second Straight Month〉：SOX 9-30 收 12,628.62、10 月 −15.36%、11 月 −11.70%、11-30 收 9,438.71（當日 +2.74%，推得 11-27 約 9,187）；Webull 轉載的 SOXX 9 月約 +11%（S&P Global MI），推得 8-27 的 SOX 約 11,400（推估值，非實值）。8-27→11-27 費半約 −19%，相對 S&P 500 落後約 14 個百分點；要翻轉結論需 SOX 9 月漲逾三成，不成立。連同 12-03 已取得的第（一）項（財報後 24 個目標價中位數 222.50 美元，低於 305 美元基準）與第（二）項（前瞻本益比低於大盤），依檢驗方式改判應驗。",
+   "lastReviewed": "2026-12-04"
   },
   {
    "id": "obs-2026-08-27-3",
@@ -856,12 +856,12 @@
    "id": "obs-2026-08-28-3",
    "date": "2026-08-28",
    "due": "2026-11-28",
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": "",
+   "status": "無法驗證",
+   "verdict": "到期日 2026-11-28 的開放權重模型佔總 token 份額取不到。到期後兩輪各試了不同來源：12-04 用 WebFetch 讀 OpenRouter rankings 頁，Open/Closed 圖的數值不在文字層；12-05 用 WebSearch 加 WebFetch 讀 OpenRouter 官方〈October 2026 data recap〉，只給 10 月逐週的「付費 token」份額（9/28 當週 52%，約兩週後回到 70% 以上），11 月 recap 頁取回失敗。缺的數值是 11-28 時點的開放權重總 token 份額；最近一筆官方數字在時點與口徑上都不符，所以不拿它判應驗。",
+   "verdictDate": "2026-12-05",
    "text": "開放權重模型在公開路由統計上的 token 份額會延續上升趨勢，支持「前沿模型是 AI 版 fat L1」這個論述。今天有兩集在沒有共同來賓的情況下各自獨立提出同一個類比：Forward Guidance 與 20VC 都把前沿模型比為 2021 年加密圈的 fat L1——當年創投把一堆 L1 用數十億美元估值推上市，最後手續費被商品化到零，真正賺錢的是建在上面的應用。20VC 引用 Vercel 的資料指開放權重使用率已達 68% 且仍在上升，並提出一道二選一：你不可能既在前沿模型上收誇張毛利、又同時贏得採用率；Forward Guidance 則指出中國模型的 token 使用量相對美國的比率今年以來近乎垂直上升。檢驗方式：於 2026-11-28 取 OpenRouter 公開的模型使用排行（或當時同等的公開路由統計），計算開放權重模型佔總 token 使用量的份額，與本日引用的 68% 比較；若 ≥68% 記應驗；若 ≤55% 記落空；介於 55% 至 68% 之間記部分應驗；若該統計於到期日已不再公開、或無法還原開放權重與封閉權重的分類，記無法驗證（到期 2026-11-28）。",
-   "reviewNote": "2026-10-31 回訪：WebSearch 查 OpenRouter 開放權重 token 份額，只找到第三方轉述（中國開放權重模型約佔美國路由 46% 等），未取得 OpenRouter 官方的開放／封閉權重總份額；今日 Prof G（Josh Brown）提到企業改用開放權重壓成本，屬定性說法。到期日未到，維持觀察中（due 2026-11-28）。",
-   "lastReviewed": "2026-10-31"
+   "reviewNote": "2026-10-31 回訪：WebSearch 查 OpenRouter 開放權重 token 份額，只找到第三方轉述（中國開放權重模型約佔美國路由 46% 等），未取得 OpenRouter 官方的開放／封閉權重總份額；今日 Prof G（Josh Brown）提到企業改用開放權重壓成本，屬定性說法。到期日未到，維持觀察中（due 2026-11-28）。\n2026-12-04 回訪：逾期 6 天。WebFetch OpenRouter 官方 rankings 頁（資料至 2026-12-02）：頁面有「Open / Closed」逐週 token 份額圖，但數值不在文字層、取不到百分比；前十大模型 token 量（DeepSeek V4.1 Flash 1017 110T 居首）未標開放／封閉權重，無法還原總份額。與 10-31 的第三方轉述是不同來源（本輪是到期後第一輪外部查證）。維持觀察中。\n2026-12-05 回訪：逾期 7 天（寬限期最後一天）。WebSearch「OpenRouter open-weight models share of tokens November 2026」→ WebFetch openrouter.ai〈October 2026 data recap〉：只有付費 token 中開放權重的逐週份額，9/28 當週跌到 52%，約兩週後回升到 70% 以上（口徑是 10 月、付費 token，不是 11-28 的總 token）；WebFetch openrouter.ai/ko/data/november-2026 回 client_error。依第 5 步四條件改判無法驗證。",
+   "lastReviewed": "2026-12-05"
   },
   {
    "id": "obs-2026-08-29-1",
@@ -882,8 +882,8 @@
    "verdict": "",
    "verdictDate": "",
    "text": "股債相關性在未來三個月會轉為正值，這是 TS Lombard 的 Freya Beamish 主張「10 年期 4.70% 尚未反映新的總經體制」那條論證鏈的第二環。她的鏈條是：荷莫茲海峽、關稅這類負面供給衝擊削弱債券對股票的避險能力，使股債相關性轉正，因此期限溢酬應該更高，而現在的長端還沒把這件事計價進去；她同時指出財政政策的順週期性比財政部的流動性干預更值得追蹤，後者只有暫時效果。這條之所以值得單獨收，是因為它可以在殖利率本身不動的情況下先被判定——若相關性仍為負，即使長端上行，她給的理由也是錯的。檢驗方式：於 2026-11-29 計算 SPX 日報酬與 10 年期美債價格日報酬在本觀察開帳日之後全部交易日的皮爾森相關係數，若 ≥ +0.10 記應驗；若 ≤ −0.10 記落空；介於兩者之間記部分應驗；若任一序列在到期日無法取得記無法驗證。（到期 2026-11-29）",
-   "reviewNote": "2026-09-26 回訪：首次回訪。查了今日各集可得的方向性證據：本條前提中的長端上行已發生（十年期從開帳時 4.70% 升到約 5.10%–5.22%，MacroVoices、Unhedged、Forward Guidance 三集各自引用），但本條裁判是 SPX 與 10 年期美債價格日報酬的相關係數，需要完整日序列計算，本輪沒有算，逐字稿也不提供。另記一個方向訊號：Unhedged 的 Armstrong 與 42 Macro 的 Dale 皆認為股市尚未受長端拖累，若屬實則股跌債跌的正相關尚未全面成形。無法判定，維持觀察中（due 2026-11-29）。\n2026-11-15 回訪：讀 11-15 期 Bloomberg Surveillance 電視版，Priya Misra 指輝達風波沒有把資金推進公債，因為市場擔心聯準會落後曲線、一次升 50 個基點——股跌而債未漲，方向上偏向股債相關轉正；但本條裁判是日報酬相關係數，本輪未取得日序列、未計算。未到期（11-29），維持觀察中。\n2026-11-29 回訪：到期日當天。本條裁判是 08-29 起 SPX 與 10 年期美債價格日報酬的皮爾森相關係數，需要完整日序列；本輪未取得日序列、未計算，今日六集也沒有股債相關性的數值。寬限期至 12-06。下一輪起請以 FRED 的 SP500 與 DGS10 表格頁（fred.stlouisfed.org/data/<序列代號>）各取日序列試算；連兩輪取不到即依第 5 步判無法驗證。維持觀察中。",
-   "lastReviewed": "2026-11-29"
+   "reviewNote": "2026-09-26 回訪：首次回訪。查了今日各集可得的方向性證據：本條前提中的長端上行已發生（十年期從開帳時 4.70% 升到約 5.10%–5.22%，MacroVoices、Unhedged、Forward Guidance 三集各自引用），但本條裁判是 SPX 與 10 年期美債價格日報酬的相關係數，需要完整日序列計算，本輪沒有算，逐字稿也不提供。另記一個方向訊號：Unhedged 的 Armstrong 與 42 Macro 的 Dale 皆認為股市尚未受長端拖累，若屬實則股跌債跌的正相關尚未全面成形。無法判定，維持觀察中（due 2026-11-29）。\n2026-11-15 回訪：讀 11-15 期 Bloomberg Surveillance 電視版，Priya Misra 指輝達風波沒有把資金推進公債，因為市場擔心聯準會落後曲線、一次升 50 個基點——股跌而債未漲，方向上偏向股債相關轉正；但本條裁判是日報酬相關係數，本輪未取得日序列、未計算。未到期（11-29），維持觀察中。\n2026-11-29 回訪：到期日當天。本條裁判是 08-29 起 SPX 與 10 年期美債價格日報酬的皮爾森相關係數，需要完整日序列；本輪未取得日序列、未計算，今日六集也沒有股債相關性的數值。寬限期至 12-06。下一輪起請以 FRED 的 SP500 與 DGS10 表格頁（fred.stlouisfed.org/data/<序列代號>）各取日序列試算；連兩輪取不到即依第 5 步判無法驗證。維持觀察中。\n2026-12-05 回訪：逾期 6 天，是到期後第一輪外部查證。WebFetch fred.stlouisfed.org/data/SP500 與 /data/DGS10，兩頁表格在取回時都被截斷（SP500 只到 2022-08、DGS10 只到 1967-12），2026-08-29 以後的日序列取不到，相關係數沒有算。明天逾期 7 天，是寬限期最後一天；請換一個不同來源（其他提供 SPX 與 10 年期殖利率日序列的公開頁面）再試一次，仍取不到就依四條件判無法驗證。維持觀察中。",
+   "lastReviewed": "2026-12-05"
   },
   {
    "id": "obs-2026-08-29-3",
@@ -893,8 +893,8 @@
    "verdict": "",
    "verdictDate": "",
    "text": "Ed Zitron 在 The Compound and Friends 列出的五個 AI 融資面先行指標，三個月內至少會有一個發生。他明確列的五項是：CoreWeave 借不到錢（該公司今年已三度發債，最近一次利率超過 9%）、超大規模業者公開下修先前給出的資本支出指引、指標型 AI 新創破產（他點名 Nvidia 正考慮以 300 億美元估值投資的 perplexity）、大型 AI 相關 IPO 破發、以及 Oracle 遭信評機構降評——他自己認為 Oracle 降評是其中最可能發生的一項。這組指標的價值在於它不要求先對「AI 到底有沒有用」有結論，全部落在融資面而非估值面；而它同時可以打臉他，因為他自陳 2024 年的判斷就錯在時間表。檢驗方式：於 2026-11-29 逐項查核上述五項在本觀察開帳後是否發生（降評以三大信評機構任一之公開評等動作為準；下修 capex 以財報或法說中對前次指引的向下修正為準；破產以正式聲請為準；破發以掛牌後首個交易日收盤低於承銷價為準），發生兩項以上記應驗；發生一項記部分應驗；一項都沒有記落空。（到期 2026-11-29）",
-   "lastReviewed": "2026-11-29",
-   "reviewNote": "（2026-10-17 由 verdict 欄原文移入；回訪日期以內文為準，未寫日期者不明；早於下方各行）（尚未改判，2026-09-15 回訪）外部查證：S&P Global Ratings 已於 2026 年 7 月把 Oracle 長期發行人評等由 BBB 調降至 BBB-（短期 A-2→A-3，展望穩定），並點名 OpenAI 為關鍵信用風險；Moody's 目前僅為負向展望、未有降評動作。**但該次降評發生在本條開帳（2026-08-29）之前，不落在 08-29 至 11-29 的檢驗窗口內**，因此不構成 Zitron 五項指標中「Oracle 遭信評機構降評」的兌現。另四項（CoreWeave 借不到錢、超大規模業者公開下修資本支出指引、指標型 AI 新創破產、大型 AI 相關 IPO 破發）本輪未查到窗口內事件。今日 Prof G Markets 談到 AI 資本支出已從自由現金流轉向債市，機制方向與 Zitron 一致，但不屬他所列的五項之一，不計入。維持觀察中。\n2026-11-08 回訪：對照 11-08 版各集，五項指標都還沒有明確發生。Prof G Markets 稱 CoreWeave 殖利率一個月內飆到 15%，但仍有在發債，不算「借不到錢」。Bloomberg Surveillance 週末版提到微軟縮減向 Oracle 租用算力，但沒有提到降評或資本支出指引下修。只是節目口述，未另做外部查證。到期日 2026-11-29 未到，維持觀察中，到期時要逐項查。\n2026-11-14 回訪：對照 11-14 版各集。Anthropic IPO 已啟動（Money Stuff：每股 70–78 美元、下週定價），尚未掛牌，「大型 AI IPO 破發」這一項要等掛牌後首日收盤才能判；Bloomberg 電視版稱 CoreWeave 債券在股市反彈時紋風不動，但未提到借不到錢；各集未提到超大規模業者下修資本支出指引或指標型 AI 新創聲請破產。另以 WebSearch 再確認 Oracle 的 S&P 降評（BBB-）發生在 2026-07-09，在開帳前、不計入。五項仍無明確發生（節目口述未另查證），維持觀察中，到期 11-29 逐項查核，屆時 Anthropic 首日收盤對承銷價是關鍵一項。\n2026-11-17 回訪：讀 11-17 期四集：Anthropic 尚未掛牌（Prof G 稱週四掛牌），「大型 AI IPO 破發」仍待首日收盤；四集未提到 CoreWeave 借不到錢、超大規模業者下修資本支出指引（Bloomberg 的 Ed Ludlow 反稱賣方未下修）或指標型 AI 新創聲請破產。五項仍無明確發生，未到期（11-29），維持觀察中。\n2026-11-18 回訪：讀 11-18 期六集：Bloomberg TV 的 Bob Michele 稱輝達換帥後由其兜底的 neocloud 證券化會放緩、超大規模業者無擔保債仍有買盤；Bloomberg 主集 Ed Ludlow 稱獲利預估未下修；Prof G 稱 CoreWeave、Nebius 已提高預付款。五項（CoreWeave 借不到錢、超大規模業者下修資本支出指引、指標型 AI 新創破產、大型 AI IPO 破發、Oracle 降評）仍無一明確發生（節目口述、未另查證），Anthropic 首日收盤待 11-19 後確認。未到期（11-29），維持觀察中。\n2026-11-24 回訪：讀 11-24 期五集。Anthropic 已掛牌，Prof G Markets 稱股價一天內把漲幅吐回承銷價附近（11-22 期 Bloomberg 稱第二天最低只比 83 美元承銷價高 2 美元）——「首個交易日收盤低於承銷價」需查首日收盤，節目口述指向未破發；Ed Elson 預期 CoreWeave、Nebius、Iren 會違約或破產，屬預測、非已發生；Bloomberg 兩集稱雲端巨頭 2027、2028 年資本支出假設不變，未見下修指引。五項仍無一明確發生（節目口述、未另查證）。未到期（11-29），維持觀察中，到期時逐項查核，Anthropic 首日收盤對承銷價要取實值。\n2026-11-26 回訪：WebSearch「Anthropic IPO first day closing price vs $83」：多家報導（fourweekmba、valueaddvc、archyde、kaohooninternational）稱首日 11-19 收在 97.17 美元、較 83 美元承銷價高約 17%（Constellation 標題另寫 87.17、Forbes AU 標題寫 145，口徑不一，但全部高於 83）——依本條「掛牌後首個交易日收盤低於承銷價」的定義，「大型 AI IPO 破發」這一項**不成立**；11-26 期 Prof G Markets〈Anthropic’s IPO Is Already Underwater〉與 Compound 說的是上市第四天跌破承銷價，不符本條定義，不計。其餘四項本日各集仍無明確發生（Noble 稱 Oracle、CoreWeave CDS 走弱，非降評或借不到錢）。未到期（11-29），維持觀察中。\n2026-11-28 回訪：讀本日 Prof G Markets〈Why Anthropic’s IPO Is A Warning For OpenAI〉與 The Compound and Friends：Anthropic 跌破 83 美元承銷價屬上市數日後，仍不符本條「首個交易日收盤低於承銷價」的定義（11-26 回訪已查首日收盤高於 83）；Compound 提到 CoreWeave 跌破 IPO 價，但其 IPO 早於開帳日、非本條所指的新 IPO 破發。其餘四項（CoreWeave 借不到錢、超大規模業者下修資本支出指引、指標型 AI 新創破產、Oracle 降評）本日各集無明確發生。到期 11-29 未到，維持觀察中。\n2026-11-29 回訪：到期日當天。WebSearch「Oracle downgrade Moody's OR Fitch November 2026」→ WebFetch computing.co.uk（2026-07-20）與 thenextweb（2026-07-16）兩篇皆指 S&P 於 2026-07-09 降至 BBB-，在開帳前、不計；newsquawk 標題為 Moody's 確認 Baa2、展望負向（非降評）。WebSearch「AI startup files for bankruptcy November 2026 OR hyperscaler cuts capex guidance 2026」只得評論與 CoreWeave 股價／債務壓力的標題，無指標型 AI 新創正式聲請破產、無超大規模業者正式下修前次資本支出指引的報導；Anthropic 首日收盤高於 83 美元（11-26 回訪）。五項目前皆未見發生，方向指向落空，但「CoreWeave 借不到錢」與「下修指引」仍只有標題層級訊號。寬限期至 12-06，維持觀察中，下一輪以財報／法說原文逐項確認後判。"
+   "lastReviewed": "2026-12-05",
+   "reviewNote": "（2026-10-17 由 verdict 欄原文移入；回訪日期以內文為準，未寫日期者不明；早於下方各行）（尚未改判，2026-09-15 回訪）外部查證：S&P Global Ratings 已於 2026 年 7 月把 Oracle 長期發行人評等由 BBB 調降至 BBB-（短期 A-2→A-3，展望穩定），並點名 OpenAI 為關鍵信用風險；Moody's 目前僅為負向展望、未有降評動作。**但該次降評發生在本條開帳（2026-08-29）之前，不落在 08-29 至 11-29 的檢驗窗口內**，因此不構成 Zitron 五項指標中「Oracle 遭信評機構降評」的兌現。另四項（CoreWeave 借不到錢、超大規模業者公開下修資本支出指引、指標型 AI 新創破產、大型 AI 相關 IPO 破發）本輪未查到窗口內事件。今日 Prof G Markets 談到 AI 資本支出已從自由現金流轉向債市，機制方向與 Zitron 一致，但不屬他所列的五項之一，不計入。維持觀察中。\n2026-11-08 回訪：對照 11-08 版各集，五項指標都還沒有明確發生。Prof G Markets 稱 CoreWeave 殖利率一個月內飆到 15%，但仍有在發債，不算「借不到錢」。Bloomberg Surveillance 週末版提到微軟縮減向 Oracle 租用算力，但沒有提到降評或資本支出指引下修。只是節目口述，未另做外部查證。到期日 2026-11-29 未到，維持觀察中，到期時要逐項查。\n2026-11-14 回訪：對照 11-14 版各集。Anthropic IPO 已啟動（Money Stuff：每股 70–78 美元、下週定價），尚未掛牌，「大型 AI IPO 破發」這一項要等掛牌後首日收盤才能判；Bloomberg 電視版稱 CoreWeave 債券在股市反彈時紋風不動，但未提到借不到錢；各集未提到超大規模業者下修資本支出指引或指標型 AI 新創聲請破產。另以 WebSearch 再確認 Oracle 的 S&P 降評（BBB-）發生在 2026-07-09，在開帳前、不計入。五項仍無明確發生（節目口述未另查證），維持觀察中，到期 11-29 逐項查核，屆時 Anthropic 首日收盤對承銷價是關鍵一項。\n2026-11-17 回訪：讀 11-17 期四集：Anthropic 尚未掛牌（Prof G 稱週四掛牌），「大型 AI IPO 破發」仍待首日收盤；四集未提到 CoreWeave 借不到錢、超大規模業者下修資本支出指引（Bloomberg 的 Ed Ludlow 反稱賣方未下修）或指標型 AI 新創聲請破產。五項仍無明確發生，未到期（11-29），維持觀察中。\n2026-11-18 回訪：讀 11-18 期六集：Bloomberg TV 的 Bob Michele 稱輝達換帥後由其兜底的 neocloud 證券化會放緩、超大規模業者無擔保債仍有買盤；Bloomberg 主集 Ed Ludlow 稱獲利預估未下修；Prof G 稱 CoreWeave、Nebius 已提高預付款。五項（CoreWeave 借不到錢、超大規模業者下修資本支出指引、指標型 AI 新創破產、大型 AI IPO 破發、Oracle 降評）仍無一明確發生（節目口述、未另查證），Anthropic 首日收盤待 11-19 後確認。未到期（11-29），維持觀察中。\n2026-11-24 回訪：讀 11-24 期五集。Anthropic 已掛牌，Prof G Markets 稱股價一天內把漲幅吐回承銷價附近（11-22 期 Bloomberg 稱第二天最低只比 83 美元承銷價高 2 美元）——「首個交易日收盤低於承銷價」需查首日收盤，節目口述指向未破發；Ed Elson 預期 CoreWeave、Nebius、Iren 會違約或破產，屬預測、非已發生；Bloomberg 兩集稱雲端巨頭 2027、2028 年資本支出假設不變，未見下修指引。五項仍無一明確發生（節目口述、未另查證）。未到期（11-29），維持觀察中，到期時逐項查核，Anthropic 首日收盤對承銷價要取實值。\n2026-11-26 回訪：WebSearch「Anthropic IPO first day closing price vs $83」：多家報導（fourweekmba、valueaddvc、archyde、kaohooninternational）稱首日 11-19 收在 97.17 美元、較 83 美元承銷價高約 17%（Constellation 標題另寫 87.17、Forbes AU 標題寫 145，口徑不一，但全部高於 83）——依本條「掛牌後首個交易日收盤低於承銷價」的定義，「大型 AI IPO 破發」這一項**不成立**；11-26 期 Prof G Markets〈Anthropic’s IPO Is Already Underwater〉與 Compound 說的是上市第四天跌破承銷價，不符本條定義，不計。其餘四項本日各集仍無明確發生（Noble 稱 Oracle、CoreWeave CDS 走弱，非降評或借不到錢）。未到期（11-29），維持觀察中。\n2026-11-28 回訪：讀本日 Prof G Markets〈Why Anthropic’s IPO Is A Warning For OpenAI〉與 The Compound and Friends：Anthropic 跌破 83 美元承銷價屬上市數日後，仍不符本條「首個交易日收盤低於承銷價」的定義（11-26 回訪已查首日收盤高於 83）；Compound 提到 CoreWeave 跌破 IPO 價，但其 IPO 早於開帳日、非本條所指的新 IPO 破發。其餘四項（CoreWeave 借不到錢、超大規模業者下修資本支出指引、指標型 AI 新創破產、Oracle 降評）本日各集無明確發生。到期 11-29 未到，維持觀察中。\n2026-11-29 回訪：到期日當天。WebSearch「Oracle downgrade Moody's OR Fitch November 2026」→ WebFetch computing.co.uk（2026-07-20）與 thenextweb（2026-07-16）兩篇皆指 S&P 於 2026-07-09 降至 BBB-，在開帳前、不計；newsquawk 標題為 Moody's 確認 Baa2、展望負向（非降評）。WebSearch「AI startup files for bankruptcy November 2026 OR hyperscaler cuts capex guidance 2026」只得評論與 CoreWeave 股價／債務壓力的標題，無指標型 AI 新創正式聲請破產、無超大規模業者正式下修前次資本支出指引的報導；Anthropic 首日收盤高於 83 美元（11-26 回訪）。五項目前皆未見發生，方向指向落空，但「CoreWeave 借不到錢」與「下修指引」仍只有標題層級訊號。寬限期至 12-06，維持觀察中，下一輪以財報／法說原文逐項確認後判。\n2026-12-05 回訪：逾期 6 天，是到期後第一輪外部查證。WebSearch「CoreWeave debt financing OR capex guidance cut hyperscaler OR Oracle downgrade December 2026」→ WebFetch siliconangle 2026-10-14〈Shares of Oracle, neoclouds drop on CoreWeave debt concerns〉：CoreWeave 一批 12.5 億美元債券的殖利率一度超過 15%，但那是次級市場價格下跌，不是發債失敗、也不是借不到錢；文中沒有 Oracle 的評等動作。本日各集裡，MacroVoices（McElligott）說超大規模業者自由現金流轉負，Prof G（Kedrosky）說 neo cloud 會在 2027 年首當其衝，兩者都是判斷，不是五項中任何一項已經發生。目前五項沒有一項確認發生，方向指向落空；但「下修資本支出指引」還沒逐家對過財報原文。明天是寬限期最後一天，屆時查四家超大規模業者第三季法說對前次指引的修正再判。維持觀察中。"
   },
   {
    "id": "obs-2026-08-30-1",
@@ -3183,6 +3183,56 @@
    "source": "Bloomberg Surveillance｜Bloomberg Surveillance TV: December 1st, 2026",
    "status": "觀察中",
    "text": "China Beige Book 執行長 Leland Miller（Bloomberg Surveillance TV）說，中國沒有履行釜山的承諾（稀土磁鐵許可、農產品採購），美國政府內部多數傾向在 1 月 10 日休兵到期時縮減條件，最後只看川普一人。本條 claim：美中休兵在 1 月 10 日到期時不會原樣延長——美方會恢復或提高部分關稅、收緊出口管制，或讓休兵失效。檢驗方式：查 USTR、商務部、白宮在 2027-01-01 至 2027-02-10 的公告與主要媒體報導；美方縮減休兵條件、恢復或加徵對中關稅或讓休兵失效記應驗，原樣延長（或擴大）記落空，延長但附加新的實質限制記部分應驗。（到期 2027-02-10）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261204-1",
+   "date": "2026-12-04",
+   "due": "2027-03-15",
+   "source": "We Study Billionaires (TIP)｜TIP866: Anthropic Stock: Is the Future of AI worth Trillions? w/ Daniel Mahncke & Shawn O’Malley",
+   "status": "觀察中",
+   "text": "We Study Billionaires 的 Shawn O'Malley 與 Daniel Mahncke 拆解 Anthropic 的 S-1 時指出，第三季首度出現單季營收增量縮小，而 Dario Amodei 自己承認成長只要慢一年、近 9,000 億美元的算力承諾就可能讓公司破產；Daniel 的熊市與牛市情境分別是每股 30 與 122 美元。本條 claim：Anthropic 上市後第一次公布的季度財報（2026 年第四季）中，單季營收較第三季的增量仍小於第三季較第二季的增量，即增量縮小延續。檢驗方式：查 Anthropic 2026 年第四季財報（或 10-K）揭露的季度營收；第四季增量小於第三季增量記應驗，大於第三季增量記落空，兩者差距在 5% 以內記部分應驗；到期時尚未公布第四季數字記無法驗證。（到期 2027-03-15）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261204-2",
+   "date": "2026-12-04",
+   "due": "2027-03-04",
+   "source": "20VC｜20VC: Leopold's $1 Trillion AI Revenue Prediction | OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20 Billion New Fund | Why YC is the Rolex of Startups",
+   "status": "觀察中",
+   "text": "20VC 每週圓桌（Harry Stebbings、Jason Lemkin、Rory O'Driscoll）認為 OpenAI 已成價格接受者，再募一千億美元超出私募市場容量，最可能的出路是挑窗口上市、較 Anthropic 市值折價三到四成。本條 claim：OpenAI 在 2027-03-04 前走向公開市場，而不是再完成一輪大型私募。檢驗方式：查 2026-12-04 至 2027-03-04 的 OpenAI 公告與主要媒體報導；OpenAI 公開遞交 S-1，或公司證實／主要媒體報導已祕密遞交上市申請，記應驗；期間內宣布完成單輪 500 億美元以上的私募且無上市申請消息，記落空；兩者皆無記部分應驗。（到期 2027-03-04）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261205-1",
+   "date": "2026-12-05",
+   "due": "2027-03-05",
+   "source": "MacroVoices｜MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?；Prof G Markets｜Paul Kedrosky: The AI Boom Isn’t Over Quite Yet",
+   "status": "觀察中",
+   "text": "Nomura 的 Charlie McElligott（MacroVoices）認為「川普—Jensen 賣權」砍掉了 AI 崩盤的左尾，波動率控制回補與交易商買回 Delta 會形成機械性買盤，所以年底到第一季偏多，問題留到 2027 年。SK Ventures 的 Paul Kedrosky（Prof G Markets）同樣對 2027 年前三季「意外地偏多」，理由是 IPO 潮會先推升行情，而且明年少了為認購 SpaceX 與 Anthropic 而賣大型股的賣壓。兩人也都警告信用利差已經和股市脫節。本條 claim：標普 500 在 2027-03-05 的收盤高於 2026-12-04 的收盤。檢驗方式：比較兩日 S&P 500 收盤價；漲幅 ≥3% 記應驗，0–3% 記部分應驗，下跌記落空。（到期 2027-03-05）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261205-2",
+   "date": "2026-12-05",
+   "due": "2027-03-05",
+   "source": "MacroVoices｜MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?；Prof G Markets｜Paul Kedrosky: The AI Boom Isn’t Over Quite Yet",
+   "status": "觀察中",
+   "text": "Paul Kedrosky（Prof G Markets）認為超大雲端業者可能是 2027 年的上行意外：AWS 以每百萬輸出 token 約 3 美元為新模型定價，機構也不必再賣大型股替超大型 IPO 籌錢。Charlie McElligott（MacroVoices）的看法相反：超大規模業者的自由現金流已經轉負，正輪流發債、借款、發可轉債與股權，市場消化發行量的能力是非線性的，每次上漲後的增發都會壓住上檔。兩人對同一組公司近端股價的方向相反。本條 claim：2026-12-04 收盤至 2027-03-05 收盤，Amazon、Microsoft、Alphabet（GOOGL）、Meta 四檔等權的價格報酬跑贏 S&P 500。檢驗方式：以四檔收盤價計算等權區間報酬，與 S&P 500 價格報酬比較；領先 ≥3 個百分點記應驗，領先 0–3 個百分點記部分應驗，落後記落空。（到期 2027-03-05）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261205-3",
+   "date": "2026-12-05",
+   "due": "2027-03-05",
+   "source": "Bloomberg Surveillance｜November Jobs Report and Jensen Huang Testimony；Bloomberg Surveillance｜Instant Reaction: Key Takeaways From Jensen Huang's Senate Testimony",
+   "status": "觀察中",
+   "text": "黃仁勳到參議院作證後，又傳出 Nvidia 延後提交季報。Dan Ives（Bloomberg Surveillance）因此預期董事會與管理層會有異動；同日 Bloomberg 的 Ian King 與 Ed Ludlow 指出下一屆國會可能傳喚輝達董事會。本條 claim：2027-03-05 前，Nvidia 會公告董事會或高階管理層的異動。檢驗方式：查 Nvidia 新聞稿與 SEC 8-K（Item 5.02）在 2026-12-05 至 2027-03-05 之間的公告；執行長、財務長或董事長更替記應驗；只有董事（含新增獨立董事）或其他高階主管異動記部分應驗（節目錄製前已宣布設置的首席合規長不計）；兩者都沒有記落空。（到期 2027-03-05）",
    "verdict": "",
    "verdictDate": ""
   }
