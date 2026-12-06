@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-05T19:12:21+00:00",
- "updatedLabel": "12/6 03:12",
+ "updated": "2026-12-06T19:12:51+00:00",
+ "updatedLabel": "12/7 03:12",
  "days": [
+  {
+   "date": "2026-12-07",
+   "label": "2026年12月7日（週一）",
+   "short": "12/7 週一",
+   "episodeCount": 3,
+   "shows": [
+    "Prof G Markets",
+    "Latent Space",
+    "We Study Billionaires (TIP)"
+   ],
+   "file": "data/2026-12-07.json"
+  },
   {
    "date": "2026-12-06",
    "label": "2026年12月6日（週日）",
@@ -1874,5 +1886,5 @@
    ]
   }
  ],
- "count": 128
+ "count": 129
 }
