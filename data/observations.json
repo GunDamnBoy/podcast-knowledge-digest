@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "觀察點只收「可驗證的預測或檢驗點」。**免責聲明、來源標註、管線自檢、純敘述性總結一律不收**——2026-08-10 回填種子時未過濾，08-11 六條改判裡有四條在處理這類雜訊。新增前先問：這句話三個月後有可能被證明是錯的嗎？不能就不要收。",
  "items": [
   {
@@ -911,12 +911,12 @@
    "id": "obs-2026-08-30-2",
    "date": "2026-08-30",
    "due": "2026-11-30",
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": "",
+   "status": "無法驗證",
+   "verdict": "錯過第 5 步時窗、依 2026-12-05 核准的例外改判：到期（2026-11-30）後兩輪各試一個不同來源——12-07 的 Analytics India Magazine 2026 AI 關閉清單、12-08 的 WebSearch（TechCrunch／Fortune／9to5mac 等 AI 新創併購與 acqui-hire 報導）——都取不到「2023 年後成立、A 輪以上、以訓練／後訓練自有模型為主業」且在 08-30 至 11-30 間被併購或關閉的公司清單；缺的是符合三項條件的公司數。",
+   "verdictDate": "2026-12-08",
    "text": "Factory 共同創辦人 Eno Reyes 在 20VC 預言「未來十八個月內八到九成的新模型實驗室（neolabs）消失」，其中繼在三個月內就看得到。他同時說明多數「死亡」會以被併購的形式發生、而非清算，並給出三個篩選判準：業務有沒有附著在耐久的工作流上、前沿模型變強會不會顛覆那個工作流、換一家新公司來做會不會做得更好；他判法律類全過，圍繞 Excel、Jira 這類中介性知識工作的全不過。這條是今天五集裡唯一一個對 AI 應用層給出明確死亡率的說法（其餘四集談的都是資本與利率），而八到九成這個量級意味著三個月的中繼應該已經看得見動靜——若三個月內一件都沒有，十八個月要清掉八成就需要後段極度陡峭的加速，那本身就是對這個預言的反證。檢驗方式：於 2026-11-30 查核本觀察開帳後，是否有至少三家 2023 年後成立、且曾募得 A 輪或以上、以訓練或後訓練自有模型為主要業務的公司被併購、宣布關閉或停止獨立營運。達三家以上記應驗；一到二家記部分應驗；零家記落空；若無法取得可靠的併購與關閉紀錄記無法驗證。（到期 2026-11-30）",
-   "reviewNote": "2026-10-11 回訪：WebSearch「AI neolab startup acquired October 2026」只得到整體併購熱度的訊號（Crunchbase 統計 2026 年 AI 新創已併購 195 家 AI 公司、Nebius 以約 6.43 億美元收購 Eigen AI），沒有可對照「新模型實驗室（neolabs）三個月內出現被併購或關門中繼」的名單或統計，無法判定。維持觀察中（due 2026-11-30）。\n2026-12-07 回訪：到期後第一次回訪（今日為到期後第 7 天、寬限期最後一天）。WebSearch「AI model lab startup acquired OR shuts down OR acqui-hire October November 2026」→ WebFetch Analytics India Magazine〈The AI graveyard: startups that shut down … in 2026〉：9–12 月列出的 Relay.app（2021 年成立）、Character.AI（10 月聲請 Chapter 11、拍賣中，非 2023 年後成立）、Ollie、Rocket New（2021 年成立），沒有一家同時符合「2023 年後成立、A 輪以上、以訓練／後訓練自有模型為主業」。單一彙整清單不足以判「零家」（acqui-hire 與授權交易常不在關閉清單內），維持觀察中。下一輪須換來源（例如 Crunchbase／TechCrunch 的併購報導）再試一次；若仍取不到，依 2026-12-05 核准的錯過時窗例外改判無法驗證。",
-   "lastReviewed": "2026-12-07"
+   "reviewNote": "2026-10-11 回訪：WebSearch「AI neolab startup acquired October 2026」只得到整體併購熱度的訊號（Crunchbase 統計 2026 年 AI 新創已併購 195 家 AI 公司、Nebius 以約 6.43 億美元收購 Eigen AI），沒有可對照「新模型實驗室（neolabs）三個月內出現被併購或關門中繼」的名單或統計，無法判定。維持觀察中（due 2026-11-30）。\n2026-12-07 回訪：到期後第一次回訪（今日為到期後第 7 天、寬限期最後一天）。WebSearch「AI model lab startup acquired OR shuts down OR acqui-hire October November 2026」→ WebFetch Analytics India Magazine〈The AI graveyard: startups that shut down … in 2026〉：9–12 月列出的 Relay.app（2021 年成立）、Character.AI（10 月聲請 Chapter 11、拍賣中，非 2023 年後成立）、Ollie、Rocket New（2021 年成立），沒有一家同時符合「2023 年後成立、A 輪以上、以訓練／後訓練自有模型為主業」。單一彙整清單不足以判「零家」（acqui-hire 與授權交易常不在關閉清單內），維持觀察中。下一輪須換來源（例如 Crunchbase／TechCrunch 的併購報導）再試一次；若仍取不到，依 2026-12-05 核准的錯過時窗例外改判無法驗證。\n2026-12-08 回訪：WebSearch「TechCrunch AI model startup acquired acquihire 2026 founded 2023 foundation model lab」，只得到 Apple 10-09 acqui-hire 前 NotebookLM 開發者新創、Nvidia 6 月收購 Kumo AI、Anthropic 2 月收購 Vercept 等零星報導，沒有一份可依三項條件清點的名單。今日為到期後第 8 天（已逾寬限期），依 2026-12-05 核准的錯過時窗例外改判無法驗證。",
+   "lastReviewed": "2026-12-08"
   },
   {
    "id": "obs-2026-08-30-3",
@@ -956,22 +956,22 @@
    "date": "2026-08-31",
    "due": "2026-11-30",
    "text": "美國證管會放寬資料中心資產證券化之後，該類資產擔保證券的發行量會明顯放量。Shawn O'Malley 指出新規讓一大類此種交易不必符合原本要求的揭露與風險自留，Kyle Grieve 則主張「讓取得資金變容易」正是歷史上泡沫的共同特徵。這是把一個立場（是不是泡沫）轉成一個可觀察的流量問題。檢驗方式：以 2026 年第三季至第四季初的資料中心／數位基礎設施 ABS 公開發行量，對照 2026 年上半年的同期化水準，增加逾 30% 記應驗，持平記部分應驗，減少記落空（到期 2026-11-30）。",
-   "status": "觀察中",
-   "verdict": null,
-   "verdictDate": null,
-   "reviewNote": "2026-10-31 回訪：首次回訪。未查得 2026 下半年資料中心 ABS 發行量的公開統計；今日 Bloomberg Surveillance（K Hay）談 AI 相關投資級發行量大、Compound 提到資料中心債，均非 ABS 發行量數據。維持觀察中（due 2026-11-30）。\n2026-12-07 回訪：到期後第一次回訪（今日為到期後第 7 天、寬限期最後一天）。WebSearch「data center ABS issuance 2026 second half record securitization volume」→ WebFetch FourWeekMBA 2026-11-20 引 Bloomberg〈Asset-Backed Debt Sales Top $380B〉：只有 2026 全年整體 ABS 逾 3,800 億美元與 KBRA 預估 2027 資料中心 ABS 成長 29.4%，沒有 2026 上半年 vs 第三季至第四季初的資料中心 ABS 發行量拆分。缺的數值是分期的資料中心／數位基礎設施 ABS 公開發行額。維持觀察中；下一輪須換來源（KBRA／Finsight／SIFMA 或 GlobalCapital 季度統計）再試一次，仍取不到則依錯過時窗例外改判無法驗證。",
-   "lastReviewed": "2026-12-07"
+   "status": "無法驗證",
+   "verdict": "錯過第 5 步時窗、依 2026-12-05 核准的例外改判：到期（2026-11-30）後兩輪各試一個不同來源——12-07 FourWeekMBA 引 Bloomberg 的 2026 全年 ABS 統計、12-08 KBRA 研究與評等頁（含 2026-10-09 DataBank 2026-2/3/4 評等報告）——都沒有 2026 上半年對第三季至第四季初的資料中心／數位基礎設施 ABS 分期發行額；缺的就是這組分期數值。",
+   "verdictDate": "2026-12-08",
+   "reviewNote": "2026-10-31 回訪：首次回訪。未查得 2026 下半年資料中心 ABS 發行量的公開統計；今日 Bloomberg Surveillance（K Hay）談 AI 相關投資級發行量大、Compound 提到資料中心債，均非 ABS 發行量數據。維持觀察中（due 2026-11-30）。\n2026-12-07 回訪：到期後第一次回訪（今日為到期後第 7 天、寬限期最後一天）。WebSearch「data center ABS issuance 2026 second half record securitization volume」→ WebFetch FourWeekMBA 2026-11-20 引 Bloomberg〈Asset-Backed Debt Sales Top $380B〉：只有 2026 全年整體 ABS 逾 3,800 億美元與 KBRA 預估 2027 資料中心 ABS 成長 29.4%，沒有 2026 上半年 vs 第三季至第四季初的資料中心 ABS 發行量拆分。缺的數值是分期的資料中心／數位基礎設施 ABS 公開發行額。維持觀察中；下一輪須換來源（KBRA／Finsight／SIFMA 或 GlobalCapital 季度統計）再試一次，仍取不到則依錯過時窗例外改判無法驗證。\n2026-12-08 回訪：WebSearch「KBRA data center ABS issuance 2026 third quarter volume」→ WebFetch KBRA 2026-10-09 DataBank 評等頁：只有單一交易的抵押品指標，沒有市場分期發行量。今日為到期後第 8 天（已逾寬限期），依 2026-12-05 核准的錯過時窗例外改判無法驗證。",
+   "lastReviewed": "2026-12-08"
   },
   {
    "id": "obs-2026-09-01-1",
    "date": "2026-09-01",
    "due": "2026-12-01",
    "text": "半導體族群的廣度已經跟不上 Nvidia，且這是頭部訊號而非落後補漲。The Market Huddle 的 Patrick Ceresna 指出 Nvidia 給出明年約 70% 的成長指引（市場原估 44%），SMH 卻只漲 2% 出頭並卡在 50 日均線、超大規模業者多數收黑；他認為若連這種數字都推不動族群，理由多半是部位已滿而非故事不好，並自己設下時間窗——勞動節後兩週。同日 Bloomberg 的 CJ Muse 從另一端給了相反的多頭論（台積電賣到 2029、Nvidia 只能滿足 2027 年七成需求），兩者可以在同一組價格上分勝負。檢驗方式：於 2026-12-01 查核 2026-09-07（勞動節）後兩週內，NVDA 是否創出波段新高、而 SMH 同期間仍未站回 50 日均線；兩者同時成立即為 Ceresna 的頭部論取得證據，SMH 若同步走高則落空。（到期 2026-12-01）",
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": "",
-   "reviewNote": "2026-09-21 回訪：Ceresna 自設的時間窗（勞動節後兩週）今日到期。查 SMH：2026-09-18 收 572.84 美元、年初至今 +59.07%，9/14 曾單日 −4.75% 收 541.50 後已收復，未見他所指的頭部確認。所以「這是頭部訊號」那一半在他自己的窗口內不成立；但「族群廣度跟不上 Nvidia」那一半我取不到成分股廣度數據（等權 SMH 或上漲家數），無法判。今日 We Study Billionaires 的 Rob Vinall 從另一端給了同方向的側證——指數像平凡的好年份、掀開來是極少數個股噴上天而大量個股跌得像金融危機，但他講的是全市場不是半導體族群，不能直接當這條的證據。兩半一成立一不可判，維持觀察中。\n2026-12-07 回訪：到期後第一次回訪（到期後第 6 天）。WebSearch「Nvidia stock record high September 2026 SMH 50-day moving average」→ WebFetch 247wallst 2026-10-05：NVDA 於 10-05 盤中 238.30 美元創歷史新高，另有報導稱 SOXX 年初至今 96% 遠超 NVDA 的 28%；但兩則都沒有 09-07–09-21 窗口內 NVDA 是否創波段新高、SMH 相對 50 日均線的逐日資料。方向上不利頭部論（族群年內大幅領先 NVDA），但窗口內兩個條件未逐一核實，維持觀察中；下一輪改查 SMH／NVDA 9 月歷史價格表（例如 Nasdaq 或 Yahoo 歷史頁）。",
-   "lastReviewed": "2026-12-07"
+   "status": "無法驗證",
+   "verdict": "到期（2026-12-01）後兩輪各試一個不同來源：12-07 247wallst（只有 NVDA 10-05 創高與 SOXX 年內漲幅）、12-08 stockanalysis SMH 歷史頁（只取得 09-17 起的收盤，09-18 為 573.00、09-21 為 596.03）；缺的是 09-07 至 09-16 的 SMH 收盤、SMH 50 日均線，以及 NVDA 在 09-07 至 09-21 窗口內是否創波段新高的逐日資料，兩個條件都無法逐一核實。不依方向判定。",
+   "verdictDate": "2026-12-08",
+   "reviewNote": "2026-09-21 回訪：Ceresna 自設的時間窗（勞動節後兩週）今日到期。查 SMH：2026-09-18 收 572.84 美元、年初至今 +59.07%，9/14 曾單日 −4.75% 收 541.50 後已收復，未見他所指的頭部確認。所以「這是頭部訊號」那一半在他自己的窗口內不成立；但「族群廣度跟不上 Nvidia」那一半我取不到成分股廣度數據（等權 SMH 或上漲家數），無法判。今日 We Study Billionaires 的 Rob Vinall 從另一端給了同方向的側證——指數像平凡的好年份、掀開來是極少數個股噴上天而大量個股跌得像金融危機，但他講的是全市場不是半導體族群，不能直接當這條的證據。兩半一成立一不可判，維持觀察中。\n2026-12-07 回訪：到期後第一次回訪（到期後第 6 天）。WebSearch「Nvidia stock record high September 2026 SMH 50-day moving average」→ WebFetch 247wallst 2026-10-05：NVDA 於 10-05 盤中 238.30 美元創歷史新高，另有報導稱 SOXX 年初至今 96% 遠超 NVDA 的 28%；但兩則都沒有 09-07–09-21 窗口內 NVDA 是否創波段新高、SMH 相對 50 日均線的逐日資料。方向上不利頭部論（族群年內大幅領先 NVDA），但窗口內兩個條件未逐一核實，維持觀察中；下一輪改查 SMH／NVDA 9 月歷史價格表（例如 Nasdaq 或 Yahoo 歷史頁）。\n2026-12-08 回訪：WebSearch「SMH VanEck Semiconductor ETF historical prices September 2026」→ WebFetch stockanalysis.com/etf/smh/history（僅 09-17 以後）與 financialcontent SMH 歷史頁（僅 2025-11 至 2026-02）。今日為到期後第 7 天（寬限期最後兩天內），第 5 步四條件成立，改判無法驗證。",
+   "lastReviewed": "2026-12-08"
   },
   {
    "id": "obs-2026-09-01-2",
@@ -1069,12 +1069,12 @@
    "id": "obs-2026-09-04-3",
    "date": "2026-09-04",
    "due": "2026-12-04",
-   "status": "觀察中",
-   "verdict": null,
-   "verdictDate": null,
+   "status": "落空",
+   "verdict": "AppLovin 2026 年第三季 10-Q 揭露安裝量年增 2%（ppc.land 引 10-Q 原文「the volume of installations increased 2%」），已由負轉正；前九個月合計年減 7%，但本條檢驗口徑是第三季年增率。",
+   "verdictDate": "2026-12-08",
    "text": "AppLovin 的安裝量已從 2024 年第三季的 +39% 轉為連續兩季負成長，而 Max 在高營收手遊的中介滲透率達 55%、頂級手遊逾 73%，核心市場接近滲透上限；We Study Billionaires 的兩位主持人據此判定成長論述已從「拿份額」變成「開新市場」，而剩下的槓桿（電商、自建社群 App Jist、連網電視）各有格式不相容、未公告與無時程的問題。檢驗方式：查 AppLovin 2026 年第三季財報或法說會揭露的安裝量年增率，仍為負記應驗，轉正記落空（到期 2026-12-04）。",
-   "reviewNote": "2026-10-26 回訪：WebSearch 查得 AppLovin 於 2026-10-07 公告將發布第三季財報（Business Wire 經 Morningstar），財報尚未發布、安裝量年增率無資料，維持觀察中。",
-   "lastReviewed": "2026-10-26"
+   "reviewNote": "2026-10-26 回訪：WebSearch 查得 AppLovin 於 2026-10-07 公告將發布第三季財報（Business Wire 經 Morningstar），財報尚未發布、安裝量年增率無資料，維持觀察中。\n2026-12-08 回訪：WebSearch「AppLovin third quarter 2026 results installs year-over-year」→ WebFetch ppc.land〈AppLovin revenue gains 55% to $2.18bn〉：引 10-Q，第三季安裝量年增 2%（前九個月 −7%）。依檢驗方式（轉正記落空）改判落空。",
+   "lastReviewed": "2026-12-08"
   },
   {
    "id": "obs-20260905-1",
@@ -3291,6 +3291,26 @@
    "source": "Latent Space｜NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
    "status": "觀察中",
    "text": "Latent Space 的 alphaXiv 來賓指出 OpenAI 公布的基底模型困惑度曲線在一段平線之後於 2026 年重新下探，主張預訓練回到檯面；主持人認為那張圖有爭議、要看其他實驗室跟不跟。本條 claim：2027-03-07 前，至少一家 OpenAI 以外的前沿實驗室（Anthropic、Google DeepMind、Meta、xAI、DeepSeek）在新模型的官方部落格、技術報告或模型卡中，明確把主要能力提升歸因於新的或更大規模的預訓練。檢驗方式：查上述實驗室期限內發布的新模型官方文件；任一家明確以預訓練為主要提升來源記應驗，只把預訓練列為多個因素之一記部分應驗，所有新模型都歸因於後訓練、RL 或推論期算力、或期限內無任何一家發布新模型記落空。（到期 2027-03-07）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261208-1",
+   "date": "2026-12-08",
+   "due": "2027-03-31",
+   "source": "Bloomberg Surveillance｜2027 Market Outlook",
+   "status": "觀察中",
+   "text": "BNP Paribas 美國策略與經濟主管 Calvin Tse 在 Bloomberg Surveillance 預測聯準會本週升息之後，2027 年 1 月與 3 月還會各再升一次；渣打的 Steve Englander 也認為點陣圖可能比共識多加升息，兩人都主張近期那斯達克逼近熊市不足以讓聯準會轉向。本條 claim：2027 年 1 月與 3 月兩次 FOMC 會議都宣布升息。檢驗方式：查聯準會 2027 年 1 月與 3 月 FOMC 會議聲明；兩次都升息記應驗，只有一次升息記部分應驗，兩次都維持或降息記落空。（到期 2027-03-31）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261208-2",
+   "date": "2026-12-08",
+   "due": "2027-03-08",
+   "source": "Bloomberg Surveillance｜2027 Market Outlook",
+   "status": "觀察中",
+   "text": "渣打 G10 外匯研究全球主管 Steve Englander 在 Bloomberg Surveillance 說渣打已提前觸及原設在 2027 年中的美元目標（DXY 近 105），但風險仍偏上行：美國成長故事最完整，法國政治季節會壓抑歐元。本條 claim：美元指數到 2027 年 3 月初仍在 105 附近或以上，沒有回落。檢驗方式：查 2027-03-08 美元指數（DXY）收盤；105 以上記應驗，102 到 105 之間記部分應驗，低於 102 記落空。（到期 2027-03-08）",
    "verdict": "",
    "verdictDate": ""
   }
