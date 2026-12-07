@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "45 19 * * *"   # 台北 03:45，日報約 03:12 推送後；推送事件漏觸發時的備援
+    - cron: "45 22 * * *"   # 台北 06:45，日報晚到時再補一次
 
 permissions:
   contents: read
