@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-07T19:12:35+00:00",
- "updatedLabel": "12/8 03:12",
+ "updated": "2026-12-08T19:11:12+00:00",
+ "updatedLabel": "12/9 03:11",
  "days": [
+  {
+   "date": "2026-12-09",
+   "label": "2026年12月9日（週三）",
+   "short": "12/9 週三",
+   "episodeCount": 5,
+   "shows": [
+    "Bloomberg Surveillance",
+    "Prof G Markets",
+    "Latent Space"
+   ],
+   "file": "data/2026-12-09.json"
+  },
   {
    "date": "2026-12-08",
    "label": "2026年12月8日（週二）",
@@ -1900,5 +1912,5 @@
    ]
   }
  ],
- "count": 130
+ "count": 131
 }

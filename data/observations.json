@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "觀察點只收「可驗證的預測或檢驗點」。**免責聲明、來源標註、管線自檢、純敘述性總結一律不收**——2026-08-10 回填種子時未過濾，08-11 六條改判裡有四條在處理這類雜訊。新增前先問：這句話三個月後有可能被證明是錯的嗎？不能就不要收。",
  "items": [
   {
@@ -1009,9 +1009,11 @@
    "date": "2026-09-02",
    "due": "2026-12-02",
    "text": "到 2026 年 12 月初，美國州級的資料中心禁建／暫停令數量會多於一個。高盛的 Carly Davenport 與 George Lee 在 Exchanges at Goldman Sachs 給出目前的基準線：全美只有一個州級禁建令，但超過 300 件區域或地方層級動議在跑；Davenport 明說她盯的正是十一月選舉前後州級禁建令會不會擴散到紐約或德州那種規模的市場，而德州州長已著手查核資料中心專案。George Lee 以核電業敗給民粹的前例警告，技術解方齊備並不保證輿論買單。這條與 obs-2026-08-30-3 是同一主題但門檻更硬——後者只要求「具體監管動作」，這條要求可以直接清點的數量變化。**檢驗方式：清點 2026 年 12 月 2 日當日生效或已通過的州級資料中心禁建／暫停令是否仍為一件（到期 2026-12-02）。**",
-   "status": "觀察中",
-   "reviewNote": "2026-10-26 回訪：WebSearch 查得 Jones Day 2026-07 文〈New York enacts first statewide data center moratorium〉與 Planetizen〈Maine legislature passes nation's first data center moratorium〉，兩則各稱「首個」，與本條 09-02 的「全美只有一個州級禁建令」基準線關係未釐清（緬因是否實際生效、時間先後未查證），不改判，維持觀察中。",
-   "lastReviewed": "2026-10-26"
+   "status": "應驗",
+   "reviewNote": "2026-10-26 回訪：WebSearch 查得 Jones Day 2026-07 文〈New York enacts first statewide data center moratorium〉與 Planetizen〈Maine legislature passes nation's first data center moratorium〉，兩則各稱「首個」，與本條 09-02 的「全美只有一個州級禁建令」基準線關係未釐清（緬因是否實際生效、時間先後未查證），不改判，維持觀察中。\n2026-12-09 回訪：WebSearch→WebFetch Ballotpedia 2026-12-03 清點文：有效州級許可暫停令為紐約、奧勒岡兩件（德州已解除、緬因遭否決），多於一件，改判應驗。",
+   "lastReviewed": "2026-12-09",
+   "verdictDate": "2026-12-09",
+   "verdict": "Ballotpedia 2026-12-03〈Five states have active moratoriums on data center permitting or tax incentives〉：截至 12 月初有效的州級資料中心許可暫停令有兩件——紐約（2026-07-14 行政命令，50MW 以上暫停州機關許可）與奧勒岡（2026-10-09 指示環境品質部暫停新資料中心環境許可，至 2027-07-01）；德州 9 月曾暫停、11-13 解除，緬因法案遭否決、覆議失敗。12-02 當日有效件數為 2，多於一件。"
   },
   {
    "id": "obs-2026-09-02-3",
@@ -1025,7 +1027,9 @@
    "date": "2026-09-03",
    "due": "2026-12-03",
    "status": "觀察中",
-   "text": "美國 10 年期殖利率的主導變數是油價而不是赤字。T. Rowe Price 全球投資共同主管暨投資長 Sebastian Page 在 Bloomberg Surveillance 給出今天唯一帶統計量的長端成因主張：10 年期殖利率日變動與油價日變動的滾動 30 日相關係數目前是正 80%、落在往回算 40 年的第 99 百分位，因此此刻的長端是油價與伊朗戰事的函數，赤字只是被拿來事後解釋。同一天 Unhedged 的 Katie Martin 押財政、Robert Armstrong 押名目成長（上季國內最終銷售約 4% 加 3% 通膨等於 7% 名目成長），三個說法互斥且指向完全不同的對沖工具，而只有 Page 這個帶統計量。檢驗方式：2026-12-03 當日重算美國 10 年期殖利率日變動與布蘭特原油日變動的滾動 30 日相關係數，仍在 +0.6 以上記應驗，落到 +0.3 以下記落空，介於兩者記部分應驗（到期 2026-12-03）。"
+   "text": "美國 10 年期殖利率的主導變數是油價而不是赤字。T. Rowe Price 全球投資共同主管暨投資長 Sebastian Page 在 Bloomberg Surveillance 給出今天唯一帶統計量的長端成因主張：10 年期殖利率日變動與油價日變動的滾動 30 日相關係數目前是正 80%、落在往回算 40 年的第 99 百分位，因此此刻的長端是油價與伊朗戰事的函數，赤字只是被拿來事後解釋。同一天 Unhedged 的 Katie Martin 押財政、Robert Armstrong 押名目成長（上季國內最終銷售約 4% 加 3% 通膨等於 7% 名目成長），三個說法互斥且指向完全不同的對沖工具，而只有 Page 這個帶統計量。檢驗方式：2026-12-03 當日重算美國 10 年期殖利率日變動與布蘭特原油日變動的滾動 30 日相關係數，仍在 +0.6 以上記應驗，落到 +0.3 以下記落空，介於兩者記部分應驗（到期 2026-12-03）。",
+   "lastReviewed": "2026-12-09",
+   "reviewNote": "2026-12-09 回訪：到期後第 1 次查證（來源一：FRED fredgraph.csv?id=DGS10,DCOILBRENTEU 經 WebFetch）：工具拒絕逐列輸出、且回傳的是 1987–1998 的舊區間，未取得 2026-11 至 12-03 的日資料，無法計算滾動 30 日相關係數，維持觀察中。下一輪須換不同來源（例如 FRED 的 fred.stlouisfed.org/data/DGS10 表格頁、EIA Brent 日價）。"
   },
   {
    "id": "obs-2026-09-03-2",
@@ -1145,7 +1149,9 @@
    "date": "2026-09-07",
    "due": "2026-12-07",
    "status": "觀察中",
-   "text": "We Study Billionaires (TIP) 拆解 Uber 的自駕曝險，算出真正直接暴露在無人計程車競爭下的約是營業利益的 9%（含郊區至多 18%），並援引 Uber 財務長「未來五年 AV 對量體 relatively immaterial」的說法，同時指出 Waymo 每週約 50 萬趟對 Uber 每天 4,000 萬趟、自駕行程約佔全球叫車量的千分之一。這是一個關於速度而非方向的賭注：不否認自駕會來，只主張它來得比估值隱含的慢。檢驗方式：2026-12-07 檢視 Uber 最近一期財報揭露的美國 Mobility 行程量或預訂金額年增率，若仍為正成長且未較前一季減速超過 5 個百分點記應驗，減速幅度介於 5 至 10 個百分點記部分應驗，轉為衰退或減速超過 10 個百分點記落空（到期 2026-12-07）。"
+   "text": "We Study Billionaires (TIP) 拆解 Uber 的自駕曝險，算出真正直接暴露在無人計程車競爭下的約是營業利益的 9%（含郊區至多 18%），並援引 Uber 財務長「未來五年 AV 對量體 relatively immaterial」的說法，同時指出 Waymo 每週約 50 萬趟對 Uber 每天 4,000 萬趟、自駕行程約佔全球叫車量的千分之一。這是一個關於速度而非方向的賭注：不否認自駕會來，只主張它來得比估值隱含的慢。檢驗方式：2026-12-07 檢視 Uber 最近一期財報揭露的美國 Mobility 行程量或預訂金額年增率，若仍為正成長且未較前一季減速超過 5 個百分點記應驗，減速幅度介於 5 至 10 個百分點記部分應驗，轉為衰退或減速超過 10 個百分點記落空（到期 2026-12-07）。",
+   "lastReviewed": "2026-12-09",
+   "reviewNote": "2026-12-09 回訪：WebFetch Uber Q3 2026 與 Q2 2026 財報新聞稿（Seeking Alpha 轉載）：全球 Mobility 總預訂 Q3 年增 18%（固定匯率 17%），Q2 年增 22%（固定匯率 20%），減速 3–4 個百分點、仍正成長；但檢驗口徑是「美國」Mobility，新聞稿未拆出美國數字，不改判，維持觀察中，下次查 10-Q 的地區拆分。"
   },
   {
    "id": "obs-20260907-3",
@@ -1168,15 +1174,21 @@
    "text": "Odd Lots 來賓 Oliver 主張沒有任何人在擋「取消百元鈔」，因為這件事根本沒被正式提起，真正的障礙是各國之間的鑄幣稅分配與集體行動問題。這條的反面很乾淨：只要主要發鈔國之一出現任何限制高面額紙鈔的正式提案或官方研議，「連討論都不存在」這個判斷就被推翻。檢驗方式：2026-12-08 當日，查聯準會、ECB、英格蘭銀行是否有關於高面額紙鈔停產或限制的官方文件或正式提案，有記落空，完全沒有記應驗（到期 2026-12-08）。",
    "due": "2026-12-08",
    "status": "觀察中",
-   "source": "Odd Lots 2026-09-07"
+   "source": "Odd Lots 2026-09-07",
+   "lastReviewed": "2026-12-09",
+   "reviewNote": "2026-12-09 回訪：WebSearch「Federal Reserve ECB Bank of England proposal discontinue $100 bill high-denomination banknotes 2026」：結果僅見 2016 年 Summers 與歐元 500 元鈔的舊討論，未見 2026-09-08 之後三家央行的正式提案或官方文件；單次搜尋不足以證明「沒有」，維持觀察中，下次直接查三家央行官網新聞稿。"
   },
   {
    "id": "obs-20260908-3",
    "date": "2026-09-08",
    "text": "逐字稿的「循環重複」在 2026-08-30、09-02 之後於 09-08 第三次發生，而三次都是機械檢查全綠：本日 20VC 那一集 manifest status 為 OK、warnings 為空，podcast_verify.py 與 podcast_dupmap.py 也都判乾淨，實際有週期 p=2 的兩句交替各 113 次、蓋掉 3 分 46 秒。anchors 早已記下修法（把 block_repeats() 改為按 first 聚合或改成計次），至今未實作。檢驗方式：2026-12-08 當日，查 kbcore.transcript.block_repeats() 是否已改為按 first 聚合或改成計次，已改記應驗，未改記落空（到期 2026-12-08）。",
    "due": "2026-12-08",
-   "status": "觀察中",
-   "source": "podcast pipeline 2026-09-08"
+   "status": "無法驗證",
+   "source": "podcast pipeline 2026-09-08",
+   "verdictDate": "2026-12-09",
+   "verdict": "純管線自檢類項目（帳本排除類別「管線自檢」），依流程標無法驗證。事實面供參：kbcore/transcript.py 現有 block_repeats() 未改，按 first 聚合的修法於 2026-09-17 以新函式 cycle_repeats() 實作並接進 podcast_dupmap.py。",
+   "lastReviewed": "2026-12-09",
+   "reviewNote": "2026-12-09 回訪：讀 kb-core/kbcore/transcript.py：block_repeats()（第 118 行）與 cycle_repeats()（第 145 行）並存；屬管線自檢類，依 DIGEST-PROMPT 第 5 步標無法驗證。"
   },
   {
    "id": "obs-20260909-1",
@@ -3311,6 +3323,36 @@
    "source": "Bloomberg Surveillance｜2027 Market Outlook",
    "status": "觀察中",
    "text": "渣打 G10 外匯研究全球主管 Steve Englander 在 Bloomberg Surveillance 說渣打已提前觸及原設在 2027 年中的美元目標（DXY 近 105），但風險仍偏上行：美國成長故事最完整，法國政治季節會壓抑歐元。本條 claim：美元指數到 2027 年 3 月初仍在 105 附近或以上，沒有回落。檢驗方式：查 2027-03-08 美元指數（DXY）收盤；105 以上記應驗，102 到 105 之間記部分應驗，低於 102 記落空。（到期 2027-03-08）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261209-1",
+   "date": "2026-12-09",
+   "due": "2027-06-30",
+   "source": "Bloomberg Surveillance｜Markets and Taxes",
+   "status": "觀察中",
+   "text": "Stifel 的 Lindsay Piegza 在 Bloomberg Surveillance 預期聯準會 12 月第二度升息、年初第三度，但懷疑 Fed 有胃口升超過三次。本條 claim：這一輪升息在第三次就停，從 2026 年 12 月會議到 2027 年 6 月會議之間 FOMC 剛好升息兩次。檢驗方式：清點 2026 年 12 月、2027 年 1 月、3 月、4 月、6 月 FOMC 聲明的升息次數；剛好兩次記應驗，只有一次記部分應驗，三次以上或一次都沒有記落空。（到期 2027-06-30）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261209-2",
+   "date": "2026-12-09",
+   "due": "2027-03-15",
+   "source": "Prof G Markets｜Nvidia’s Late Filing Is A Red Flag For The Stock",
+   "status": "觀察中",
+   "text": "Ed Zitron 在 Prof G Markets 主張比晶片走私更傷 Nvidia 的是合法的海外 GPU 租賃漏洞被關閉，估計受影響營收占 15–25%（他自稱是聽來的數字）。本條 claim：漏洞關閉的衝擊會在 Nvidia 下一份季報直接看見，營收較前一季明顯下滑。檢驗方式：比較 Nvidia 2027 年 2 月公布的 FY2027 第四季營收與第三季營收；季減 10% 以上記應驗，季減 0 到 10% 記部分應驗，季增記落空。（到期 2027-03-15）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261209-3",
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "source": "Latent Space｜⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "status": "觀察中",
+   "text": "Apify 執行長 Jan Čurn 在 Latent Space 說 x402 全球月交易量約 150 萬美元、Stripe 的 MPP／Tempo 只有約 1,500 美元，代理自己付錢的商務還在原型階段，要等 Claude 或 ChatGPT 原生支援付款才會起飛。本條 claim：三個月內代理支付仍停在原型量級。檢驗方式：查 2027 年 2 月 x402 公開的月交易量（x402scan 或 Coinbase 公布數字）；低於 1,000 萬美元記應驗，1,000 萬到 3,000 萬美元記部分應驗，超過 3,000 萬美元記落空。（到期 2027-03-09）",
    "verdict": "",
    "verdictDate": ""
   }
