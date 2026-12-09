@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "觀察點只收「可驗證的預測或檢驗點」。**免責聲明、來源標註、管線自檢、純敘述性總結一律不收**——2026-08-10 回填種子時未過濾，08-11 六條改判裡有四條在處理這類雜訊。新增前先問：這句話三個月後有可能被證明是錯的嗎？不能就不要收。",
  "items": [
   {
@@ -1026,10 +1026,12 @@
    "id": "obs-2026-09-03-1",
    "date": "2026-09-03",
    "due": "2026-12-03",
-   "status": "觀察中",
+   "status": "無法驗證",
    "text": "美國 10 年期殖利率的主導變數是油價而不是赤字。T. Rowe Price 全球投資共同主管暨投資長 Sebastian Page 在 Bloomberg Surveillance 給出今天唯一帶統計量的長端成因主張：10 年期殖利率日變動與油價日變動的滾動 30 日相關係數目前是正 80%、落在往回算 40 年的第 99 百分位，因此此刻的長端是油價與伊朗戰事的函數，赤字只是被拿來事後解釋。同一天 Unhedged 的 Katie Martin 押財政、Robert Armstrong 押名目成長（上季國內最終銷售約 4% 加 3% 通膨等於 7% 名目成長），三個說法互斥且指向完全不同的對沖工具，而只有 Page 這個帶統計量。檢驗方式：2026-12-03 當日重算美國 10 年期殖利率日變動與布蘭特原油日變動的滾動 30 日相關係數，仍在 +0.6 以上記應驗，落到 +0.3 以下記落空，介於兩者記部分應驗（到期 2026-12-03）。",
-   "lastReviewed": "2026-12-09",
-   "reviewNote": "2026-12-09 回訪：到期後第 1 次查證（來源一：FRED fredgraph.csv?id=DGS10,DCOILBRENTEU 經 WebFetch）：工具拒絕逐列輸出、且回傳的是 1987–1998 的舊區間，未取得 2026-11 至 12-03 的日資料，無法計算滾動 30 日相關係數，維持觀察中。下一輪須換不同來源（例如 FRED 的 fred.stlouisfed.org/data/DGS10 表格頁、EIA Brent 日價）。"
+   "lastReviewed": "2026-12-10",
+   "reviewNote": "2026-12-09 回訪：到期後第 1 次查證（來源一：FRED fredgraph.csv?id=DGS10,DCOILBRENTEU 經 WebFetch）：工具拒絕逐列輸出、且回傳的是 1987–1998 的舊區間，未取得 2026-11 至 12-03 的日資料，無法計算滾動 30 日相關係數，維持觀察中。下一輪須換不同來源（例如 FRED 的 fred.stlouisfed.org/data/DGS10 表格頁、EIA Brent 日價）。\n2026-12-10 回訪：到期後第 2 次查證（來源二：WebFetch FRED 表格頁 fred.stlouisfed.org/data/DGS10，與 12-09 的 fredgraph.csv 不同）：頁面表格只取回到 1980-12-22 的舊區間、未含 2026-11 至 12-03 日資料，也未取得 Brent 日價，仍無法計算 10 年期殖利率與油價日變動的滾動 30 日相關係數。今天 − due = 7 天、寬限期最後一天，依 DIGEST-PROMPT 第 5 步四條件改判無法驗證。",
+   "verdictDate": "2026-12-10",
+   "verdict": "到期後兩輪各試一個不同來源（12-09 FRED fredgraph.csv?id=DGS10,DCOILBRENTEU；12-10 FRED 表格頁 fred.stlouisfed.org/data/DGS10），皆未取得 2026-11 至 12-03 的 DGS10 與 Brent 日資料，缺的是計算滾動 30 日相關係數所需的兩條日序列；不依方向推論，記無法驗證。"
   },
   {
    "id": "obs-2026-09-03-2",
@@ -1057,8 +1059,8 @@
    "verdict": null,
    "verdictDate": null,
    "text": "NVIDIA 的新財測指向下一個會計年度營收成長 70%，遠高於賣方共識的 44%（20VC 圓桌另引分析師區間 40% 到 50%），公司給的理由是供給受限而不是需求疲弱。這直接推翻「2027 年成長正常化」這個華爾街共識，而共識與財測不可能同時對。檢驗方式：查賣方對 NVIDIA 下一會計年度營收成長的共識中位數，若已上修到 60% 以上記應驗，仍在 50% 以下記落空，介於兩者記部分應驗（到期 2026-12-04）。",
-   "reviewNote": "2026-11-20 回訪：WebSearch 查 NVIDIA 下一會計年度（FY2028）營收共識：只得 tikr「FY2028 revenue estimate up 25% since June」與 Constellation「ups fiscal 2028 outlook」等標題，未取得共識成長率中位數；11-20 期 Bloomberg 電視版稿稱公司把成長指引由 70% 拉到 75%，但那是公司指引不是賣方共識。查不到共識數值，到期 2026-12-04 未到，維持觀察中。",
-   "lastReviewed": "2026-11-20"
+   "reviewNote": "2026-11-20 回訪：WebSearch 查 NVIDIA 下一會計年度（FY2028）營收共識：只得 tikr「FY2028 revenue estimate up 25% since June」與 Constellation「ups fiscal 2028 outlook」等標題，未取得共識成長率中位數；11-20 期 Bloomberg 電視版稿稱公司把成長指引由 70% 拉到 75%，但那是公司指引不是賣方共識。查不到共識數值，到期 2026-12-04 未到，維持觀察中。\n2026-12-10 回訪：到期後第 1 次查證（來源一：WebSearch＋WebFetch tikr.com〈Nvidia’s Fiscal 2028 Revenue Estimate Is Up 25% Since June〉）：取得 FY2028 營收共識約 6,920 億美元（2026-11-02，6 月 30 日約 5,540 億），但文中無 FY2027 營收基數，算不出共識成長率中位數，維持觀察中。下一輪須換來源取 FY2027 營收（輝達 FY2027 第四季財報或另一家共識彙整）。",
+   "lastReviewed": "2026-12-10"
   },
   {
    "id": "obs-2026-09-04-2",
@@ -1067,7 +1069,9 @@
    "status": "觀察中",
    "verdict": null,
    "verdictDate": null,
-   "text": "Apollo 的 Torsten Slok 在 Bloomberg Surveillance TV 主張長端上行與美國財政及聯準會信譽的關係很小，依據是過去 12 個月美國的期限溢價幾乎橫盤、而且低於日本與德國，主因是強勁經濟、關稅與中東供給衝擊。這與同日 Odd Lots 的 Darrell Duffie（純供給論，明說就算通膨與違約風險歸零殖利率一樣得漲）與 Prof G Markets 的 John Mowrey（供應鏈由最便宜轉最安全所致的結構性通膨）互斥，三者不可能同時成立。此條可在殖利率水準不動的情況下先被判定。檢驗方式：查紐約聯準會 ACM 模型的美國 10 年期期限溢價估計，若最近 12 個月變動仍落在 ±25 個基點內記應驗，擴張逾 50 個基點記落空，介於兩者記部分應驗（到期 2026-12-04）。"
+   "text": "Apollo 的 Torsten Slok 在 Bloomberg Surveillance TV 主張長端上行與美國財政及聯準會信譽的關係很小，依據是過去 12 個月美國的期限溢價幾乎橫盤、而且低於日本與德國，主因是強勁經濟、關稅與中東供給衝擊。這與同日 Odd Lots 的 Darrell Duffie（純供給論，明說就算通膨與違約風險歸零殖利率一樣得漲）與 Prof G Markets 的 John Mowrey（供應鏈由最便宜轉最安全所致的結構性通膨）互斥，三者不可能同時成立。此條可在殖利率水準不動的情況下先被判定。檢驗方式：查紐約聯準會 ACM 模型的美國 10 年期期限溢價估計，若最近 12 個月變動仍落在 ±25 個基點內記應驗，擴張逾 50 個基點記落空，介於兩者記部分應驗（到期 2026-12-04）。",
+   "reviewNote": "2026-12-10 回訪：到期後第 1 次查證（來源一：WebSearch＋WebFetch eco3min.fr 的 ACMTP10 資料頁）：取得最新 ACM 10 年期期限溢價 0.57%（2026-11-30），但頁面表格動態載入、未取得 12 個月前（2025-11/12）的值，算不出 12 個月變動，維持觀察中。下一輪須換來源（紐約聯準會 term-premia 資料頁或 FRED THREEFYTP10）取 2025 年底值。",
+   "lastReviewed": "2026-12-10"
   },
   {
    "id": "obs-2026-09-04-3",
@@ -3353,6 +3357,36 @@
    "source": "Latent Space｜⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
    "status": "觀察中",
    "text": "Apify 執行長 Jan Čurn 在 Latent Space 說 x402 全球月交易量約 150 萬美元、Stripe 的 MPP／Tempo 只有約 1,500 美元，代理自己付錢的商務還在原型階段，要等 Claude 或 ChatGPT 原生支援付款才會起飛。本條 claim：三個月內代理支付仍停在原型量級。檢驗方式：查 2027 年 2 月 x402 公開的月交易量（x402scan 或 Coinbase 公布數字）；低於 1,000 萬美元記應驗，1,000 萬到 3,000 萬美元記部分應驗，超過 3,000 萬美元記落空。（到期 2027-03-09）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261210-1",
+   "date": "2026-12-10",
+   "due": "2027-03-20",
+   "source": "Bloomberg Surveillance｜Fed Preview, Export Controls, and Housing",
+   "status": "觀察中",
+   "text": "Macro Policy Perspectives 的 Julia Coronado（Bloomberg Surveillance）說聯準會主席華許可能連點陣圖本身都拿掉。本條 claim：2027 年 3 月 FOMC 會議不再公布含點陣圖的經濟預測摘要（SEP）。檢驗方式：查 2027 年 3 月 FOMC 會後公布的資料；未公布 SEP 或 SEP 不含點陣圖記應驗，SEP 照常含點陣圖但聯準會已正式宣布將取消記部分應驗，照常公布且無取消宣布記落空。（到期 2027-03-20）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261210-2",
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "source": "Prof G Markets｜The Smoking Gun That Could Bring Down Jensen Huang；Unhedged (FT)｜Market Huangst",
+   "status": "觀察中",
+   "text": "D.A. Davidson 的 Gil Luria（Prof G Markets）把輝達延後的 10-Q 分成兩種結局：只揭露內控缺失市場可接受，重編歷史財報則會引發再一段下跌；Unhedged 引述公司聲明稱內控缺失未造成過去財報錯誤。本條 claim：輝達補交延後的季報時不重編過去的財務報表。檢驗方式：2027-03-10 前查 SEC EDGAR；已補交該季 10-Q 且未提交 8-K Item 4.02 亦未重編記應驗，已補交但重編或提交 Item 4.02 記落空，至到期日仍未補交記部分應驗。（到期 2027-03-10）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261210-3",
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "source": "Odd Lots｜The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
+   "status": "觀察中",
+   "text": "Punchbowl News 的 Jake Sherman（Odd Lots）預期傳喚輝達董事會的動議會在新國會下推進，Warren 將出任參院銀行委員會主席、民主黨一月起握有傳票權。本條 claim：三個月內國會會對輝達董事會成員發出傳票或要求其出席聽證。檢驗方式：2027-03-10 前查參眾兩院委員會公告與主要媒體；有任一委員會對輝達董事（黃仁勳以外）發出傳票或舉行其出席作證的聽證記應驗，僅有正式要求函或已排定未舉行記部分應驗，皆無記落空。（到期 2027-03-10）",
    "verdict": "",
    "verdictDate": ""
   }

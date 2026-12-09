@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-08T19:11:12+00:00",
- "updatedLabel": "12/9 03:11",
+ "updated": "2026-12-09T19:12:01+00:00",
+ "updatedLabel": "12/10 03:12",
  "days": [
+  {
+   "date": "2026-12-10",
+   "label": "2026年12月10日（週四）",
+   "short": "12/10 週四",
+   "episodeCount": 6,
+   "shows": [
+    "Bloomberg Surveillance",
+    "Unhedged (FT)",
+    "Odd Lots",
+    "Prof G Markets",
+    "In Good Company",
+    "Exchanges at Goldman Sachs"
+   ],
+   "file": "data/2026-12-10.json"
+  },
   {
    "date": "2026-12-09",
    "label": "2026年12月9日（週三）",
@@ -1912,5 +1927,5 @@
    ]
   }
  ],
- "count": 131
+ "count": 132
 }
