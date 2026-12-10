@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-09T19:12:01+00:00",
- "updatedLabel": "12/10 03:12",
+ "updated": "2026-12-10T19:13:47+00:00",
+ "updatedLabel": "12/11 03:13",
  "days": [
+  {
+   "date": "2026-12-11",
+   "label": "2026年12月11日（週五）",
+   "short": "12/11 週五",
+   "episodeCount": 11,
+   "shows": [
+    "Bloomberg Surveillance",
+    "Odd Lots",
+    "Prof G Markets",
+    "20VC",
+    "No Priors",
+    "Invest Like the Best",
+    "We Study Billionaires (TIP)",
+    "Masters in Business"
+   ],
+   "file": "data/2026-12-11.json"
+  },
   {
    "date": "2026-12-10",
    "label": "2026年12月10日（週四）",
@@ -1927,5 +1944,5 @@
    ]
   }
  ],
- "count": 132
+ "count": 133
 }

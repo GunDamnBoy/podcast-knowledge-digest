@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "觀察點只收「可驗證的預測或檢驗點」。**免責聲明、來源標註、管線自檢、純敘述性總結一律不收**——2026-08-10 回填種子時未過濾，08-11 六條改判裡有四條在處理這類雜訊。新增前先問：這句話三個月後有可能被證明是錯的嗎？不能就不要收。",
  "items": [
   {
@@ -1055,23 +1055,23 @@
    "id": "obs-2026-09-04-1",
    "date": "2026-09-04",
    "due": "2026-12-04",
-   "status": "觀察中",
-   "verdict": null,
-   "verdictDate": null,
+   "status": "應驗",
+   "verdict": "賣方 FY2028 營收共識已由 6 月約 5,540 億（成長 44%）上修至約 6,920 億（tikr，2026-11-02），對 FY2027 約 4,237 億（Q1–Q3 實績＋Q4 指引，cryptobriefing）推算成長約 63%，越過 60% 門檻；成長率為推算值而非單一來源的共識中位數。",
+   "verdictDate": "2026-12-11",
    "text": "NVIDIA 的新財測指向下一個會計年度營收成長 70%，遠高於賣方共識的 44%（20VC 圓桌另引分析師區間 40% 到 50%），公司給的理由是供給受限而不是需求疲弱。這直接推翻「2027 年成長正常化」這個華爾街共識，而共識與財測不可能同時對。檢驗方式：查賣方對 NVIDIA 下一會計年度營收成長的共識中位數，若已上修到 60% 以上記應驗，仍在 50% 以下記落空，介於兩者記部分應驗（到期 2026-12-04）。",
-   "reviewNote": "2026-11-20 回訪：WebSearch 查 NVIDIA 下一會計年度（FY2028）營收共識：只得 tikr「FY2028 revenue estimate up 25% since June」與 Constellation「ups fiscal 2028 outlook」等標題，未取得共識成長率中位數；11-20 期 Bloomberg 電視版稿稱公司把成長指引由 70% 拉到 75%，但那是公司指引不是賣方共識。查不到共識數值，到期 2026-12-04 未到，維持觀察中。\n2026-12-10 回訪：到期後第 1 次查證（來源一：WebSearch＋WebFetch tikr.com〈Nvidia’s Fiscal 2028 Revenue Estimate Is Up 25% Since June〉）：取得 FY2028 營收共識約 6,920 億美元（2026-11-02，6 月 30 日約 5,540 億），但文中無 FY2027 營收基數，算不出共識成長率中位數，維持觀察中。下一輪須換來源取 FY2027 營收（輝達 FY2027 第四季財報或另一家共識彙整）。",
-   "lastReviewed": "2026-12-10"
+   "reviewNote": "2026-11-20 回訪：WebSearch 查 NVIDIA 下一會計年度（FY2028）營收共識：只得 tikr「FY2028 revenue estimate up 25% since June」與 Constellation「ups fiscal 2028 outlook」等標題，未取得共識成長率中位數；11-20 期 Bloomberg 電視版稿稱公司把成長指引由 70% 拉到 75%，但那是公司指引不是賣方共識。查不到共識數值，到期 2026-12-04 未到，維持觀察中。\n2026-12-10 回訪：到期後第 1 次查證（來源一：WebSearch＋WebFetch tikr.com〈Nvidia’s Fiscal 2028 Revenue Estimate Is Up 25% Since June〉）：取得 FY2028 營收共識約 6,920 億美元（2026-11-02，6 月 30 日約 5,540 億），但文中無 FY2027 營收基數，算不出共識成長率中位數，維持觀察中。下一輪須換來源取 FY2027 營收（輝達 FY2027 第四季財報或另一家共識彙整）。\n2026-12-11 回訪：到期後第 2 次查證，換來源（來源二：WebSearch 得 cryptobriefing〈Nvidia raises fiscal 2028 growth forecast〉：FY2027 Q3 營收 1,158 億美元、Q4 指引約 1,300 億，全年約 4,237 億；Fortune 08-26 稱原共識 FY2028 約 5,700 億＝成長 44%）。以 12-10 回訪取得的 tikr 共識 FY2028 約 6,920 億（11-02）÷ FY2027 約 4,237 億 ≈ 成長 63%，高於 60% 門檻，改判應驗；注意 FY2027 基數含 Q4 指引、非全年實績，成長率為兩來源推算值。",
+   "lastReviewed": "2026-12-11"
   },
   {
    "id": "obs-2026-09-04-2",
    "date": "2026-09-04",
    "due": "2026-12-04",
-   "status": "觀察中",
-   "verdict": null,
-   "verdictDate": null,
+   "status": "應驗",
+   "verdict": "紐約聯準會 ACM 10 年期期限溢價自 2025 年底至 2026-11-06 約下降 11 個基點（indrastra 引 ACM 日資料），2026-11-30 為 0.57%（eco3min），近一年變動在 ±25bp 內，與 Slok「期限溢價幾乎橫盤」相符；窗口約 11 個月。",
+   "verdictDate": "2026-12-11",
    "text": "Apollo 的 Torsten Slok 在 Bloomberg Surveillance TV 主張長端上行與美國財政及聯準會信譽的關係很小，依據是過去 12 個月美國的期限溢價幾乎橫盤、而且低於日本與德國，主因是強勁經濟、關稅與中東供給衝擊。這與同日 Odd Lots 的 Darrell Duffie（純供給論，明說就算通膨與違約風險歸零殖利率一樣得漲）與 Prof G Markets 的 John Mowrey（供應鏈由最便宜轉最安全所致的結構性通膨）互斥，三者不可能同時成立。此條可在殖利率水準不動的情況下先被判定。檢驗方式：查紐約聯準會 ACM 模型的美國 10 年期期限溢價估計，若最近 12 個月變動仍落在 ±25 個基點內記應驗，擴張逾 50 個基點記落空，介於兩者記部分應驗（到期 2026-12-04）。",
-   "reviewNote": "2026-12-10 回訪：到期後第 1 次查證（來源一：WebSearch＋WebFetch eco3min.fr 的 ACMTP10 資料頁）：取得最新 ACM 10 年期期限溢價 0.57%（2026-11-30），但頁面表格動態載入、未取得 12 個月前（2025-11/12）的值，算不出 12 個月變動，維持觀察中。下一輪須換來源（紐約聯準會 term-premia 資料頁或 FRED THREEFYTP10）取 2025 年底值。",
-   "lastReviewed": "2026-12-10"
+   "reviewNote": "2026-12-10 回訪：到期後第 1 次查證（來源一：WebSearch＋WebFetch eco3min.fr 的 ACMTP10 資料頁）：取得最新 ACM 10 年期期限溢價 0.57%（2026-11-30），但頁面表格動態載入、未取得 12 個月前（2025-11/12）的值，算不出 12 個月變動，維持觀察中。下一輪須換來源（紐約聯準會 term-premia 資料頁或 FRED THREEFYTP10）取 2025 年底值。\n2026-12-11 回訪：到期後第 2 次查證，換來源（來源二：WebSearch 得 indrastra.com〈Long Treasury Yields Have Changed Their Reason for Rising〉，引紐約聯準會 ACM 日資料：10 年期期限溢價自 2025 年最後一個交易日至 2026-11-06 下降約 11 個基點）；12-10 回訪的 eco3min 給 2026-11-30 為 0.57%。近一年變動約 −11bp，落在 ±25bp 內，改判應驗；注意窗口為約 11 個月而非完整 12 個月。",
+   "lastReviewed": "2026-12-11"
   },
   {
    "id": "obs-2026-09-04-3",
@@ -1102,16 +1102,20 @@
    "due": "2026-12-05",
    "status": "觀察中",
    "verdict": "",
-   "verdictDate": ""
+   "verdictDate": "",
+   "reviewNote": "2026-12-11 回訪：到期後第 1 次查證（來源一：WebSearch）：Goldman 稱 2027 年五大超大規模業者資本支出共識約 1.1 兆美元（pymnts）、Vanguard 圖表共識約 1.08 兆，JPMorgan 1.27 兆、S&P 六家 1.3 兆；這些是「超大規模業者資本支出」口徑，與條目的「全球 AI 資本支出」口徑不同（World Trade Securities 估全球 2027 約 2 兆但自稱高於市場），共識中位數仍未取得，維持觀察中；下一輪換來源找全球 AI capex 的共識彙整。",
+   "lastReviewed": "2026-12-11"
   },
   {
    "id": "obs-20260905-3",
    "date": "2026-09-05",
    "text": "第三，Bullhorn 的 Leah Taniguchi 端出的職缺追蹤直接和同一集裡的官方數據對賭：涵蓋所有教育程度的職缺年減 13%，技術工種年增逾 5%、白領年減約 3%，金融、保險與資訊科技職位都在減少，而唯一年增 10% 的營建完全來自 AI 資料中心興建；被追問時她估「扣掉 AI 那一塊」的失業率大約比公布數字高 5 到 10%。這與 Claudia Sahm 依據的失業率 4.1%「又低又穩」是兩個方向的訊號，而 Sahm 自己給了那個增量的到期日——蓋資料中心要很多人，營運不需要。檢驗方式：查美國 JOLTS 的資訊業與金融保險業職缺數，若相對 2026 年 8 月續減且營建職缺續增記應驗，若白領職缺止跌回升記落空，若兩者同向變動記部分應驗（到期 2026-12-05）。",
    "due": "2026-12-05",
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "落空",
+   "verdict": "JOLTS 2026-08→2026-10：金融保險職缺 331k→443k、資訊業 91k→81k，白領合計回升約 24%；營建 262k→259k 未續增（BLS 2026-12-01 新聞稿）。不符「白領續減、營建續增」，依檢驗方式記落空。",
+   "verdictDate": "2026-12-11",
+   "reviewNote": "2026-12-11 回訪：到期後第 1 次查證（來源一：WebFetch BLS JOLTS 2026 年 10 月新聞稿 jolts_12012026 Table 1）：2026 年 8 月→10 月職缺，資訊業 91k→81k（續減）、金融保險 331k→443k（大增）、營建 262k→259k（持平略減）。白領合計 422k→524k 回升、營建未續增，對應檢驗方式「白領職缺止跌回升記落空」，改判落空。",
+   "lastReviewed": "2026-12-11"
   },
   {
    "id": "obs-20260906-1",
@@ -1603,10 +1607,12 @@
    "date": "2026-09-25",
    "text": "前達拉斯聯儲總裁 Robert Kaplan（高盛副董事長，Exchanges at Goldman Sachs）主張市場押的升息次數多於實際會發生的，並給出路徑：九月升息正確，十月傾向跳過，十二月再升一次後停在他估的名目中性利率 4%–4.25% 附近；市場多押的部分是對 Warsh 反應函數與油價衝擊延長的風險溢價。這與 09-18 開帳的 Bill Dudley（一碼不夠、期貨定價三到四次）直接相反。檢驗方式：2026-12-25 當日，查 2026 年 10 月與 12 月兩次 FOMC 決議。十月未升息且 12 月會後聯邦資金目標區間上緣為 4.25% 記應驗；十月即升息，或 12 月會後上緣達 4.50% 以上記落空；兩次都未升息（上緣仍為 4.00%）記部分應驗。（到期 2026-12-25）",
    "due": "2026-12-25",
-   "status": "觀察中",
+   "status": "應驗",
    "source": "Exchanges at Goldman Sachs｜Why Markets May Be Pricing in Too Many Fed Rate Hikes",
-   "reviewNote": "2026-10-29 回訪：10-28 FOMC 維持不變（Yahoo Finance、Fox Business、PBS），Kaplan「十月傾向跳過」那一半成立；應驗另需 12 月會後目標區間上緣為 4.25%，12 月會議未召開，維持觀察中（due 2026-12-25）。",
-   "lastReviewed": "2026-10-29"
+   "reviewNote": "2026-10-29 回訪：10-28 FOMC 維持不變（Yahoo Finance、Fox Business、PBS），Kaplan「十月傾向跳過」那一半成立；應驗另需 12 月會後目標區間上緣為 4.25%，12 月會議未召開，維持觀察中（due 2026-12-25）。\n2026-12-11 回訪：10 月未升息（10-29 回訪已記）；12 月 Axios〈Fed raises rates, sees more to come in 27〉、ABC News、Yahoo Finance 直播頁皆報 2026-12-09 FOMC 一致升息一碼至 4.00%–4.25%，會後上緣 4.25%，兩個條件皆成立，改判應驗。",
+   "lastReviewed": "2026-12-11",
+   "verdict": "10-28 FOMC 維持 3.75%–4.00%、2026-12-09 升息一碼後上緣為 4.25%（Axios、ABC News），與 Kaplan「十月跳過、十二月再升一次」路徑一致。",
+   "verdictDate": "2026-12-11"
   },
   {
    "id": "obs-20260925-2",
@@ -1749,8 +1755,12 @@
    "date": "2026-10-01",
    "text": "Bloomberg Surveillance 的 Stephanie Roth（Wolfe Research）雖認為 PCE 下修後底層通膨只剩約 2.5%，仍預期聯準會至少再升息一次、可能兩次。本條以「年底前至少再升一次」為 claim。檢驗方式：2026-12-18 當日，查 2026 年 10 月與 12 月兩次 FOMC 會議的利率決議。至少一次升息記應驗；兩次都維持不變記落空；有任何一次降息記落空；若 12 月會議延期或當日尚未召開記無法驗證。（到期 2026-12-18）",
    "due": "2026-12-18",
-   "status": "觀察中",
-   "source": "Bloomberg Surveillance｜Bloomberg Surveillance TV: September 30th, 2026"
+   "status": "應驗",
+   "source": "Bloomberg Surveillance｜Bloomberg Surveillance TV: September 30th, 2026",
+   "reviewNote": "2026-12-11 回訪：10 月 FOMC 維持 3.75%–4.00%（既有紀錄），12 月 Axios〈Fed raises rates, sees more to come in 27〉、ABC News、Yahoo Finance 直播頁皆報 2026-12-09 FOMC 一致升息一碼至 4.00%–4.25%；10 月與 12 月合計至少一次升息，改判應驗。",
+   "lastReviewed": "2026-12-11",
+   "verdict": "10 月維持、2026-12-09 升息一碼至 4.00%–4.25%（Axios、ABC News），「年底前至少再升一次」成立。",
+   "verdictDate": "2026-12-11"
   },
   {
    "id": "obs-20261001-3",
@@ -2546,9 +2556,11 @@
    "due": "2026-12-17",
    "source": "Bloomberg Surveillance｜Tech, Markets, and the Midterms",
    "text": "Joe Quinlan（美銀私人銀行，Bloomberg Surveillance）說美銀團隊預期聯準會 12 月再升息一次、3 月再一次。本條以「FOMC 在 2026 年 12 月會議上調升聯邦資金利率目標區間」為 claim。檢驗方式：2026-12-17 當日，查 2026 年 12 月 FOMC 會後聲明；上調目標區間記應驗，維持不變但聲明或點陣圖明確指向進一步升息記部分應驗，維持不變且無升息指引或降息記落空。（到期 2026-12-17）",
-   "status": "觀察中",
-   "lastReviewed": "2026-11-06",
-   "reviewNote": "2026-11-06 回訪：12 月 FOMC 尚未開會；今日 Bloomberg Surveillance TV 中 Evercore 的 Julian Emmanuel 預期 12 月升息、PIMCO 的 Daleep Singh 預期未來一年再升 100 個基點，另一集 Alpine Saxon Woods 的 Sarah Hunt 說市場幾乎已計入 12 月升息。這些是預期不是結果，維持觀察中（due 2026-12-17）。"
+   "status": "應驗",
+   "lastReviewed": "2026-12-11",
+   "reviewNote": "2026-11-06 回訪：12 月 FOMC 尚未開會；今日 Bloomberg Surveillance TV 中 Evercore 的 Julian Emmanuel 預期 12 月升息、PIMCO 的 Daleep Singh 預期未來一年再升 100 個基點，另一集 Alpine Saxon Woods 的 Sarah Hunt 說市場幾乎已計入 12 月升息。這些是預期不是結果，維持觀察中（due 2026-12-17）。\n2026-12-11 回訪：Axios〈Fed raises rates, sees more to come in 27〉、ABC News、Yahoo Finance 直播頁皆報 2026-12-09 FOMC 一致升息一碼至 4.00%–4.25%；claim 為 12 月會議上調目標區間，成立，改判應驗。",
+   "verdict": "2026-12-09 FOMC 以 12-0 升息一碼至 4.00%–4.25%（Axios、ABC News、Yahoo Finance），與美銀「12 月再升一次」相符。",
+   "verdictDate": "2026-12-11"
   },
   {
    "id": "obs-20261104-2",
@@ -2614,7 +2626,11 @@
    "due": "2026-12-18",
    "source": "Forward Guidance｜Long Gold And Short Semis Into Year-End? | Weekly Roundup；Bloomberg Surveillance｜Instant Reaction: US Adds 165,000 Jobs, Topping All Forecasts",
    "text": "Tony Greer 與 Forward Guidance 主持人認為在成長放緩與 AI 泡沫洩氣下，聯準會 12 月升息「幾乎不可能發生」，而市場仍定價約八成機率；同日 Bloomberg Surveillance 的 Stephanie Roth 基本情境是 12 月再升。本條以「2026 年 12 月 FOMC 會議不調升聯邦資金利率目標區間」為 claim。檢驗方式：2026-12-18 當日，查 12 月 FOMC 會後聲明；維持不變或降息記應驗，升息記落空。（到期 2026-12-18）",
-   "status": "觀察中"
+   "status": "落空",
+   "reviewNote": "2026-12-11 回訪：Axios〈Fed raises rates, sees more to come in 27〉、ABC News、Yahoo Finance 直播頁皆報 2026-12-09 FOMC 一致升息一碼至 4.00%–4.25%；claim 為 12 月不升息，不成立，改判落空。",
+   "lastReviewed": "2026-12-11",
+   "verdict": "2026-12-09 FOMC 升息一碼至 4.00%–4.25%（Axios、ABC News），「12 月升息幾乎不可能」未成立。",
+   "verdictDate": "2026-12-11"
   },
   {
    "id": "obs-20261107-2",
@@ -2702,7 +2718,11 @@
    "due": "2026-12-20",
    "source": "Bloomberg Surveillance｜Stocks, Bonds Fall as CPI Data Fuel Fed-Hike Bets",
    "text": "Barclays 的 AJ Roger Docs（轉錄拼法，Bloomberg Surveillance）認為 FOMC 不會跟著 Waller 在 12 月升息 50 個基點。本條以「2026 年 12 月 FOMC 會議的升息幅度小於 50 個基點（含不升息）」為 claim。檢驗方式：查 2026 年 12 月 FOMC 聲明的聯邦資金利率目標區間變動；小於 50 個基點記應驗，50 個基點或以上記落空。（到期 2026-12-20）",
-   "status": "觀察中"
+   "status": "應驗",
+   "reviewNote": "2026-12-11 回訪：Axios〈Fed raises rates, sees more to come in 27〉、ABC News、Yahoo Finance 直播頁皆報 2026-12-09 FOMC 一致升息一碼至 4.00%–4.25%；升幅 25bp 小於 50bp，改判應驗。",
+   "lastReviewed": "2026-12-11",
+   "verdict": "2026-12-09 FOMC 升息 25 個基點（非 50），至 4.00%–4.25%（Axios、ABC News），claim 成立。",
+   "verdictDate": "2026-12-11"
   },
   {
    "id": "obs-20261111-3",
@@ -3387,6 +3407,36 @@
    "source": "Odd Lots｜The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
    "status": "觀察中",
    "text": "Punchbowl News 的 Jake Sherman（Odd Lots）預期傳喚輝達董事會的動議會在新國會下推進，Warren 將出任參院銀行委員會主席、民主黨一月起握有傳票權。本條 claim：三個月內國會會對輝達董事會成員發出傳票或要求其出席聽證。檢驗方式：2027-03-10 前查參眾兩院委員會公告與主要媒體；有任一委員會對輝達董事（黃仁勳以外）發出傳票或舉行其出席作證的聽證記應驗，僅有正式要求函或已排定未舉行記部分應驗，皆無記落空。（到期 2027-03-10）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261211-1",
+   "date": "2026-12-11",
+   "due": "2027-03-20",
+   "source": "Prof G Markets｜Jensen Huang’s Salary Just Got Reduced To $1；Bloomberg Surveillance｜Instant Reaction: Kevin Warsh on Fed Policy；Bloomberg Surveillance｜Bloomberg Surveillance TV: December 9th, 2026",
+   "status": "觀察中",
+   "text": "12 月 9 日的升息被讀成兩個方向：摩根士丹利的 Mike Gapen（Prof G Markets）說升息理由是 AI 投資把潛在成長與中性利率往上推，預期 2027 年再升兩到三次，前費城聯準銀行總裁 Patrick Harker 也預期再升一到兩次；Apollo 的 Torsten Slok 則直說這次升息是錯誤，因為撐住成長的資料中心建設正碰上利差擴大與電力瓶頸，Alpine Saxon Woods 的 Sarah Hunt 也擔心聯準會對已在自我修正的 AI 降溫踩過頭。本條的 claim 是：2027 年 3 月 FOMC 會後聯邦資金目標區間上緣高於 4.25%。檢驗方式：查 2027 年 1 月與 3 月 FOMC 決議；3 月會後上緣達 4.50% 以上記應驗，維持 4.25% 記落空，有任何降息記落空；若 3 月會議為 Warsh 新制下不做利率決議的策略會議，則以 2027-03-20 當日有效的目標區間判定。（到期 2027-03-20）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261211-2",
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "source": "Prof G Markets｜Jensen Huang’s Salary Just Got Reduced To $1；20VC｜20VC: Jensen Huang Grilled By Senate: Can He Come Back?",
+   "status": "觀察中",
+   "text": "Semafor 的 Rohan Goswami（Prof G Markets）指出輝達在延後的 10-Q 中自己把台灣出口管制案的罰款定性為「重大」，以其規模可能是數十億到上百億美元，且公司承認還不知全貌；20VC 的 Rory O'Driscoll 則認為真正的成本在程序與治理折價，而非是否違法。本條的 claim 是：三個月內輝達會揭露或認列這個案子至少 10 億美元的罰款或準備金。檢驗方式：2027-03-11 前查 SEC EDGAR 上輝達的 10-K／10-Q／8-K 與主要媒體；揭露或認列金額 ≥10 億美元記應驗，揭露金額 <10 億美元記落空，至到期日仍未揭露具體金額記無法驗證。（到期 2027-03-11）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261211-3",
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "source": "Bloomberg Surveillance｜Bloomberg Surveillance TV: December 9th, 2026；Invest Like the Best｜Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans",
+   "status": "觀察中",
+   "text": "Alpine Saxon Woods 的 Sarah Hunt（Bloomberg Surveillance TV）把 AI 泡沫定位為「變形」而非破裂，證據之一是記憶體合約價近兩年來首度下跌、新雲端業者開始砍資本支出；Invest Like the Best 的 Spector 兄弟則淨做多算力，認為硬體寒冬要到 2028 年新一代 GPU 大量到貨後才可能出現。兩者對硬體循環的時點不同。本條的 claim 是：記憶體價格的轉折已經開始，2027 年第一季一般型 DRAM 合約價會季減。檢驗方式：2027-03-11 前查 TrendForce 對 2027 年第一季一般型（conventional）DRAM 合約價季變動的最新公布值或預估；下跌逾 3% 記應驗，±3% 以內記部分應驗，上漲逾 3% 記落空。（到期 2027-03-11）",
    "verdict": "",
    "verdictDate": ""
   }
