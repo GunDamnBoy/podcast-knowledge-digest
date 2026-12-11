@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "觀察點只收「可驗證的預測或檢驗點」。**免責聲明、來源標註、管線自檢、純敘述性總結一律不收**——2026-08-10 回填種子時未過濾，08-11 六條改判裡有四條在處理這類雜訊。新增前先問：這句話三個月後有可能被證明是錯的嗎？不能就不要收。",
  "items": [
   {
@@ -1100,11 +1100,11 @@
    "date": "2026-09-05",
    "text": "第二，Dan Skelly 給了一個可以直接對帳賣方共識的數字，而且他把上修講成機制而不是一次預測：摩根士丹利內部對 2027 年 AI 資本支出的估計是 1.5 兆美元，市場共識還在 1.2 兆，而他的團隊把每季往上修戲稱為「季度傳統」，理由是規模法則仍然有效、此刻沒有任何砍資本支出的技術誘因。它是雙向可證偽的——共識要嘛往上追、要嘛 1.5 兆被打臉。同時要注意他自己給的反面：他六月示警的不是需求而是部署，所以若共識沒有上修，要分辨是需求不如預期還是資料中心蓋不完。檢驗方式：查賣方對 2027 年全球 AI 資本支出的共識估計中位數，若已上修到 1.35 兆美元以上記應驗，仍在 1.25 兆以下記落空，介於兩者記部分應驗（到期 2026-12-05）。",
    "due": "2026-12-05",
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": "",
-   "reviewNote": "2026-12-11 回訪：到期後第 1 次查證（來源一：WebSearch）：Goldman 稱 2027 年五大超大規模業者資本支出共識約 1.1 兆美元（pymnts）、Vanguard 圖表共識約 1.08 兆，JPMorgan 1.27 兆、S&P 六家 1.3 兆；這些是「超大規模業者資本支出」口徑，與條目的「全球 AI 資本支出」口徑不同（World Trade Securities 估全球 2027 約 2 兆但自稱高於市場），共識中位數仍未取得，維持觀察中；下一輪換來源找全球 AI capex 的共識彙整。",
-   "lastReviewed": "2026-12-11"
+   "status": "無法驗證",
+   "verdict": "條目指定的口徑是「賣方對 2027 年全球 AI 資本支出的共識估計中位數」，到期後兩輪（12-11 WebSearch：pymnts／Vanguard／S&P；12-12 WebSearch：JPMorgan 經 Investing.com 與 Motley Fool 轉述、UBS、World Trade Securities）都沒有取得這個中位數。取得的只有單家估計：全球口徑 JPMorgan 近 1.4 兆、UBS 1.447 兆、WTS 約 2 兆，都高於 1.35 兆門檻；超大規模業者口徑的共識約 1.1 兆，口徑不同不能代用。缺的是正式的共識中位數，不依方向判應驗。",
+   "verdictDate": "2026-12-12",
+   "reviewNote": "2026-12-11 回訪：到期後第 1 次查證（來源一：WebSearch）：Goldman 稱 2027 年五大超大規模業者資本支出共識約 1.1 兆美元（pymnts）、Vanguard 圖表共識約 1.08 兆，JPMorgan 1.27 兆、S&P 六家 1.3 兆；這些是「超大規模業者資本支出」口徑，與條目的「全球 AI 資本支出」口徑不同（World Trade Securities 估全球 2027 約 2 兆但自稱高於市場），共識中位數仍未取得，維持觀察中；下一輪換來源找全球 AI capex 的共識彙整。\n2026-12-12 回訪：到期後第 2 次查證（來源二：換查詢方向的 WebSearch，取得 fourweekmba 引 Investing.com 的 JPMorgan 報告與 cryptobriefing 轉 Motley Fool 的 JPMorgan 報告）：全球 AI 資本支出口徑的單家估計有 JPMorgan 2027 年近 1.4 兆美元、UBS 1.447 兆、World Trade Securities 約 2 兆（自稱高於市場）；超大規模業者口徑另有 Goldman 1.2 兆、Stifel 1.1 兆、華爾街共識約 1.1 兆。仍沒有任何來源公布條目指定的「賣方全球 AI 資本支出共識中位數」。今天距到期 7 天、為寬限期最後一天，依 DIGEST-PROMPT 第 5 步四條件改判無法驗證。",
+   "lastReviewed": "2026-12-12"
   },
   {
    "id": "obs-20260905-3",
@@ -1132,18 +1132,22 @@
    "date": "2026-09-06",
    "due": "2026-12-06",
    "text": "記憶體漲價會逼出一次幅度顯著的 iPhone 調漲。Bloomberg Surveillance TV 的半導體分析師指出，記憶體價格過去兩季各季增 60–70%、DRAM 與 NAND 一年內漲了三到四倍，而價格並沒有在跌，於是輪到蘋果這類客戶追趕成本；他判斷 iPhone 非漲價不可、幅度得相當顯著，手法會是拉開價格帶——低階盡量少漲以保住銷量、高階起跳價往上推，並指出 Mac 與 iPad 已經漲過、Android 陣營也全面調漲。這是今天唯一一條把上游價格直接推導成下游有日期、有方向之結果的預測。檢驗方式：比對蘋果下一代 iPhone 的官方定價與前一代同階機型，若旗艦起跳價調漲且幅度大於 100 美元記應驗，僅小幅調漲或僅高階調漲記部分應驗，維持原價記落空（到期 2026-12-06）。",
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "部分應驗",
+   "verdict": "iPhone 18 Pro 官方起跳價 1,199 美元，較 iPhone 17 Pro 的 1,099 美元調漲 100 美元（MacRumors 引 Bloomberg Gurman、gadgetreview），方向對、確實因記憶體成本調漲，但幅度未達「大於 100 美元」的應驗門檻，屬小幅調漲。",
+   "verdictDate": "2026-12-12",
+   "reviewNote": "2026-12-12 回訪：WebSearch 取得 MacRumors 2026-09-09（Bloomberg Mark Gurman）與 gadgetreview：iPhone 18 Pro 官方起跳價 1,199 美元，iPhone 17 Pro 為 1,099 美元，調漲 100 美元，未大於 100 美元門檻；Mac、iPad 年內已先漲價。改判部分應驗。",
+   "lastReviewed": "2026-12-12"
   },
   {
    "id": "obs-20260906-3",
    "date": "2026-09-06",
    "due": "2026-12-06",
    "text": "BB 級信用利差是這一輪多空的單一開關，而它至今沒破。Strategas 的 Chris Feron 在 Bloomberg Surveillance TV 指出 BB 級利差本週再創本循環新低，並把它列為當前與 2021 年底到 2022 年那次「聯準會落後曲線」最關鍵的分野（當時兩年期殖利率高出聯邦基金利率約 200 個基點、信用條件明顯惡化）；他同時說明自 2023 年 3 月矽谷銀行事件以來信用一直是這個市場的資產而非負債，已撐了將近三年，一旦失去，型態就會靠向 2018 年秋天——聯準會在弱經濟裡壓得太緊。這條把「股市軟弱是季節性還是循環轉弱」綁在一個每天都有報價的變數上。檢驗方式：查 ICE BofA BB 級美國高收益指數期權調整利差，若期間內未曾自 2026 年 9 月初水準擴大 100 個基點以上記應驗（信用仍是資產），擴大 100 至 200 個基點記部分應驗，擴大逾 200 個基點記落空（到期 2026-12-06）。",
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "應驗",
+   "verdict": "FRED BAMLH0A1HYBB：9 月初 BB 級 OAS 約 1.52%–1.55%，到期前期間最高為 11-20 的 2.29%，最大擴大約 74–77 個基點，未達 100 個基點門檻，依檢驗方式記應驗（信用仍是資產）；注意擴大幅度已不小。",
+   "verdictDate": "2026-12-12",
+   "reviewNote": "2026-12-12 回訪：WebFetch FRED 表格頁 fred.stlouisfed.org/data/BAMLH0A1HYBB（ICE BofA BB US High Yield OAS）：2026-08-31 至 09-08 為 1.52%–1.55%，09-01 至 12-10 期間最高 2.29%（11-20），最新 2.17%（12-09）。期間最大擴大約 74–77 個基點，未達 100 個基點，改判應驗。",
+   "lastReviewed": "2026-12-12"
   },
   {
    "id": "obs-20260907-1",
@@ -1250,7 +1254,9 @@
    "date": "2026-09-10",
    "due": "2026-12-10",
    "status": "觀察中",
-   "text": "第三，荷蘭央行把 78 公噸黃金運離紐約這件事，Robert Armstrong 自己給了唯一的驗證方式：看有沒有別人跟進。他認為這仍落在風險分布的尾端（決策者心裡的美國扣押機率大概只有百分之一、二），但同意這是一個標誌性時刻；Katie Martin 的讀法相反，認為那是「用很乾、很荷蘭的金融語言說我們不信任你們」。檢驗方式：查 2026-09-08 之後是否有第二家已開發國家央行（G10 或歐元區成員國）公開宣布將黃金儲備自紐約聯準銀行運回本國或第三地——有記應驗（Martin 對），沒有記落空（Armstrong 對），僅有國會質詢、提案或討論而無實際運送記部分應驗（到期 2026-12-10）。"
+   "text": "第三，荷蘭央行把 78 公噸黃金運離紐約這件事，Robert Armstrong 自己給了唯一的驗證方式：看有沒有別人跟進。他認為這仍落在風險分布的尾端（決策者心裡的美國扣押機率大概只有百分之一、二），但同意這是一個標誌性時刻；Katie Martin 的讀法相反，認為那是「用很乾、很荷蘭的金融語言說我們不信任你們」。檢驗方式：查 2026-09-08 之後是否有第二家已開發國家央行（G10 或歐元區成員國）公開宣布將黃金儲備自紐約聯準銀行運回本國或第三地——有記應驗（Martin 對），沒有記落空（Armstrong 對），僅有國會質詢、提案或討論而無實際運送記部分應驗（到期 2026-12-10）。",
+   "reviewNote": "2026-12-12 回訪：WebSearch「central bank repatriate gold New York Fed after Dutch central bank 2026」：Fortune 10-18、GIS、goldsilver.com 等都只列法國（2025-07 至 2026-01）與荷蘭（2026-09 宣布），Bundesbank 表示無新的運回計畫、義大利僅有國內壓力；未見 09-08 之後第二家已開發國家央行宣布運出紐約。單次搜尋不足以證明「沒有」，維持觀察中，下一輪直接查德、義、奧、比等央行新聞稿。",
+   "lastReviewed": "2026-12-12"
   },
   {
    "id": "obs-20260911-1",
@@ -1289,8 +1295,8 @@
    "verdict": null,
    "verdictDate": null,
    "text": "第一，**下週的 FOMC 是今天十二集裡最快能對答案的分歧點，而且它是雙重的——升不升是一題，升了之後長端往哪走是另一題，而後者才是真正有人押了具體機制的那一題。** Forward Guidance 的 Felix Jauvin 主張這一輪長端上行由**期限溢酬**主導（他用名目 GDP 對十年期的迴歸推得公允值約 5.8%，等於財政部在硬守至少 100 個基點的人為折價），因此一次性、不帶循環暗示的升息之後，長端殖利率**會回落**；Bloomberg Surveillance TV 的 JP Morgan 資產管理來賓主張相反，認為市場必然把首次升息延伸成循環預期，**長端反而走高**。檢驗方式：查九月 FOMC 決議日與其後五個交易日的 10 年期美債殖利率收盤——若升息且第五個交易日收盤低於決議前一日，記 Felix 應驗、JP Morgan 落空；若升息且高於決議前一日，記 JP Morgan 應驗、Felix 落空；若未升息，兩者皆記無法驗證。（到期 2026-12-12）",
-   "lastReviewed": "2026-10-30",
-   "reviewNote": "2026-09-25 回訪：查美國財政部 Daily Treasury Par Yield Curve 的 10 年期值：決議前一日 09-16 為 5.01%，決議日 09-17 為 4.94%，其後 09-18 5.01%、09-21 4.96%、09-22 4.96%、09-23 5.11%（第四個交易日已高於決議前一日）。檢驗方式指定的是第五個交易日 09-24，該日數值本輪查詢時尚未公布，無法結案；維持觀察中，下次回訪取 09-24 值即可判定。\n2026-10-30 回訪：再查第五個交易日 09-24 的 10 年期值。WebSearch 找到的都是次級來源（octagonai 彙整 CNBC 盤中 5.12%–5.14%、Sigmanomics 5.11%），FRED DGS10 與財政部 Par Yield Curve 的 09-24 官方值仍取不到（FRED CSV 經 WebFetch 回 binary data）。次級來源一致高於決議前一日 09-16 的 5.01%，方向偏向 JP Morgan 應驗、Felix 落空，但官方收盤值未核實，依保守原則不結案；維持觀察中，下次取得官方 09-24 值即可判定。"
+   "lastReviewed": "2026-12-12",
+   "reviewNote": "2026-09-25 回訪：查美國財政部 Daily Treasury Par Yield Curve 的 10 年期值：決議前一日 09-16 為 5.01%，決議日 09-17 為 4.94%，其後 09-18 5.01%、09-21 4.96%、09-22 4.96%、09-23 5.11%（第四個交易日已高於決議前一日）。檢驗方式指定的是第五個交易日 09-24，該日數值本輪查詢時尚未公布，無法結案；維持觀察中，下次回訪取 09-24 值即可判定。\n2026-10-30 回訪：再查第五個交易日 09-24 的 10 年期值。WebSearch 找到的都是次級來源（octagonai 彙整 CNBC 盤中 5.12%–5.14%、Sigmanomics 5.11%），FRED DGS10 與財政部 Par Yield Curve 的 09-24 官方值仍取不到（FRED CSV 經 WebFetch 回 binary data）。次級來源一致高於決議前一日 09-16 的 5.01%，方向偏向 JP Morgan 應驗、Felix 落空，但官方收盤值未核實，依保守原則不結案；維持觀察中，下次取得官方 09-24 值即可判定。\n2026-12-12 回訪：WebFetch FRED 表格頁 fred.stlouisfed.org/data/DGS10 兩次（offset 0 與 100000），頁面約 12 萬字元，回傳只涵蓋 1962–1985 年段，仍取不到 2026-09-24 官方收盤值；次級來源方向同 10-30 紀錄。今天為到期日、仍在寬限期內，維持觀察中，下一輪改查財政部 Daily Treasury Par Yield Curve 的 2026 年 9 月表格。"
   },
   {
    "id": "obs-20260912-2",
@@ -3437,6 +3443,36 @@
    "source": "Bloomberg Surveillance｜Bloomberg Surveillance TV: December 9th, 2026；Invest Like the Best｜Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans",
    "status": "觀察中",
    "text": "Alpine Saxon Woods 的 Sarah Hunt（Bloomberg Surveillance TV）把 AI 泡沫定位為「變形」而非破裂，證據之一是記憶體合約價近兩年來首度下跌、新雲端業者開始砍資本支出；Invest Like the Best 的 Spector 兄弟則淨做多算力，認為硬體寒冬要到 2028 年新一代 GPU 大量到貨後才可能出現。兩者對硬體循環的時點不同。本條的 claim 是：記憶體價格的轉折已經開始，2027 年第一季一般型 DRAM 合約價會季減。檢驗方式：2027-03-11 前查 TrendForce 對 2027 年第一季一般型（conventional）DRAM 合約價季變動的最新公布值或預估；下跌逾 3% 記應驗，±3% 以內記部分應驗，上漲逾 3% 記落空。（到期 2027-03-11）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261212-1",
+   "date": "2026-12-12",
+   "due": "2027-03-12",
+   "source": "The Compound and Friends｜How Far Can Nvidia Fall? With Ankur Crawford and Adam Parker；Prof G Markets｜George Noble: Nvidia Could Fall Another 75%",
+   "status": "觀察中",
+   "text": "Alger 的 Ankur Crawford（The Compound and Friends）把中國與亞洲曝險整塊拿掉後估輝達每股盈餘約 13 美元、底部約 120 美元；George Noble（Prof G Markets）則主張利潤率均值回歸後每股盈餘可能只剩 1.25 美元、公允價值約 25 到 30 美元；節目中股價約 130 美元。本條的 claim 是：2027 年 3 月 12 日前，NVDA 收盤價不會跌破 120 美元。檢驗方式：查 2026-12-11 至 2027-03-12 期間 NVDA 每日收盤最低價；始終不低於 120 美元記應驗，最低收盤介於 65 與 120 美元之間記部分應驗，曾收在 65 美元以下記落空。（到期 2027-03-12）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261212-2",
+   "date": "2026-12-12",
+   "due": "2027-03-12",
+   "source": "The Compound and Friends｜Tom Lee says “This is it.”；Bloomberg Surveillance｜Bloomberg Surveillance TV: December 10th, 2026",
+   "status": "觀察中",
+   "text": "Tom Lee（The Compound and Friends）以 2026 年 11 月 20 日同日出現的 VIX 破 40、AAII 散戶淨看多跌破 −20、標普低於 200 日線 6% 三重訊號類比 2018 年 12 月 24 日的年度低點，主張 2027 年是本益比擴張的一年；Rick Rieder 與 Esther George（Bloomberg Surveillance TV）則指出委員會預期明年再升三碼。本條的 claim 是：標普 500 在 2027-03-12 前不會收在 2026-11-20 的收盤低點之下。檢驗方式：取 S&P 500 在 2026-11-20 的收盤值，與 2026-11-21 至 2027-03-12 期間的最低收盤比較；始終高於記應驗，曾跌破但跌幅在 3% 以內記部分應驗，曾跌破逾 3% 記落空。（到期 2027-03-12）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-20261212-3",
+   "date": "2026-12-12",
+   "due": "2027-03-12",
+   "source": "MacroVoices｜MacroVoices #562 Jim Bianco: Where The Risk Are: FOMC, Encryption, Gold and France",
+   "status": "觀察中",
+   "text": "Jim Bianco（MacroVoices）主張法國是被低估的歐元結構性風險：名目成長 2% 到 2.5%、殖利率 4% 到 4.5%，利率不可持續只會越陷越深，交易表達是放空歐洲主權債與做多美元。本條的 claim 是：三個月內法國 10 年期公債對德國 10 年期公債的利差會擴大。檢驗方式：取 2026-12-11 收盤與 2027-03-12 收盤的法德 10 年期利差（Bloomberg、Investing.com 或 ECB 資料皆可，兩次須同一來源）；擴大 10 個基點以上記應驗，±10 個基點以內記部分應驗，收斂逾 10 個基點記落空。（到期 2027-03-12）",
    "verdict": "",
    "verdictDate": ""
   }
