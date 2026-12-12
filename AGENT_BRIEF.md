@@ -425,8 +425,8 @@ ep["chars"] = len("".join(p for s in ep.get("sections") or [] for p in s.get("pa
   > 而且**它在沙箱裡本來就掛不上**）。照舊版連，會少連兩個關鍵資料夾。
   > 權威在 `kb-core/scripts/podcast/DIGEST-PROMPT.md` 第 0 步。
 - **逐字稿輸出（`~/podcast-transcripts/`）刻意放在 repo 外部**：Public repo ＋ 付費來源全文 ＝ 著作權問題。**不要移進 repo，加 `.gitignore` 也不行。**
-- **FT 存取靠一張會安靜過期的 syndication cookie**（Chrome 未登入 FT）。每次處理 FT 內容都要驗證正文長度（見第 2 節退援第 1 層底下的 FT 特例）；失效就退回第 2 層 podfetch 並在回報中明講。
-- **YouTube 退援層需要 Chrome 已登入**。發現未登入就走下一層並告知，不要代為輸入帳密。
+- **FT 存取靠一張會安靜過期的 syndication cookie**（Chrome 未登入 FT；**排程輪次不走 Chrome**，這條只在互動補跑時相關，2026-12-12）。每次處理 FT 內容都要驗證正文長度（見第 2 節退援第 1 層底下的 FT 特例）；失效就退回第 2 層 podfetch 並在回報中明講。
+- **YouTube 退援層需要 Chrome 已登入**（**排程輪次不走**，2026-12-12）。發現未登入就走下一層並告知，不要代為輸入帳密。
 - **時刻漂移時不要盲目跑 `fix-schedule.sh`**——先照第 2 節「時刻漂移守衛」三項確認成因（設定值錯與機器睡著症狀相同），修錯邊會變成假性修復。
 
 ---
@@ -444,7 +444,7 @@ ep["chars"] = len("".join(p for s in ep.get("sections") or [] for p in s.get("pa
 
 ### 2026-12-12
 
-- **第 1 節 Unhedged 列與第 2 節 FT 特例、YouTube 層**：排程輪次不走 Chrome（擴充讀頁會跳出要人按的權限提示，12-10、12-12 都逾時），只在互動對話補跑。
+- **第 1 節 Unhedged 列、第 2 節 FT 特例與 YouTube 層、第 6 節兩條 Chrome 備忘**：排程輪次不走 Chrome（擴充讀頁會跳出要人按的權限提示，12-10、12-12 都逾時），只在互動對話補跑。
 - **第 1 節 Latent Space 列**補 12-06 起 archive API 回 `robots_disallowed` 的新形態（照入口失效寫）；**MacroVoices 列**補 12-12 列表頁空表格（入口失效）。
 - **11-25 那場改過本檔第 2 節卻沒有在此記一筆**（反覆 FAILED 會遺失的訂正），12-12 補記於此；來歷見 `MAINTENANCE.md` 第 12 節 11-25 列。10-17 那場條目已歸檔至 `MAINTENANCE.md` 第 11 節。
 
