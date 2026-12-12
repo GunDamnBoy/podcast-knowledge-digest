@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "觀察點只收「可驗證的預測或檢驗點」。**免責聲明、來源標註、管線自檢、純敘述性總結一律不收**——2026-08-10 回填種子時未過濾，08-11 六條改判裡有四條在處理這類雜訊。新增前先問：這句話三個月後有可能被證明是錯的嗎？不能就不要收。",
  "items": [
   {
@@ -1154,7 +1154,9 @@
    "date": "2026-09-07",
    "due": "2026-12-07",
    "status": "觀察中",
-   "text": "Axios 共同創辦人 Jim VandeHei 在 Prof G Markets 主張媒體的獲利改善來自成本結構重排而非需求改善——媒體真正的產品是別處拿不到的人驗證內容，其餘工序都是 AI 正在抽乾的大宗商品——並把 Axios Local 的「超級系統」當成這個論點的實作，稱覆蓋 43 個城市、與 OpenAI 等公司合作、很大一部分預計今年底上線。這是一個帶時程與規模的公開承諾，而不是一個態度。檢驗方式：2026-12-07 檢視 Axios 是否已對外宣告 Axios Local 超級系統上線，且 Axios Local 覆蓋城市數是否自 43 城增加；兩者皆成立記應驗，僅其一記部分應驗，皆未發生記落空（到期 2026-12-07）。"
+   "text": "Axios 共同創辦人 Jim VandeHei 在 Prof G Markets 主張媒體的獲利改善來自成本結構重排而非需求改善——媒體真正的產品是別處拿不到的人驗證內容，其餘工序都是 AI 正在抽乾的大宗商品——並把 Axios Local 的「超級系統」當成這個論點的實作，稱覆蓋 43 個城市、與 OpenAI 等公司合作、很大一部分預計今年底上線。這是一個帶時程與規模的公開承諾，而不是一個態度。檢驗方式：2026-12-07 檢視 Axios 是否已對外宣告 Axios Local 超級系統上線，且 Axios Local 覆蓋城市數是否自 43 城增加；兩者皆成立記應驗，僅其一記部分應驗，皆未發生記落空（到期 2026-12-07）。",
+   "lastReviewed": "2026-12-13",
+   "reviewNote": "2026-12-13 回訪：WebSearch「Axios Local expansion new cities December 2026」：Axios 12-09（到期日後兩天）報導 OpenAI 資助 Axios Local 於明年擴展 14 個新市場、總數將達 57；Press Gazette 5 月稿與 Editor & Publisher 稱 2026 年底目標 43 城。至 12-07 實際覆蓋城數是否已超過 43、以及「超級系統」是否已對外宣告上線，兩者都未取得具名來源。今天 − due＝6，寬限期剩兩天；維持觀察中，下一輪須直接查 Axios 官網 Local 城市清單與 VandeHei／Axios Media Trends 對「超級系統」的公告後判定。"
   },
   {
    "id": "obs-20260907-2",
@@ -1295,8 +1297,8 @@
    "verdict": null,
    "verdictDate": null,
    "text": "第一，**下週的 FOMC 是今天十二集裡最快能對答案的分歧點，而且它是雙重的——升不升是一題，升了之後長端往哪走是另一題，而後者才是真正有人押了具體機制的那一題。** Forward Guidance 的 Felix Jauvin 主張這一輪長端上行由**期限溢酬**主導（他用名目 GDP 對十年期的迴歸推得公允值約 5.8%，等於財政部在硬守至少 100 個基點的人為折價），因此一次性、不帶循環暗示的升息之後，長端殖利率**會回落**；Bloomberg Surveillance TV 的 JP Morgan 資產管理來賓主張相反，認為市場必然把首次升息延伸成循環預期，**長端反而走高**。檢驗方式：查九月 FOMC 決議日與其後五個交易日的 10 年期美債殖利率收盤——若升息且第五個交易日收盤低於決議前一日，記 Felix 應驗、JP Morgan 落空；若升息且高於決議前一日，記 JP Morgan 應驗、Felix 落空；若未升息，兩者皆記無法驗證。（到期 2026-12-12）",
-   "lastReviewed": "2026-12-12",
-   "reviewNote": "2026-09-25 回訪：查美國財政部 Daily Treasury Par Yield Curve 的 10 年期值：決議前一日 09-16 為 5.01%，決議日 09-17 為 4.94%，其後 09-18 5.01%、09-21 4.96%、09-22 4.96%、09-23 5.11%（第四個交易日已高於決議前一日）。檢驗方式指定的是第五個交易日 09-24，該日數值本輪查詢時尚未公布，無法結案；維持觀察中，下次回訪取 09-24 值即可判定。\n2026-10-30 回訪：再查第五個交易日 09-24 的 10 年期值。WebSearch 找到的都是次級來源（octagonai 彙整 CNBC 盤中 5.12%–5.14%、Sigmanomics 5.11%），FRED DGS10 與財政部 Par Yield Curve 的 09-24 官方值仍取不到（FRED CSV 經 WebFetch 回 binary data）。次級來源一致高於決議前一日 09-16 的 5.01%，方向偏向 JP Morgan 應驗、Felix 落空，但官方收盤值未核實，依保守原則不結案；維持觀察中，下次取得官方 09-24 值即可判定。\n2026-12-12 回訪：WebFetch FRED 表格頁 fred.stlouisfed.org/data/DGS10 兩次（offset 0 與 100000），頁面約 12 萬字元，回傳只涵蓋 1962–1985 年段，仍取不到 2026-09-24 官方收盤值；次級來源方向同 10-30 紀錄。今天為到期日、仍在寬限期內，維持觀察中，下一輪改查財政部 Daily Treasury Par Yield Curve 的 2026 年 9 月表格。"
+   "lastReviewed": "2026-12-13",
+   "reviewNote": "2026-09-25 回訪：查美國財政部 Daily Treasury Par Yield Curve 的 10 年期值：決議前一日 09-16 為 5.01%，決議日 09-17 為 4.94%，其後 09-18 5.01%、09-21 4.96%、09-22 4.96%、09-23 5.11%（第四個交易日已高於決議前一日）。檢驗方式指定的是第五個交易日 09-24，該日數值本輪查詢時尚未公布，無法結案；維持觀察中，下次回訪取 09-24 值即可判定。\n2026-10-30 回訪：再查第五個交易日 09-24 的 10 年期值。WebSearch 找到的都是次級來源（octagonai 彙整 CNBC 盤中 5.12%–5.14%、Sigmanomics 5.11%），FRED DGS10 與財政部 Par Yield Curve 的 09-24 官方值仍取不到（FRED CSV 經 WebFetch 回 binary data）。次級來源一致高於決議前一日 09-16 的 5.01%，方向偏向 JP Morgan 應驗、Felix 落空，但官方收盤值未核實，依保守原則不結案；維持觀察中，下次取得官方 09-24 值即可判定。\n2026-12-12 回訪：WebFetch FRED 表格頁 fred.stlouisfed.org/data/DGS10 兩次（offset 0 與 100000），頁面約 12 萬字元，回傳只涵蓋 1962–1985 年段，仍取不到 2026-09-24 官方收盤值；次級來源方向同 10-30 紀錄。今天為到期日、仍在寬限期內，維持觀察中，下一輪改查財政部 Daily Treasury Par Yield Curve 的 2026 年 9 月表格。\n2026-12-13 回訪：依上一輪計畫改查財政部 Daily Treasury Par Yield Curve 2026 年 9 月表格（WebFetch TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202609）：頁面為前端載入、回傳只有導覽與「Loading」，無表格；WebSearch 另得 Advisor Perspectives「10 年期 09-25 收在 5.17%」（次級來源、且是第六個交易日非 09-24），FRED 圖頁摘要只到 09-16 的 5.01%。官方 09-24 值仍未取得；方向與 10-30 紀錄一致偏 JP Morgan 應驗。今天 − due＝1，仍在寬限期，維持觀察中；下一輪改查 FRED DGS10 的 fredgraph 圖頁或 H.15 週報（2026-09-25 發布）。"
   },
   {
    "id": "obs-20260912-2",
@@ -1833,8 +1835,12 @@
    "date": "2026-10-04",
    "text": "All-In 的 David Sacks 與 Chamath Palihapitiya 押共和黨守住參議院，Jason Calacanis 引 Polymarket（民主黨拿下參議院約 63%）預測民主黨橫掃。本條以「共和黨在 2026 年期中選舉後仍握有參議院多數」為 claim。檢驗方式：2026-12-15 當日，查 2026 年 11 月 3 日期中選舉後第 120 屆國會參議院的席次歸屬（含副總統破平局）；共和黨過半記應驗，50 比 50 由共和黨副總統破平局記部分應驗，民主黨過半記落空，仍有席次未定且影響多數歸屬記無法驗證。（到期 2026-12-15）",
    "due": "2026-12-15",
-   "status": "觀察中",
-   "source": "All-In Podcast｜Trump's Super Intelligence Summit, AI Safety Accord, GDP Beats, Midterm Predictions"
+   "status": "落空",
+   "source": "All-In Podcast｜Trump's Super Intelligence Summit, AI Safety Accord, GDP Beats, Midterm Predictions",
+   "lastReviewed": "2026-12-13",
+   "reviewNote": "2026-12-13 回訪：WebSearch「2026 midterm election results Senate majority House majority control」：NPR（依美聯社判定）11-04 報導民主黨同時拿下參眾兩院，參議院翻轉北卡、南卡、俄亥俄、德州、堪薩斯、愛荷華、緬因七席，AP 計 54–44 尚有阿拉斯加、密西西比兩席未定（不影響多數歸屬）；眾議院 AP／NYT 計民主黨 228–139、多席未定但已過半。結果已確定、不待 12-15，改判落空。",
+   "verdict": "期中選舉後民主黨取得參議院多數（AP 計 54 席以上，未定的兩席不影響歸屬），共和黨未守住參議院。",
+   "verdictDate": "2026-12-13"
   },
   {
    "id": "obs-20261004-2",
@@ -1905,8 +1911,12 @@
    "date": "2026-10-07",
    "text": "Signum Global 的 George Pollock 改判民主黨可能在期中選舉橫掃國會兩院，連德州都可能翻藍。本條以「2026 年 11 月期中選舉後，民主黨同時取得眾議院與參議院多數」為 claim。檢驗方式：查選後兩院席次結果（以美聯社宣布為準）；兩院皆取得多數記應驗，只取得其中一院記部分應驗，兩院皆未取得記落空；德州聯邦參議員席次由民主黨拿下另行記於 verdict。（到期 2026-12-15）",
    "due": "2026-12-15",
-   "status": "觀察中",
-   "source": "Bloomberg Surveillance｜Bloomberg Surveillance TV: October 6th, 2026"
+   "status": "應驗",
+   "source": "Bloomberg Surveillance｜Bloomberg Surveillance TV: October 6th, 2026",
+   "lastReviewed": "2026-12-13",
+   "reviewNote": "2026-12-13 回訪：WebSearch「2026 midterm election results Senate majority House majority control」：NPR（依美聯社判定）11-04 報導民主黨同時拿下參眾兩院，參議院翻轉北卡、南卡、俄亥俄、德州、堪薩斯、愛荷華、緬因七席，AP 計 54–44 尚有阿拉斯加、密西西比兩席未定（不影響多數歸屬）；眾議院 AP／NYT 計民主黨 228–139、多席未定但已過半。結果已確定，改判應驗。",
+   "verdict": "民主黨同時取得眾議院與參議院多數（AP 判定）；德州聯邦參議員席次亦由民主黨拿下（NPR 列為七個翻轉州之一）。",
+   "verdictDate": "2026-12-13"
   },
   {
    "id": "obs-20261007-2",
@@ -1965,8 +1975,12 @@
    "date": "2026-10-09",
    "text": "Wolf Research 的 Tobin Marcus 在 Bloomberg Surveillance 認為期中選舉接近擲銅板、略偏共和黨，市場押注民主黨橫掃國會的共識被高估。本條以「民主黨未能同時拿下眾議院與參議院多數」為 claim。檢驗方式：2026-12-15 當日查 2026 年 11 月期中選舉結果；共和黨至少保住一院多數記應驗，民主黨同時拿下兩院多數記落空，若仍有決定兩院歸屬的席次未定記無法驗證。（到期 2026-12-15）",
    "due": "2026-12-15",
-   "status": "觀察中",
-   "source": "Bloomberg Surveillance｜Bond Volatility and Energy Flows"
+   "status": "落空",
+   "source": "Bloomberg Surveillance｜Bond Volatility and Energy Flows",
+   "lastReviewed": "2026-12-13",
+   "reviewNote": "2026-12-13 回訪：WebSearch「2026 midterm election results Senate majority House majority control」：NPR（依美聯社判定）11-04 報導民主黨同時拿下參眾兩院，參議院翻轉北卡、南卡、俄亥俄、德州、堪薩斯、愛荷華、緬因七席，AP 計 54–44 尚有阿拉斯加、密西西比兩席未定（不影響多數歸屬）；眾議院 AP／NYT 計民主黨 228–139、多席未定但已過半。結果已確定，改判落空。",
+   "verdict": "民主黨同時拿下眾議院與參議院多數（AP 判定），「民主黨未能橫掃兩院」不成立。",
+   "verdictDate": "2026-12-13"
   },
   {
    "id": "obs-20261009-3",
@@ -3473,6 +3487,36 @@
    "source": "MacroVoices｜MacroVoices #562 Jim Bianco: Where The Risk Are: FOMC, Encryption, Gold and France",
    "status": "觀察中",
    "text": "Jim Bianco（MacroVoices）主張法國是被低估的歐元結構性風險：名目成長 2% 到 2.5%、殖利率 4% 到 4.5%，利率不可持續只會越陷越深，交易表達是放空歐洲主權債與做多美元。本條的 claim 是：三個月內法國 10 年期公債對德國 10 年期公債的利差會擴大。檢驗方式：取 2026-12-11 收盤與 2027-03-12 收盤的法德 10 年期利差（Bloomberg、Investing.com 或 ECB 資料皆可，兩次須同一來源）；擴大 10 個基點以上記應驗，±10 個基點以內記部分應驗，收斂逾 10 個基點記落空。（到期 2027-03-12）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-2026-12-13-1",
+   "date": "2026-12-13",
+   "due": "2027-03-13",
+   "source": "Prof G Markets｜Ed Elson’s Market Predictions For 2027；Masters in Business｜Former SEC Chair Warns of AI Bubble: Masters in Business with Gary Gensler",
+   "status": "觀察中",
+   "text": "Ed Elson（Prof G Markets）預期明年會有多家新雲業者違約並可能聲請破產，點名 CoreWeave、Nebius、IREN、Applied Digital、Cipher Digital、TeraWulf 與 Core Scientific；Gary Gensler（Masters in Business）則認為 CoreWeave 這類槓桿還不到 2008 年的程度。本條的 claim 是：2027 年 3 月 13 日前，Elson 點名的七家之中至少一家發生信用事件。檢驗方式：查 2026-12-13 至 2027-03-13 期間七家公司的 8-K、新聞稿與主要媒體；任一家聲請破產、未按期支付債息或本金、或完成困境債務交換（distressed exchange）記應驗；無上述事件但至少一家被主要評等機構調降至 CCC 級以下或宣布債務重組談判記部分應驗；皆未發生記落空。（到期 2027-03-13）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-2026-12-13-2",
+   "date": "2026-12-13",
+   "due": "2027-03-12",
+   "source": "Prof G Markets｜Ed Elson’s Market Predictions For 2027；Masters in Business｜Former SEC Chair Warns of AI Bubble: Masters in Business with Gary Gensler",
+   "status": "觀察中",
+   "text": "Ed Elson（Prof G Markets）說債券是 2027 年的年度資產，節目中 30 年期公債殖利率約 5.3%；Gary Gensler（Masters in Business）則認為殖利率有理由進一步走高。本條以 Elson 的主張為 claim：三個月內 30 年期美債殖利率會下降。檢驗方式：取美國財政部 Daily Treasury Par Yield Curve 的 30 年期殖利率，比較 2026-12-11 與 2027-03-12 兩日收盤值（兩次須同一來源；財政部頁取不到時改用 FRED DGS30）；下降 15 個基點以上記應驗，變動在 ±15 個基點以內記部分應驗，上升逾 15 個基點記落空。（到期 2027-03-12）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-2026-12-13-3",
+   "date": "2026-12-13",
+   "due": "2027-03-13",
+   "source": "All-In Podcast｜Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+   "status": "觀察中",
+   "text": "All-In 的主持人們指出，川習釜山協議把美國商務部的「關聯企業規則」延到 2027 年 1 月 10 日、換取中國暫緩稀土管制，而國會正想在 NDAA 加入更多對中限制，中國商務部門已表態會報復，主持人判斷明年爆發貿易戰的機率很高。本條的 claim 是：2027 年 1 月 10 日到期時休兵不會被延長，中國會在 2027 年 3 月 13 日前重新實施或擴大稀土出口管制。檢驗方式：查 2027-01-10 前後美國商務部與中國商務部的公告；休兵未獲延長且中國在 2027-03-13 前宣布恢復或擴大稀土（或磁材）出口管制記應驗；休兵未延長但中國未恢復管制，或休兵延長但中國另對部分品項加管制，記部分應驗；休兵延長且中國未加任何稀土管制記落空。（到期 2027-03-13）",
    "verdict": "",
    "verdictDate": ""
   }
