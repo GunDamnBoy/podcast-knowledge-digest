@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "觀察點只收「可驗證的預測或檢驗點」。**免責聲明、來源標註、管線自檢、純敘述性總結一律不收**——2026-08-10 回填種子時未過濾，08-11 六條改判裡有四條在處理這類雜訊。新增前先問：這句話三個月後有可能被證明是錯的嗎？不能就不要收。",
  "items": [
   {
@@ -1153,26 +1153,34 @@
    "id": "obs-20260907-1",
    "date": "2026-09-07",
    "due": "2026-12-07",
-   "status": "觀察中",
+   "status": "落空",
    "text": "Axios 共同創辦人 Jim VandeHei 在 Prof G Markets 主張媒體的獲利改善來自成本結構重排而非需求改善——媒體真正的產品是別處拿不到的人驗證內容，其餘工序都是 AI 正在抽乾的大宗商品——並把 Axios Local 的「超級系統」當成這個論點的實作，稱覆蓋 43 個城市、與 OpenAI 等公司合作、很大一部分預計今年底上線。這是一個帶時程與規模的公開承諾，而不是一個態度。檢驗方式：2026-12-07 檢視 Axios 是否已對外宣告 Axios Local 超級系統上線，且 Axios Local 覆蓋城市數是否自 43 城增加；兩者皆成立記應驗，僅其一記部分應驗，皆未發生記落空（到期 2026-12-07）。",
-   "lastReviewed": "2026-12-13",
-   "reviewNote": "2026-12-13 回訪：WebSearch「Axios Local expansion new cities December 2026」：Axios 12-09（到期日後兩天）報導 OpenAI 資助 Axios Local 於明年擴展 14 個新市場、總數將達 57；Press Gazette 5 月稿與 Editor & Publisher 稱 2026 年底目標 43 城。至 12-07 實際覆蓋城數是否已超過 43、以及「超級系統」是否已對外宣告上線，兩者都未取得具名來源。今天 − due＝6，寬限期剩兩天；維持觀察中，下一輪須直接查 Axios 官網 Local 城市清單與 VandeHei／Axios Media Trends 對「超級系統」的公告後判定。"
+   "lastReviewed": "2026-12-14",
+   "reviewNote": "2026-12-13 回訪：WebSearch「Axios Local expansion new cities December 2026」：Axios 12-09（到期日後兩天）報導 OpenAI 資助 Axios Local 於明年擴展 14 個新市場、總數將達 57；Press Gazette 5 月稿與 Editor & Publisher 稱 2026 年底目標 43 城。至 12-07 實際覆蓋城數是否已超過 43、以及「超級系統」是否已對外宣告上線，兩者都未取得具名來源。今天 − due＝6，寬限期剩兩天；維持觀察中，下一輪須直接查 Axios 官網 Local 城市清單與 VandeHei／Axios Media Trends 對「超級系統」的公告後判定。\n2026-12-14 回訪：WebFetch Axios 2026-12-09 原文（axios.com/2026/12/09/openai-axios-local-expansion-14-new-markets）並以 WebSearch 交叉 fourweekmba、Editor & Publisher：擴張前 43 城、14 城明年上線、超級系統仍在建構，與 12-13 的次級來源一致；兩項皆未發生，改判落空。",
+   "verdict": "依 Axios 自家 2026-12-09 報導〈OpenAI funds Axios Local expansion to 14 new markets〉：2026 年那輪擴張後 Axios Local 為 43 個社區，新增的 14 個市場要到 2027 年才上線（屆時共 57）；「Local Super System」在該文中是「help Axios build」的建構中系統、未宣告上線。到期日 2026-12-07 時覆蓋城市數未自 43 增加、超級系統未宣告上線，兩項皆未發生，照檢驗方式記落空。",
+   "verdictDate": "2026-12-14"
   },
   {
    "id": "obs-20260907-2",
    "date": "2026-09-07",
    "due": "2026-12-07",
-   "status": "觀察中",
+   "status": "無法驗證",
    "text": "We Study Billionaires (TIP) 拆解 Uber 的自駕曝險，算出真正直接暴露在無人計程車競爭下的約是營業利益的 9%（含郊區至多 18%），並援引 Uber 財務長「未來五年 AV 對量體 relatively immaterial」的說法，同時指出 Waymo 每週約 50 萬趟對 Uber 每天 4,000 萬趟、自駕行程約佔全球叫車量的千分之一。這是一個關於速度而非方向的賭注：不否認自駕會來，只主張它來得比估值隱含的慢。檢驗方式：2026-12-07 檢視 Uber 最近一期財報揭露的美國 Mobility 行程量或預訂金額年增率，若仍為正成長且未較前一季減速超過 5 個百分點記應驗，減速幅度介於 5 至 10 個百分點記部分應驗，轉為衰退或減速超過 10 個百分點記落空（到期 2026-12-07）。",
-   "lastReviewed": "2026-12-09",
-   "reviewNote": "2026-12-09 回訪：WebFetch Uber Q3 2026 與 Q2 2026 財報新聞稿（Seeking Alpha 轉載）：全球 Mobility 總預訂 Q3 年增 18%（固定匯率 17%），Q2 年增 22%（固定匯率 20%），減速 3–4 個百分點、仍正成長；但檢驗口徑是「美國」Mobility，新聞稿未拆出美國數字，不改判，維持觀察中，下次查 10-Q 的地區拆分。"
+   "lastReviewed": "2026-12-14",
+   "reviewNote": "2026-12-09 回訪：WebFetch Uber Q3 2026 與 Q2 2026 財報新聞稿（Seeking Alpha 轉載）：全球 Mobility 總預訂 Q3 年增 18%（固定匯率 17%），Q2 年增 22%（固定匯率 20%），減速 3–4 個百分點、仍正成長；但檢驗口徑是「美國」Mobility，新聞稿未拆出美國數字，不改判，維持觀察中，下次查 10-Q 的地區拆分。\n2026-12-14 回訪：WebFetch Uber Q3 2026 法說會逐字稿（s23.q4cdn.com …/Uber-Q3-Earnings-Call-Transcript.pdf）：無美國或美加 Mobility 的行程量／預訂年增率，僅定性說美國成長小幅放緩、幅度小於國際；WebSearch 亦未見 10-Q 地區拆分的預訂數字。今天 − due＝7（寬限期最後一天），已過 due、兩輪不同來源、仍缺數值，依第 5 步四條件改判無法驗證。",
+   "verdict": "檢驗口徑是 Uber「美國」Mobility 行程量或預訂金額年增率，兩輪各試不同來源都取不到：2026-12-09 查 Q3／Q2 財報新聞稿（只有全球 Mobility 預訂 Q3 +18%、Q2 +22%，未拆美國）；2026-12-14 查 Q3 2026 法說會逐字稿（q4cdn PDF），財務長只說美國 Mobility「Growth moderated a bit in Q3, but not as much as in the international markets」，未給任何美國年增率數字。缺的是美國 Mobility 的 Q3 與 Q2 年增率，不依方向推論改判。",
+   "verdictDate": "2026-12-14"
   },
   {
    "id": "obs-20260907-3",
    "date": "2026-09-07",
    "due": "2026-12-07",
-   "status": "觀察中",
-   "text": "同一集指出 Waymo 已於七月底通知終止 Austin 與 Atlanta 的獨家合作、並計畫在合約 2028 年初到期後推自家 App，而 Uber 的對策是把自駕夥伴從 14 家擴到 20 家以上以維持中立聚合者的位置。主持人自己承認的最壞情境不是 Uber 歸零，而是一場由不需要獲利的對手發動的長期補貼戰。中立聚合者論點成立與否，取決於 AV 廠商是否繼續選擇掛在 Uber 網路上。檢驗方式：2026-12-07 檢視 Uber 公告的自駕合作夥伴家數是否仍在 20 家以上，且是否未出現第二家主要 AV 業者宣布終止與 Uber 的合作；兩者皆成立記應驗，家數維持但出現第二家終止記部分應驗，家數減少且有新的終止記落空（到期 2026-12-07）。"
+   "status": "應驗",
+   "text": "同一集指出 Waymo 已於七月底通知終止 Austin 與 Atlanta 的獨家合作、並計畫在合約 2028 年初到期後推自家 App，而 Uber 的對策是把自駕夥伴從 14 家擴到 20 家以上以維持中立聚合者的位置。主持人自己承認的最壞情境不是 Uber 歸零，而是一場由不需要獲利的對手發動的長期補貼戰。中立聚合者論點成立與否，取決於 AV 廠商是否繼續選擇掛在 Uber 網路上。檢驗方式：2026-12-07 檢視 Uber 公告的自駕合作夥伴家數是否仍在 20 家以上，且是否未出現第二家主要 AV 業者宣布終止與 Uber 的合作；兩者皆成立記應驗，家數維持但出現第二家終止記部分應驗，家數減少且有新的終止記落空（到期 2026-12-07）。",
+   "verdict": "家數：Uber 在 2025 年報期已公告 20 家自駕合作夥伴，TechCrunch 2026-08-01 的 Uber 自駕交易追蹤稱已超過 30 家，Q3 2026 法說會（2026-11-04）仍點名 Waymo、Zoox、Motional、WeRide、Baidu、Nuro、Avride、Pony、Momenta、Rivian、Waabi、Wayve 等，無減少跡象；終止：查得的終止僅 Waymo 一家（6 月結束 Phoenix、7 月通知 2028 年起結束 Austin／Atlanta 獨家），未見第二家主要 AV 業者宣布終止。兩者皆成立，照檢驗方式記應驗。",
+   "verdictDate": "2026-12-14",
+   "lastReviewed": "2026-12-14",
+   "reviewNote": "2026-12-14 回訪：WebSearch「Uber autonomous vehicle partners number」「autonomous vehicle company ends partnership with Uber 2026」＋WebFetch Uber Q3 2026 法說會逐字稿：家數維持 20 家以上、除 Waymo 外無其他主要 AV 業者終止合作，改判應驗。"
   },
   {
    "id": "obs-20260908-1",
@@ -1180,17 +1188,21 @@
    "text": "20VC 的 JD（Town 創辦人）主張前沿以下的 AI 任務價格每 9 到 12 個月腰斬，因此整批 AI 應用層新創可以照 18 個月後 20–30% 毛利定價、中間先補貼。這是一個帶自證偽條件的成本結構賭注：若價格降幅遠不及此，整個「先補貼、等成本曲線」的策略就失去前提。檢驗方式：2026-12-08 當日，比較 OpenAI 與 Anthropic 旗艦模型公告的每百萬輸出 token 單價相對 2026-09-08 的變化，跌幅達三成以上記部分應驗，持平或上漲記落空（到期 2026-12-08）。",
    "due": "2026-12-08",
    "status": "觀察中",
-   "source": "20VC 2026-09-07"
+   "source": "20VC 2026-09-07",
+   "lastReviewed": "2026-12-14",
+   "reviewNote": "2026-12-14 回訪：基準（2026-09 上旬）兩家旗艦每百萬輸出 token 皆 $50（GPT-6 Astra；Claude Fable 5，見 9 月的第三方價格彙整）；現價 WebFetch 官方頁：OpenAI gpt-6.3-astra $40、Anthropic Claude Fable 5.2 $40，跌約 20%。檢驗方式只定義「跌幅 ≥30% 記部分應驗」與「持平或上漲記落空」，跌 20% 落在兩者之間、未定義，不自行補規則；維持觀察中，需人判定（今天 − due＝6，12-16 起閘門會 FAIL）。"
   },
   {
    "id": "obs-20260908-2",
    "date": "2026-09-08",
    "text": "Odd Lots 來賓 Oliver 主張沒有任何人在擋「取消百元鈔」，因為這件事根本沒被正式提起，真正的障礙是各國之間的鑄幣稅分配與集體行動問題。這條的反面很乾淨：只要主要發鈔國之一出現任何限制高面額紙鈔的正式提案或官方研議，「連討論都不存在」這個判斷就被推翻。檢驗方式：2026-12-08 當日，查聯準會、ECB、英格蘭銀行是否有關於高面額紙鈔停產或限制的官方文件或正式提案，有記落空，完全沒有記應驗（到期 2026-12-08）。",
    "due": "2026-12-08",
-   "status": "觀察中",
+   "status": "應驗",
    "source": "Odd Lots 2026-09-07",
-   "lastReviewed": "2026-12-09",
-   "reviewNote": "2026-12-09 回訪：WebSearch「Federal Reserve ECB Bank of England proposal discontinue $100 bill high-denomination banknotes 2026」：結果僅見 2016 年 Summers 與歐元 500 元鈔的舊討論，未見 2026-09-08 之後三家央行的正式提案或官方文件；單次搜尋不足以證明「沒有」，維持觀察中，下次直接查三家央行官網新聞稿。"
+   "lastReviewed": "2026-12-14",
+   "reviewNote": "2026-12-09 回訪：WebSearch「Federal Reserve ECB Bank of England proposal discontinue $100 bill high-denomination banknotes 2026」：結果僅見 2016 年 Summers 與歐元 500 元鈔的舊討論，未見 2026-09-08 之後三家央行的正式提案或官方文件；單次搜尋不足以證明「沒有」，維持觀察中，下次直接查三家央行官網新聞稿。\n2026-12-14 回訪：WebSearch「central bank proposal withdraw high-denomination banknotes 2026 Federal Reserve $100 / BoE £50 / ECB €200」：結果為 2016 年 €500 舊案、評論文章，以及 Central Banking 2026 年 10–12 月鈔券彙整、ECB 新鈔設計入圍、BoE 新鈔動物圖案等例行消息，無高面額限制提案；改判應驗。",
+   "verdict": "兩輪各用不同查法都未見 2026-09-08 至 12-08 期間聯準會、ECB、英格蘭銀行有限制或停產高面額紙鈔的正式提案或官方文件：12-09 查三家央行相關提案的一般搜尋（只見 2016 年舊討論）；12-14 查 Central Banking 的鈔券季度彙整（含 2026 年 10–12 月）與 ECB 新系列鈔券進度報導（新系列照常設計，未提縮減面額）。照檢驗方式「完全沒有記應驗」改判；判定基於未見反證，若日後發現期間內有正式提案可推翻。",
+   "verdictDate": "2026-12-14"
   },
   {
    "id": "obs-20260908-3",
@@ -3517,6 +3529,16 @@
    "source": "All-In Podcast｜Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
    "status": "觀察中",
    "text": "All-In 的主持人們指出，川習釜山協議把美國商務部的「關聯企業規則」延到 2027 年 1 月 10 日、換取中國暫緩稀土管制，而國會正想在 NDAA 加入更多對中限制，中國商務部門已表態會報復，主持人判斷明年爆發貿易戰的機率很高。本條的 claim 是：2027 年 1 月 10 日到期時休兵不會被延長，中國會在 2027 年 3 月 13 日前重新實施或擴大稀土出口管制。檢驗方式：查 2027-01-10 前後美國商務部與中國商務部的公告；休兵未獲延長且中國在 2027-03-13 前宣布恢復或擴大稀土（或磁材）出口管制記應驗；休兵未延長但中國未恢復管制，或休兵延長但中國另對部分品項加管制，記部分應驗；休兵延長且中國未加任何稀土管制記落空。（到期 2027-03-13）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-2026-12-14-1",
+   "date": "2026-12-14",
+   "due": "2027-03-14",
+   "source": "We Study Billionaires (TIP)｜RWH075: What I Learned In 2026 w/ William Green",
+   "status": "觀察中",
+   "text": "巴菲特辭世後，William Green 與 Chris Davis（波克夏董事，2023 年片段）都主張波克夏的價值在一套由董事會守護、不隨華爾街潮流改變的文化：不開法說會、為現有股東而非在乎季度預估的人工作、絕不做會害死自己的決定。本條的 claim 是：Greg Abel 主導的波克夏在 2027 年 3 月 14 日前不會改變這三項對外做法——不開始舉辦季度法說會、不提供盈餘財測、不宣布發放現金股利。檢驗方式：查 2026-12-14 至 2027-03-14 期間波克夏的新聞稿、8-K、2026 年報與致股東信；三項皆未發生記應驗，僅表態研議而未實施記部分應驗，任一項實際發生記落空。（到期 2027-03-14）",
    "verdict": "",
    "verdictDate": ""
   }
