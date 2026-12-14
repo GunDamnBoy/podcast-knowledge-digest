@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-13T19:11:43+00:00",
- "updatedLabel": "12/14 03:11",
+ "updated": "2026-12-14T19:13:26+00:00",
+ "updatedLabel": "12/15 03:13",
  "days": [
+  {
+   "date": "2026-12-15",
+   "label": "2026年12月15日（週二）",
+   "short": "12/15 週二",
+   "episodeCount": 4,
+   "shows": [
+    "Bloomberg Surveillance",
+    "Odd Lots",
+    "Prof G Markets",
+    "20VC"
+   ],
+   "file": "data/2026-12-15.json"
+  },
   {
    "date": "2026-12-14",
    "label": "2026年12月14日（週一）",
@@ -1987,5 +2000,5 @@
    ]
   }
  ],
- "count": 136
+ "count": 137
 }
