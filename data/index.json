@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-14T19:13:26+00:00",
- "updatedLabel": "12/15 03:13",
+ "updated": "2026-12-15T21:00:43+00:00",
+ "updatedLabel": "12/16 05:00",
  "days": [
+  {
+   "date": "2026-12-16",
+   "label": "2026年12月16日（週三）",
+   "short": "12/16 週三",
+   "episodeCount": 6,
+   "shows": [
+    "Bloomberg Surveillance",
+    "The Compound and Friends",
+    "Prof G Markets",
+    "Invest Like the Best",
+    "Exchanges at Goldman Sachs"
+   ],
+   "file": "data/2026-12-16.json"
+  },
   {
    "date": "2026-12-15",
    "label": "2026年12月15日（週二）",
@@ -2000,5 +2014,5 @@
    ]
   }
  ],
- "count": 137
+ "count": 138
 }
