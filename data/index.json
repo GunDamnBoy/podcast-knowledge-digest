@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-15T21:00:43+00:00",
- "updatedLabel": "12/16 05:00",
+ "updated": "2026-12-16T19:10:23+00:00",
+ "updatedLabel": "12/17 03:10",
  "days": [
+  {
+   "date": "2026-12-17",
+   "label": "2026年12月17日（週四）",
+   "short": "12/17 週四",
+   "episodeCount": 8,
+   "shows": [
+    "Bloomberg Surveillance",
+    "Unhedged (FT)",
+    "The Compound and Friends",
+    "Prof G Markets",
+    "Latent Space",
+    "In Good Company"
+   ],
+   "file": "data/2026-12-17.json"
+  },
   {
    "date": "2026-12-16",
    "label": "2026年12月16日（週三）",
@@ -2014,5 +2029,5 @@
    ]
   }
  ],
- "count": 138
+ "count": 139
 }
