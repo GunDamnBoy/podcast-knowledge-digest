@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "觀察點只收「可驗證的預測或檢驗點」。**免責聲明、來源標註、管線自檢、純敘述性總結一律不收**——2026-08-10 回填種子時未過濾，08-11 六條改判裡有四條在處理這類雜訊。新增前先問：這句話三個月後有可能被證明是錯的嗎？不能就不要收。",
  "items": [
   {
@@ -1048,8 +1048,12 @@
    "id": "obs-2026-09-03-3",
    "date": "2026-09-03",
    "due": "2026-12-15",
-   "status": "觀察中",
-   "text": "2026 是農機循環的谷底。John Deere 董事長兼執行長 John May 在 In Good Company 做出這個宣告，而且把依據限定在供給端自己能控制的變數上：公司刻意讓產量低於零售需求以消化二手庫存，目前二手庫存水位已回到循環谷底該有的樣子，加上大宗商品價格比一年前高。他同時承認需求端的成因是外生且未解決——穀物貿易流全球性中斷，俄羅斯已完全退出、烏克蘭受戰事干擾、伊朗戰事牽動化肥與燃料。這條值得收是因為它是一個把循環判斷押在存貨變數上、而下一份季報就會揭曉的宣告。檢驗方式：取 Deere 2026 會計年度第四季財報（約 2026 年 11 月下旬公告）的生產與精準農業（Production & Precision Ag）部門淨銷售年增率，轉正或公司明確指引 2027 年成長記應驗，再度下修 2027 展望記落空，持平記部分應驗（到期 2026-12-15）。"
+   "status": "應驗",
+   "text": "2026 是農機循環的谷底。John Deere 董事長兼執行長 John May 在 In Good Company 做出這個宣告，而且把依據限定在供給端自己能控制的變數上：公司刻意讓產量低於零售需求以消化二手庫存，目前二手庫存水位已回到循環谷底該有的樣子，加上大宗商品價格比一年前高。他同時承認需求端的成因是外生且未解決——穀物貿易流全球性中斷，俄羅斯已完全退出、烏克蘭受戰事干擾、伊朗戰事牽動化肥與燃料。這條值得收是因為它是一個把循環判斷押在存貨變數上、而下一份季報就會揭曉的宣告。檢驗方式：取 Deere 2026 會計年度第四季財報（約 2026 年 11 月下旬公告）的生產與精準農業（Production & Precision Ag）部門淨銷售年增率，轉正或公司明確指引 2027 年成長記應驗，再度下修 2027 展望記落空，持平記部分應驗（到期 2026-12-15）。",
+   "lastReviewed": "2026-12-18",
+   "reviewNote": "2026-12-18 回訪：WebSearch Deere Q4 FY26 財報（SEC 8-K Exhibit 99.1、PR Newswire 2026-11-25、Zacks）：PPA 第四季淨銷售 40.18 億美元、年減 15%；2027 指引 PPA 淨銷售 +5%–15%、營業利益率 12.5%–14.5%。依檢驗方式「或公司明確指引 2027 年成長」改判應驗。",
+   "verdict": "Deere 2026 會計年度第四季（2026-11-25 公布）生產與精準農業部門淨銷售年減 15%（4,018 vs 4,740 百萬美元），但公司明確指引 2027 年該部門淨銷售成長 5%–15%；檢驗方式寫「轉正或公司明確指引 2027 年成長記應驗」，後者成立。",
+   "verdictDate": "2026-12-18"
   },
   {
    "id": "obs-2026-09-04-1",
@@ -1308,23 +1312,23 @@
    "id": "obs-20260911-3",
    "date": "2026-09-11",
    "due": "2026-12-11",
-   "status": "觀察中",
-   "verdict": null,
-   "verdictDate": null,
+   "status": "部分應驗",
+   "verdict": "未見 Progressive 以外的大型保險公司轉移量能（核心證偽條件未觸發，偏 Mahncke），但報表口徑的美國保險量年減只從 Q4 FY26 的 −7.5% 微幅收斂到 Q1 FY27 的 −7.1%，仍深於 Q3 FY26 的 −4.2%；排除單一客戶後由 +2.3% 升到 +3.6%。「未出現」成立、「年減收斂」僅邊際成立，記部分應驗。",
+   "verdictDate": "2026-12-18",
    "text": "第三，Copart 的護城河爭論被壓縮成一個非常乾淨的二元問題。Daniel Mahncke（We Study Billionaires）主張這一輪的量流失幾乎全部來自 Progressive 一家，其他保險公司不會跟進——理由是 IAA 的低毛利來自收購後折舊與土地租金而非削價，而約八成費用落在高度分散的買方端、保險公司並沒有被超收。他自己也給了證偽方式：只要出現第二家大型保險公司轉向 IAA，論點就從週期變成結構。檢驗方式：查 Copart 未來兩季財報與法說，看是否出現 Progressive 以外的大型保險客戶轉移量能的具名揭露或管理層承認——出現記落空、未出現且美國量能年減收斂記應驗。（到期 2026-12-11）",
-   "reviewNote": "2026-12-16 回訪：WebSearch Copart FY2027 Q1（2026-12-01 法說）：美國保險量年減 7.1%，管理層稱排除「單一客戶流失」後美國保險量年增 3.6%（前一季 2.3%），未具名第二家保險公司轉移；國際保險量 +11.6%。未見第二家大型保險公司轉移（偏 Mahncke），但「美國量能年減收斂」照報表口徑是惡化（Q3 FY26 −4.2%→Q1 FY27 −7.1%）、排除單一客戶後才轉正，兩條件結論不一致；維持觀察中，下一輪補查 Q4 FY26（2026-09 公布）美國保險量以確認「兩季」口徑。今天 − due＝5，12-19 起閘門會 FAIL。",
-   "lastReviewed": "2026-12-16"
+   "reviewNote": "2026-12-16 回訪：WebSearch Copart FY2027 Q1（2026-12-01 法說）：美國保險量年減 7.1%，管理層稱排除「單一客戶流失」後美國保險量年增 3.6%（前一季 2.3%），未具名第二家保險公司轉移；國際保險量 +11.6%。未見第二家大型保險公司轉移（偏 Mahncke），但「美國量能年減收斂」照報表口徑是惡化（Q3 FY26 −4.2%→Q1 FY27 −7.1%）、排除單一客戶後才轉正，兩條件結論不一致；維持觀察中，下一輪補查 Q4 FY26（2026-09 公布）美國保險量以確認「兩季」口徑。今天 − due＝5，12-19 起閘門會 FAIL。\n2026-12-18 回訪：WebSearch Copart Q4 FY26（2026-09-10 法說，MarketBeat／TradingKey 逐字摘要）：美國保險量年減 7.5%，管理層稱排除單一客戶流失後年增 2.3%，未具名第二家保險公司；連同 12-16 查得的 Q1 FY27（−7.1%、排除單一客戶 +3.6%），兩季皆無第二家大型保險公司轉移，報表年減 −7.5%→−7.1% 僅邊際收斂。依檢驗方式改判部分應驗。",
+   "lastReviewed": "2026-12-18"
   },
   {
    "id": "obs-20260912-1",
    "date": "2026-09-12",
    "due": "2026-12-12",
-   "status": "觀察中",
-   "verdict": null,
-   "verdictDate": null,
+   "status": "應驗",
+   "verdict": "FRED DGS10 官方值：決議前一日 2026-09-16 為 5.01%，九月 FOMC 決議（09-17，升息）後第五個交易日 09-24 收在 5.18%，高於決議前一日；依檢驗方式記 JP Morgan 資產管理來賓應驗、Felix Jauvin 落空。",
+   "verdictDate": "2026-12-18",
    "text": "第一，**下週的 FOMC 是今天十二集裡最快能對答案的分歧點，而且它是雙重的——升不升是一題，升了之後長端往哪走是另一題，而後者才是真正有人押了具體機制的那一題。** Forward Guidance 的 Felix Jauvin 主張這一輪長端上行由**期限溢酬**主導（他用名目 GDP 對十年期的迴歸推得公允值約 5.8%，等於財政部在硬守至少 100 個基點的人為折價），因此一次性、不帶循環暗示的升息之後，長端殖利率**會回落**；Bloomberg Surveillance TV 的 JP Morgan 資產管理來賓主張相反，認為市場必然把首次升息延伸成循環預期，**長端反而走高**。檢驗方式：查九月 FOMC 決議日與其後五個交易日的 10 年期美債殖利率收盤——若升息且第五個交易日收盤低於決議前一日，記 Felix 應驗、JP Morgan 落空；若升息且高於決議前一日，記 JP Morgan 應驗、Felix 落空；若未升息，兩者皆記無法驗證。（到期 2026-12-12）",
-   "lastReviewed": "2026-12-15",
-   "reviewNote": "2026-09-25 回訪：查美國財政部 Daily Treasury Par Yield Curve 的 10 年期值：決議前一日 09-16 為 5.01%，決議日 09-17 為 4.94%，其後 09-18 5.01%、09-21 4.96%、09-22 4.96%、09-23 5.11%（第四個交易日已高於決議前一日）。檢驗方式指定的是第五個交易日 09-24，該日數值本輪查詢時尚未公布，無法結案；維持觀察中，下次回訪取 09-24 值即可判定。\n2026-10-30 回訪：再查第五個交易日 09-24 的 10 年期值。WebSearch 找到的都是次級來源（octagonai 彙整 CNBC 盤中 5.12%–5.14%、Sigmanomics 5.11%），FRED DGS10 與財政部 Par Yield Curve 的 09-24 官方值仍取不到（FRED CSV 經 WebFetch 回 binary data）。次級來源一致高於決議前一日 09-16 的 5.01%，方向偏向 JP Morgan 應驗、Felix 落空，但官方收盤值未核實，依保守原則不結案；維持觀察中，下次取得官方 09-24 值即可判定。\n2026-12-12 回訪：WebFetch FRED 表格頁 fred.stlouisfed.org/data/DGS10 兩次（offset 0 與 100000），頁面約 12 萬字元，回傳只涵蓋 1962–1985 年段，仍取不到 2026-09-24 官方收盤值；次級來源方向同 10-30 紀錄。今天為到期日、仍在寬限期內，維持觀察中，下一輪改查財政部 Daily Treasury Par Yield Curve 的 2026 年 9 月表格。\n2026-12-13 回訪：依上一輪計畫改查財政部 Daily Treasury Par Yield Curve 2026 年 9 月表格（WebFetch TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202609）：頁面為前端載入、回傳只有導覽與「Loading」，無表格；WebSearch 另得 Advisor Perspectives「10 年期 09-25 收在 5.17%」（次級來源、且是第六個交易日非 09-24），FRED 圖頁摘要只到 09-16 的 5.01%。官方 09-24 值仍未取得；方向與 10-30 紀錄一致偏 JP Morgan 應驗。今天 − due＝1，仍在寬限期，維持觀察中；下一輪改查 FRED DGS10 的 fredgraph 圖頁或 H.15 週報（2026-09-25 發布）。\n2026-12-15 回訪：WebSearch「10-year Treasury yield September 24 2026 close」：Morningstar／Dow Jones 09-24 歐洲盤 5.119%（Tradeweb，盤中）、Trading Economics 09-24 盤中約 5.1%、另有 digg 彙整的貼文一稱 5.11%、一稱 4.96%（互相矛盾、皆非官方）。官方 09-24 收盤值（財政部 Par Yield Curve／FRED DGS10／H.15）仍未取得；主流次級來源方向同前偏 JP Morgan 應驗。今天 − due＝3，維持觀察中，下一輪改查 Federal Reserve H.15 2026-09-25 週報 PDF 或 FRED fredgraph 圖頁。"
+   "lastReviewed": "2026-12-18",
+   "reviewNote": "2026-09-25 回訪：查美國財政部 Daily Treasury Par Yield Curve 的 10 年期值：決議前一日 09-16 為 5.01%，決議日 09-17 為 4.94%，其後 09-18 5.01%、09-21 4.96%、09-22 4.96%、09-23 5.11%（第四個交易日已高於決議前一日）。檢驗方式指定的是第五個交易日 09-24，該日數值本輪查詢時尚未公布，無法結案；維持觀察中，下次回訪取 09-24 值即可判定。\n2026-10-30 回訪：再查第五個交易日 09-24 的 10 年期值。WebSearch 找到的都是次級來源（octagonai 彙整 CNBC 盤中 5.12%–5.14%、Sigmanomics 5.11%），FRED DGS10 與財政部 Par Yield Curve 的 09-24 官方值仍取不到（FRED CSV 經 WebFetch 回 binary data）。次級來源一致高於決議前一日 09-16 的 5.01%，方向偏向 JP Morgan 應驗、Felix 落空，但官方收盤值未核實，依保守原則不結案；維持觀察中，下次取得官方 09-24 值即可判定。\n2026-12-12 回訪：WebFetch FRED 表格頁 fred.stlouisfed.org/data/DGS10 兩次（offset 0 與 100000），頁面約 12 萬字元，回傳只涵蓋 1962–1985 年段，仍取不到 2026-09-24 官方收盤值；次級來源方向同 10-30 紀錄。今天為到期日、仍在寬限期內，維持觀察中，下一輪改查財政部 Daily Treasury Par Yield Curve 的 2026 年 9 月表格。\n2026-12-13 回訪：依上一輪計畫改查財政部 Daily Treasury Par Yield Curve 2026 年 9 月表格（WebFetch TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202609）：頁面為前端載入、回傳只有導覽與「Loading」，無表格；WebSearch 另得 Advisor Perspectives「10 年期 09-25 收在 5.17%」（次級來源、且是第六個交易日非 09-24），FRED 圖頁摘要只到 09-16 的 5.01%。官方 09-24 值仍未取得；方向與 10-30 紀錄一致偏 JP Morgan 應驗。今天 − due＝1，仍在寬限期，維持觀察中；下一輪改查 FRED DGS10 的 fredgraph 圖頁或 H.15 週報（2026-09-25 發布）。\n2026-12-15 回訪：WebSearch「10-year Treasury yield September 24 2026 close」：Morningstar／Dow Jones 09-24 歐洲盤 5.119%（Tradeweb，盤中）、Trading Economics 09-24 盤中約 5.1%、另有 digg 彙整的貼文一稱 5.11%、一稱 4.96%（互相矛盾、皆非官方）。官方 09-24 收盤值（財政部 Par Yield Curve／FRED DGS10／H.15）仍未取得；主流次級來源方向同前偏 JP Morgan 應驗。今天 − due＝3，維持觀察中，下一輪改查 Federal Reserve H.15 2026-09-25 週報 PDF 或 FRED fredgraph 圖頁。\n2026-12-18 回訪：改走 FRED fredgraph.csv（id=DGS10，2026-09-15 至 10-05）經 WebFetch 取得官方序列：09-16 5.01、09-17 4.94、09-18 5.01、09-21 4.96、09-22 4.96、09-23 5.11、09-24 5.18。第五個交易日 09-24 的 5.18% 高於決議前一日 5.01%，依檢驗方式改判（JP Morgan 應驗、Felix 落空）。"
   },
   {
    "id": "obs-20260912-2",
@@ -1333,16 +1337,20 @@
    "status": "觀察中",
    "verdict": null,
    "verdictDate": null,
-   "text": "第二，**超大規模業者的長天期發債是今天四檔節目獨立收斂的那一條，而 Jens Nordvig 給了它一個帶方向的斜率宣稱，不只是水準宣稱。** 他明說這是非線性的——自由現金流用罄之後，每多一塊資本支出對應的發債貝他值愈來愈高，所以「明年的發行量會比今年劇烈得多」。這一條的價值在於它可以被單一數字推翻。檢驗方式：查 Alphabet、Microsoft、Amazon、Meta 四家在 2026 年第四季的公司債發行總額，對照 2026 年第三季——高出兩成以上記應驗，持平記部分應驗，下滑記落空。同時追蹤 The Compound and Friends 節目中給出的那個具名訊號：任一家新券出現認購不足、被迫拉高票面利率或取消發行，出現即記應驗且提前觸發。（到期 2026-12-12）"
+   "text": "第二，**超大規模業者的長天期發債是今天四檔節目獨立收斂的那一條，而 Jens Nordvig 給了它一個帶方向的斜率宣稱，不只是水準宣稱。** 他明說這是非線性的——自由現金流用罄之後，每多一塊資本支出對應的發債貝他值愈來愈高，所以「明年的發行量會比今年劇烈得多」。這一條的價值在於它可以被單一數字推翻。檢驗方式：查 Alphabet、Microsoft、Amazon、Meta 四家在 2026 年第四季的公司債發行總額，對照 2026 年第三季——高出兩成以上記應驗，持平記部分應驗，下滑記落空。同時追蹤 The Compound and Friends 節目中給出的那個具名訊號：任一家新券出現認購不足、被迫拉高票面利率或取消發行，出現即記應驗且提前觸發。（到期 2026-12-12）",
+   "lastReviewed": "2026-12-18",
+   "reviewNote": "2026-12-18 回訪：WebSearch「hyperscaler bond issuance fourth quarter 2026」：Goldman（經 @pequityresearch 轉述、fourweekmba 依 SEC 定價條款重建）稱 10-29 至 11-04 五筆超大型雲端業者發債合計約 669 億美元；cryptobriefing 引 Fortune 稱 11–12 月發行放緩、利差走闊，五家（含 Oracle）截至 12 月初累計約 2,790 億美元。四家（不含 Oracle）2026 年第三季與第四季的發行總額仍未取得可比數字，也未見新券認購不足、被迫拉高票面或取消發行的具名報導。到期後第一輪處置，維持觀察中；下一輪改查 SIFMA／LSEG 季度資料或各公司 10-K 前的 8-K 定價補充文件。"
   },
   {
    "id": "obs-20260912-3",
    "date": "2026-09-12",
    "due": "2026-12-12",
-   "status": "觀察中",
-   "verdict": null,
-   "verdictDate": null,
-   "text": "第三，**Jasmine Sun 的「資料中心沒有支持陣營」是一個結構性宣稱，而不是情緒觀察——因為她給了機制：正反雙方都有強論述的議題民調通常落在五五波，而資料中心出現跨黨派七三反對、且與是否住在案場附近無關。** 這個機制推出一個可證偽的推論：反彈不會隨著幾件成功案例或在地補償而自動消退。檢驗方式：2026-12-12 前查（一）是否有任一州級資料中心禁建或暫停令被撤銷、或到期後不續；（二）Heat Map News 或 Marquette 法學院後續民調的反對比例。若反對比例跌破七成、或出現州級限制鬆綁，記部分落空；若反對比例持平或上升、且再新增州級限制，記應驗。（到期 2026-12-12）"
+   "status": "應驗",
+   "verdict": "（一）未見任何州級資料中心禁建或暫停令被撤銷或到期不續，反而新增：Ballotpedia 2026-12-03 稱五州有現行暫停令（含 9 月德州州長 Abbott 的許可暫停、亞利桑那的稅務優惠暫停）；（二）反對比例未跌破七成：New Street Research 引用的追蹤民調 2026 年 8 月為 75%、Gallup 為 70%。Heatmap News／Marquette 的後續民調反對比例本輪未取得，故以其他全國民調替代，記應驗但註明口徑差異。",
+   "verdictDate": "2026-12-18",
+   "text": "第三，**Jasmine Sun 的「資料中心沒有支持陣營」是一個結構性宣稱，而不是情緒觀察——因為她給了機制：正反雙方都有強論述的議題民調通常落在五五波，而資料中心出現跨黨派七三反對、且與是否住在案場附近無關。** 這個機制推出一個可證偽的推論：反彈不會隨著幾件成功案例或在地補償而自動消退。檢驗方式：2026-12-12 前查（一）是否有任一州級資料中心禁建或暫停令被撤銷、或到期後不續；（二）Heat Map News 或 Marquette 法學院後續民調的反對比例。若反對比例跌破七成、或出現州級限制鬆綁，記部分落空；若反對比例持平或上升、且再新增州級限制，記應驗。（到期 2026-12-12）",
+   "lastReviewed": "2026-12-18",
+   "reviewNote": "2026-12-18 回訪：WebSearch「state data center moratorium December 2026 poll opposition」：Ballotpedia（2026-12-03）五州有現行暫停令；S&P Global（2026-10-01）稱紐約為唯一全州暫停令、40 州有地方禁令；Light Reading 引 New Street 追蹤民調反對比例 42%（2025-08）→75%（2026-08）；Heatmap 5 月民調多數支持全國暫停。未見州級限制鬆綁。檢驗方式指定的 Heatmap／Marquette 後續數字未取得，以其他民調替代改判應驗，口徑差異寫入 verdict。"
   },
   {
    "id": "obs-20260913-1",
@@ -3649,6 +3657,36 @@
    "source": "The Compound and Friends｜No Santa Rally (With Willie Delwiche), Hyperscaler Bottom, the Bank of Nvidia, Icahn in Winter",
    "status": "觀察中",
    "text": "The Compound and Friends 的 Josh Brown 與 Michael Batnick 認為 Alphabet、Meta、Amazon、Microsoft 的預估本益比已重訂到 16 至 21 倍，若 2027 年是自由現金流虧損的高峰，長線投資人可以分批承接；同集來賓 Willie Delwiche 則說新低多於新高已連續 76 天，在內部翻正之前不找多單。本條的 claim 是：這四檔等權重組合未來三個月跑贏標普 500。檢驗方式：2027-03-17 當日，計算 GOOGL、META、AMZN、MSFT 自 2026-12-15 收盤至 2027-03-16 收盤的等權重平均報酬，與同期 S&P 500 指數報酬比較；領先 3 個百分點以上記應驗，差距在正負 3 個百分點之內記部分應驗，落後 3 個百分點以上記落空。（到期 2027-03-17）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-2026-12-18-1",
+   "date": "2026-12-18",
+   "due": "2027-03-18",
+   "source": "Bloomberg Surveillance｜Bloomberg Surveillance TV: December 16th, 2026；Exchanges at Goldman Sachs｜Graham Capital on Macro Investing, AI, and Market Volatility；MacroVoices｜MacroVoices #563 Lyn Alden: The AI Arms Race & its Implications",
+   "status": "觀察中",
+   "text": "Lisa Shalett（Morgan Stanley，Bloomberg Surveillance 電視版）判斷 10 年期美債殖利率高點已過，預期 3、4 月通膨轉弱後聯準會暫停升息；同日 Ken Tropin（Graham Capital，Goldman Sachs Exchanges）說 10 年期對 1 年期只有約 60 個基點的期限溢價、「定價錯了」，Lyn Alden（MacroVoices）也認為赤字貨幣化對長天期名目債不利。本條以 Shalett 的判斷為 claim。檢驗方式：2027-03-18 當日，自 FRED 取 DGS10 在 2027-03-17（或最近一個交易日）與 2026-12-16 的收盤值；下降 25 個基點以上記應驗，變動在正負 25 個基點之內記部分應驗，上升 25 個基點以上記落空。（到期 2027-03-18）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-2026-12-18-2",
+   "date": "2026-12-18",
+   "due": "2027-03-18",
+   "source": "Odd Lots｜What a Major Compute Buyer Is Seeing in the Market Right Now",
+   "status": "觀察中",
+   "text": "Eric Bernhardson（Modal 共同創辦人暨執行長，Odd Lots）說 GPU 硬體終究會折舊，H100 曾跌到每小時約 1.2 美元、如今約 2 美元，近幾週東南亞因中國遠端使用被收緊而回流的晶片已讓價格鬆動；他同時指出短期租價上漲有一部分是 neocloud 預付款結構造成、而非用量。本條的 claim 是：H100 的租用價格三個月後低於現在。檢驗方式：2027-03-18 當日，取 Silicon Data 的 H100 租價指數最新值，與 2026-12-17（或最近一個公布日）比較；下跌 10% 以上記應驗，變動在正負 10% 之內記部分應驗，上漲 10% 以上記落空，指數無法取得記無法驗證。（到期 2027-03-18）",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "obs-2026-12-18-3",
+   "date": "2026-12-18",
+   "due": "2027-03-18",
+   "source": "MacroVoices｜MacroVoices #563 Lyn Alden: The AI Arms Race & its Implications；Bloomberg Surveillance｜Market Outlook Ahead of Lutnick Testimony",
+   "status": "觀察中",
+   "text": "Lyn Alden（MacroVoices）判斷超大型雲端業者已募足資金，2027 年的資本支出與半導體獲利仍會高於 2026 年、翻轉風險落在 2028 年之後；同日 Oksana Aronov（JP Morgan，Bloomberg Surveillance）說 AI 資本支出撞上的是「時間之牆」，部分超大型雲端業者 CDS 已擴至 400 基點以上。本條以 Alden 的判斷為 claim。檢驗方式：2027-03-18 當日，取 Microsoft、Alphabet、Amazon、Meta 四家最近一次財報（2027 年 1–2 月公布）中對 2027 年（或下一會計年度）資本支出的指引，與各自 2026 年實際資本支出比較；四家中三家以上指引高於 2026 年記應驗，兩家記部分應驗，一家以下記落空，三家以上未給可比指引記無法驗證。（到期 2027-03-18）",
    "verdict": "",
    "verdictDate": ""
   }
