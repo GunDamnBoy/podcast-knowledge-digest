@@ -1334,12 +1334,12 @@
    "id": "obs-20260912-2",
    "date": "2026-09-12",
    "due": "2026-12-12",
-   "status": "觀察中",
-   "verdict": null,
-   "verdictDate": null,
+   "status": "部分應驗",
+   "verdict": "四家（不含 Oracle）第三季公開發債約 540 億美元（Amazon 7/7 美元債 250 億、Alphabet 第三季優先票據淨額 287 億、微軟 0；Meta 7/28 另有 El Paso 資料中心債 125 億未計入），第四季約 570 億美元（微軟 10 月底 250 億、Meta 11/3 美元債 150 億＋11/12 歐元債 90 億歐元、Alphabet 11 月歐元債約 60 億歐元；Amazon 7 月已表示今年不再發債），兩季大致持平，未達高出兩成。Meta 11 月新券利差較 4 月寬約 0.9 個百分點，但屬市場行情而非認購不足或被迫拉高票面，依使用者在互動對話中的判斷不算觸發提前條款。",
+   "verdictDate": "2026-12-18",
    "text": "第二，**超大規模業者的長天期發債是今天四檔節目獨立收斂的那一條，而 Jens Nordvig 給了它一個帶方向的斜率宣稱，不只是水準宣稱。** 他明說這是非線性的——自由現金流用罄之後，每多一塊資本支出對應的發債貝他值愈來愈高，所以「明年的發行量會比今年劇烈得多」。這一條的價值在於它可以被單一數字推翻。檢驗方式：查 Alphabet、Microsoft、Amazon、Meta 四家在 2026 年第四季的公司債發行總額，對照 2026 年第三季——高出兩成以上記應驗，持平記部分應驗，下滑記落空。同時追蹤 The Compound and Friends 節目中給出的那個具名訊號：任一家新券出現認購不足、被迫拉高票面利率或取消發行，出現即記應驗且提前觸發。（到期 2026-12-12）",
    "lastReviewed": "2026-12-18",
-   "reviewNote": "2026-12-18 回訪：WebSearch「hyperscaler bond issuance fourth quarter 2026」：Goldman（經 @pequityresearch 轉述、fourweekmba 依 SEC 定價條款重建）稱 10-29 至 11-04 五筆超大型雲端業者發債合計約 669 億美元；cryptobriefing 引 Fortune 稱 11–12 月發行放緩、利差走闊，五家（含 Oracle）截至 12 月初累計約 2,790 億美元。四家（不含 Oracle）2026 年第三季與第四季的發行總額仍未取得可比數字，也未見新券認購不足、被迫拉高票面或取消發行的具名報導。到期後第一輪處置，維持觀察中；下一輪改查 SIFMA／LSEG 季度資料或各公司 10-K 前的 8-K 定價補充文件。"
+   "reviewNote": "2026-12-18 回訪：WebSearch「hyperscaler bond issuance fourth quarter 2026」：Goldman（經 @pequityresearch 轉述、fourweekmba 依 SEC 定價條款重建）稱 10-29 至 11-04 五筆超大型雲端業者發債合計約 669 億美元；cryptobriefing 引 Fortune 稱 11–12 月發行放緩、利差走闊，五家（含 Oracle）截至 12 月初累計約 2,790 億美元。四家（不含 Oracle）2026 年第三季與第四季的發行總額仍未取得可比數字，也未見新券認購不足、被迫拉高票面或取消發行的具名報導。到期後第一輪處置，維持觀察中；下一輪改查 SIFMA／LSEG 季度資料或各公司 10-K 前的 8-K 定價補充文件。\n2026-12-18 互動回訪：WebSearch：Fortune／Investing.com（Amazon 7/7 250 億）、Bloomberg Law／channelinsider（Alphabet 8/6 250 億）、fourweekmba 引 Alphabet Q3 財報（Q3 票據淨額 287 億、微軟長債 9/30 與 6/30 持平）、247wallst／ppc.land（Meta 11 月 150 億美元＋90 億歐元，30 年期 7.5%）、fourweekmba 依 SEC 定價條款重建 10/29–11/4 五筆合計約 669 億（含 Oracle）。第四季約 570 億 vs 第三季約 540 億，持平；使用者核准改判部分應驗。"
   },
   {
    "id": "obs-20260912-3",
@@ -1375,44 +1375,68 @@
    "date": "2026-09-13",
    "due": "2026-12-13",
    "text": "第三，硫酸價格是今天唯一一條前置於 CPI、而且幾乎沒有人在看的通膨訊號。Odd Lots 的 Robert Friedland 給的量級是八個月內從每噸 150 美元漲到一千美元以上、俄羅斯與中國禁止出口，而它同時是肥料與半導體的原料，他的推論是這會直接推升全球食品價格。這一條值得開帳的理由是它把一個政治事件（荷姆茲）與一個通膨結果（食品）之間的中間環節指名了，而中間環節可以獨立查價。檢驗方式：查 2026-12-13 前的硫酸與尿素現貨價格——若硫酸維持在 800 美元以上而食品類 CPI 並未跟進，這條傳導鏈的權重就該下調；若兩者同步，它就該取代柴油成為主要的前置指標。附帶檢驗他的銅產量斷言：2026 年全球銅產量是否真的出現 2017 年以來第一次下滑。（到期 2026-12-13）",
-   "status": "觀察中"
+   "status": "部分應驗",
+   "verdict": "銅的附帶斷言成立：ICSG 初步資料顯示全球銅礦產量 2026 年前 9 月年減 0.9%（上半年 −1.1%），正走向 2017 年以來首次年減。硫酸沒有維持在每噸 800 美元以上：BusinessAnalytiq 2026 年 12 月各區約 160–290 美元，SMM 印尼 CFR 12/11 再跌 3.85%，CRU 預期 2027 年續跌；檢驗方式的兩個分支（硫酸 ≥800 且食品 CPI 未跟進／兩者同步）都未出現，「取代柴油成為主要前置指標」那條傳導鏈未成立。",
+   "verdictDate": "2026-12-18",
+   "lastReviewed": "2026-12-18",
+   "reviewNote": "2026-12-18 互動回訪：WebSearch：BusinessAnalytiq 硫酸價格指數 2026-12、SMM CFR 印尼 12/11、Kitco 轉 CRU 2026-10-20；ICSG 經 JM Financial 2026-11-25（前 9 月礦產 −0.9%）、Sprott／Skillings（首次年減風險）。使用者在互動對話中核准改判部分應驗。"
   },
   {
    "id": "obs-20260914-1",
    "date": "2026-09-14",
-   "status": "觀察中",
+   "status": "部分應驗",
    "due": "2026-12-14",
-   "text": "Ian Cassel（Intelligent Capital Management，TIP846）說基金目前約 4,000 萬美元、持股 15–16 檔、單一部位成本佔比 3–5%，看得到成長到 1 億美元，但明確拒絕十億規模、也拒絕單一 5,000 萬美元的支票，並說自己會維持基金內最大投資人的地位。檢驗方式：查該實體（以 SEC IAPD 查得者為準）在 2026-12-14 前最新一期 Form ADV 的規管資產總額——顯著超過 1 億美元或出現單一客戶佔比過半的揭露記落空，維持在 4,000 萬至 1 億區間記部分應驗。（到期 2026-12-14）"
+   "text": "Ian Cassel（Intelligent Capital Management，TIP846）說基金目前約 4,000 萬美元、持股 15–16 檔、單一部位成本佔比 3–5%，看得到成長到 1 億美元，但明確拒絕十億規模、也拒絕單一 5,000 萬美元的支票，並說自己會維持基金內最大投資人的地位。檢驗方式：查該實體（以 SEC IAPD 查得者為準）在 2026-12-14 前最新一期 Form ADV 的規管資產總額——顯著超過 1 億美元或出現單一客戶佔比過半的揭露記落空，維持在 4,000 萬至 1 億區間記部分應驗。（到期 2026-12-14）",
+   "verdict": "Intelligent Fanatics Capital Management（Ian Cassel，CRD 4414077）規管資產約 4,010 萬美元，落在 4,000 萬至 1 億區間；Form ADV 只有 1 個客戶，即其自營基金 IFCM MicroCap Fund LP，屬基金架構而非外部大金主，依使用者在互動對話中的判斷不算「單一客戶佔比過半」。來源為二手彙整（trueadvisor），SEC IAPD 原檔經 WebFetch 讀不到。",
+   "verdictDate": "2026-12-18",
+   "lastReviewed": "2026-12-18",
+   "reviewNote": "2026-12-18 互動回訪：WebSearch：trueadvisor（AUM 4,010 萬、1 客戶）、fintrx（Intelligent Fanatics Capital Management 創辦人 Ian Cassel）；IAPD PDF 經 WebFetch 回 binary data。注意 IAPD 上另有同名但無關的 Intelligent Capital Management LLC（CRD 150928，俄亥俄州）。使用者核准改判部分應驗。"
   },
   {
    "id": "obs-20260914-2",
    "date": "2026-09-14",
-   "status": "觀察中",
+   "status": "應驗",
    "due": "2026-12-14",
-   "text": "Cassel 主張微型股（含贏家）多數應在 36 個月內出場，理由是小生意的集中度風險讓贏家季節只有 6 至 24 個月。檢驗方式：在 2026-12-14 前取得其持股揭露（達門檻用 13F，否則用 Form ADV 或 SC 13D／13G），比對可辨識持股中連續持有逾 36 個月的檔數——超過半數逾 36 個月記落空，多數在 36 個月內且有可見換手記應驗；三種來源皆取不到持股則記無法驗證，不以推論補。（到期 2026-12-14）"
+   "text": "Cassel 主張微型股（含贏家）多數應在 36 個月內出場，理由是小生意的集中度風險讓贏家季節只有 6 至 24 個月。檢驗方式：在 2026-12-14 前取得其持股揭露（達門檻用 13F，否則用 Form ADV 或 SC 13D／13G），比對可辨識持股中連續持有逾 36 個月的檔數——超過半數逾 36 個月記落空，多數在 36 個月內且有可見換手記應驗；三種來源皆取不到持股則記無法驗證，不以推論補。（到期 2026-12-14）",
+   "verdict": "可辨識持股取自其 Schedule 13G（13F 因規模低於門檻無申報、Form ADV 不揭露持股）：Nephros 2022-02 申報持股 5.12%、2023-01 修正為 0%（約一年內出清）；Marpai、Innovative Food Holdings 於 2024 年、IEH、Koil Energy 於 2025 年首次申報，至 2026-12-14 持有期皆不滿 36 個月。可辨識持股多數在 36 個月內且可見換手。限制：13G 清單取自搜尋結果、非 EDGAR 完整列表（EDGAR 瀏覽頁經 WebFetch 回 robots_disallowed）。",
+   "verdictDate": "2026-12-18",
+   "lastReviewed": "2026-12-18",
+   "reviewNote": "2026-12-18 互動回訪：WebSearch「Intelligent Fanatics 13G」：SEC EDGAR 上 Nephros 13G（2022）與 13G/A（2023，0%）、Marpai（2024-10-07）、Innovative Food Holdings（2024）、IEH、Koil Energy（2025）聯名申報；EDGAR 公司瀏覽頁經 WebFetch 回 robots_disallowed。使用者在互動對話中核准改判應驗。"
   },
   {
    "id": "obs-20260914-3",
    "date": "2026-09-14",
-   "status": "觀察中",
+   "status": "無法驗證",
    "due": "2026-12-14",
-   "text": "Cassel 斷言包括巴菲特與 Greenblatt 在內，偉大投資人報酬最好的年份正好也是週轉率最高的年份，並以此反對把低週轉率當紀律勳章。檢驗方式：在 2026-12-14 前取 Berkshire Hathaway 自 1980 年以來的年度報酬序列，與其 13F 持股的年度週轉率（當年新增與清空部位數除以平均持股檔數）比對，檢查報酬前五名年度是否同時落在週轉率前五名——完全不重疊記落空，重疊二檔以上記應驗，重疊一檔記部分應驗。（到期 2026-12-14）"
+   "text": "Cassel 斷言包括巴菲特與 Greenblatt 在內，偉大投資人報酬最好的年份正好也是週轉率最高的年份，並以此反對把低週轉率當紀律勳章。檢驗方式：在 2026-12-14 前取 Berkshire Hathaway 自 1980 年以來的年度報酬序列，與其 13F 持股的年度週轉率（當年新增與清空部位數除以平均持股檔數）比對，檢查報酬前五名年度是否同時落在週轉率前五名——完全不重疊記落空，重疊二檔以上記應驗，重疊一檔記部分應驗。（到期 2026-12-14）",
+   "verdict": "檢驗方式需要 Berkshire 自 1980 年起逐年的 13F 持股週轉率，而 1999 年以前的 13F 沒有電子檔，結算數值在結構上取不到；年度報酬序列（股東信）可得，但週轉率一側無從計算。依使用者 2026-12-18 在互動對話中核准的例外改判（未等第 5 步的寬限期最後兩天、未滿兩輪），而非依第 5 步四條件。",
+   "verdictDate": "2026-12-18",
+   "lastReviewed": "2026-12-18",
+   "reviewNote": "2026-12-18 互動回訪：評估資料可得性：EDGAR 電子 13F 自 1999 年起，1980–1998 年無電子檔；未找到第三方整理的 Berkshire 1980 年起逐年持股週轉率序列。使用者在互動對話中核准現在破例改判無法驗證。"
   },
   {
    "id": "obs-20260915-1",
    "date": "2026-09-15",
    "due": "2026-12-15",
-   "status": "觀察中",
+   "status": "部分應驗",
    "source": "Odd Lots｜OpenAI President Greg Brockman on Doing Business in the Wake of Hugging Face",
-   "text": "前沿實驗室之間的「定速」協調在三個月內仍不會制度化。OpenAI 總裁 Greg Brockman 在 Odd Lots 上主動把 pacing 的適用範圍限縮到數千億美元資本支出的前沿超算，開源與業餘專案不在內；被問到實驗室之間如何協調時，他能舉出的只有兩封公開信與幾位高層的私交，並自陳反托拉斯風險說不清楚。同日另有三個獨立來源給出同方向判斷：Wedbush 的 Dan Ives 說自律「沒有讓一分錢離開資料中心與 AI 資本支出」、Richard Socher 在 Latent Space 說 Anthropic 的憲法「是假的，主要是行銷」、Scott Galloway 在 Prof G Markets 說末日論述是包裝技術威力製造投資飢渴。這一條把一個看似無法證偽的治理承諾，變成「有沒有出現一份文件」的二元問題。檢驗方式：2026-12-15 當日查是否出現由兩家以上前沿實驗室共同簽署、且帶可查核承諾（明文能力上限、共同的發布前測試門檻、或具名第三方稽核方）的文件——出現且含可查核條款記落空，仍只有各自的公開信與內部政策記應驗，出現但僅為意向聲明無可查核條款記部分應驗。（到期 2026-12-15）"
+   "text": "前沿實驗室之間的「定速」協調在三個月內仍不會制度化。OpenAI 總裁 Greg Brockman 在 Odd Lots 上主動把 pacing 的適用範圍限縮到數千億美元資本支出的前沿超算，開源與業餘專案不在內；被問到實驗室之間如何協調時，他能舉出的只有兩封公開信與幾位高層的私交，並自陳反托拉斯風險說不清楚。同日另有三個獨立來源給出同方向判斷：Wedbush 的 Dan Ives 說自律「沒有讓一分錢離開資料中心與 AI 資本支出」、Richard Socher 在 Latent Space 說 Anthropic 的憲法「是假的，主要是行銷」、Scott Galloway 在 Prof G Markets 說末日論述是包裝技術威力製造投資飢渴。這一條把一個看似無法證偽的治理承諾，變成「有沒有出現一份文件」的二元問題。檢驗方式：2026-12-15 當日查是否出現由兩家以上前沿實驗室共同簽署、且帶可查核承諾（明文能力上限、共同的發布前測試門檻、或具名第三方稽核方）的文件——出現且含可查核條款記落空，仍只有各自的公開信與內部政策記應驗，出現但僅為意向聲明無可查核條款記部分應驗。（到期 2026-12-15）",
+   "verdict": "2026-09-29 的「White House Accord on Super Intelligence: Joint Commitment on Frontier Responsibilities」由 Google、Anthropic、Meta、OpenAI、xAI、Nvidia 共同簽署（兩家以上前沿實驗室），但全文是自願承諾：沒有明文能力上限或共同的發布前測試門檻，也沒有指定第三方評估由誰執行（CFR 稱其「不強制公司做任何事」，fourweekmba 逐字檢索無 limit／pause／threshold）。依檢驗方式「出現但僅為意向聲明無可查核條款記部分應驗」。",
+   "verdictDate": "2026-12-18",
+   "lastReviewed": "2026-12-18",
+   "reviewNote": "2026-12-18 互動回訪：WebSearch：Al Jazeera 2026-09-29／09-30、CFR、Axios 2026-09-30、techinformed、fourweekmba（協議全文 312 字逐字檢索）、Fortune 2026-07-29（Pacing the Frontier 員工聯署信）。依檢驗方式改判部分應驗。"
   },
   {
    "id": "obs-20260915-2",
    "date": "2026-09-15",
    "due": "2026-12-15",
-   "status": "觀察中",
+   "status": "部分應驗",
    "source": "Latent Space｜Why you should work on AI for AI Research — Richard Socher of Recursive",
-   "text": "Recursive 的早期 RSI 系統成績可被第三方獨立複現。Richard Socher 在 Latent Space 上說，一個還不是完整遞迴自我改良的早期系統在不到兩天內於 NanoChat 上打敗了投入其中的所有人類與他們的代理，並在 NVIDIA CUDA 核心基準上幾乎全面奪冠，而 Recursive 團隊裡沒有深度 CUDA 專家；他自陳訊號不在「打敗人類」而在「不需要領域專家」。同日 Odd Lots 的 Greg Brockman 從另一端指出 RL 進展的實際瓶頸是 grader 可靠度，兩者合起來指向瓶頸已從人才移到評測基礎設施。這條可直接對答案。檢驗方式：2026-12-15 當日查 NanoChat 相關公開排行榜與 KernelBench 一類的 CUDA 核心基準——成績可被第三方獨立複現並維持在榜首區記應驗；出現在榜單但無法獨立複現、或紀錄已被人類團隊或其他系統取回記部分應驗；自始至終未出現在任何公開榜單、只存在於訪談說法記無法驗證。（到期 2026-12-15）"
+   "text": "Recursive 的早期 RSI 系統成績可被第三方獨立複現。Richard Socher 在 Latent Space 上說，一個還不是完整遞迴自我改良的早期系統在不到兩天內於 NanoChat 上打敗了投入其中的所有人類與他們的代理，並在 NVIDIA CUDA 核心基準上幾乎全面奪冠，而 Recursive 團隊裡沒有深度 CUDA 專家；他自陳訊號不在「打敗人類」而在「不需要領域專家」。同日 Odd Lots 的 Greg Brockman 從另一端指出 RL 進展的實際瓶頸是 grader 可靠度，兩者合起來指向瓶頸已從人才移到評測基礎設施。這條可直接對答案。檢驗方式：2026-12-15 當日查 NanoChat 相關公開排行榜與 KernelBench 一類的 CUDA 核心基準——成績可被第三方獨立複現並維持在榜首區記應驗；出現在榜單但無法獨立複現、或紀錄已被人類團隊或其他系統取回記部分應驗；自始至終未出現在任何公開榜單、只存在於訪談說法記無法驗證。（到期 2026-12-15）",
+   "verdict": "Recursive 在 2026 年 6 月公布的成績有登上公開榜單：NVIDIA 官方 SOL-ExecBench（235 個核心平均 SOL 0.699→0.754，整體與四個子類別第一）、NanoChat autoresearch（0.9372→0.9109 BPB）、NanoGPT Speedrun，並開源執行產物；但未找到第三方獨立複現的報告，SOL-ExecBench 排行榜頁經 WebFetch 讀不到內容，截至 2026-12-15 是否仍在榜首無法確認。依檢驗方式「出現在榜單但無法獨立複現」記部分應驗。",
+   "verdictDate": "2026-12-18",
+   "lastReviewed": "2026-12-18",
+   "reviewNote": "2026-12-18 互動回訪：WebSearch：36kr／量子位 2026-06-12、Recursive 部落格〈First Steps Toward Automated AI Research〉轉載、digg；WebFetch research.nvidia.com/benchmarks/sol-execbench 只取得頁面描述、無榜單。使用者在互動對話中核准改判部分應驗。"
   },
   {
    "id": "obs-20260915-3",
@@ -1446,11 +1470,13 @@
    "id": "obs-20260916-3",
    "date": "2026-09-16",
    "due": "2026-12-16",
-   "status": "觀察中",
+   "status": "應驗",
    "source": "Prof G Markets｜Why OpenAI And Anthropic Are Pumping The Brakes",
    "text": "Anthropic 對外宣稱的「連續兩季獲利」與 80%＋毛利率，在 GAAP 揭露下會顯著縮水。Prof G Markets 拆解《金融時報》該則報導後指出：獲利是「調整後營運」口徑，不含固定成本、折舊與稅，而對外宣稱高於 80% 的毛利率是在扣除分潤協議與模型訓練成本「之前」算出來的——也就是最大的兩項支出可能同時被排除在兩個數字之外；節目的對照組是 OpenAI 去年逾 200 億美元的營運虧損，若 Anthropic 的獲利成立，問題就出在 OpenAI 這家公司而非整個商業模式。檢驗方式：2026-12-16 當日查 Anthropic 是否已提交 S-1 或等效的公開財報揭露，並比對其中的 GAAP 毛利率與營業損益——GAAP 毛利率仍在 80% 以上且營業損益為正記落空（原始宣稱成立）；毛利率顯著低於 80% 或營業損益為負記應驗（調整口徑確實掩蓋了主要支出）；到期仍未提交任何揭露記無法驗證。（到期 2026-12-16）",
-   "reviewNote": "2026-11-01 回訪：All-In 11-01 集稱 S-1 中約 800 億美元淨損主要來自可轉債隨估值重估的帳面損失、累計淨燒錢約 90–100 億、毛利率約 85%（節目口述，未取得 S-1 原文核對 GAAP 毛利與分潤、訓練成本的口徑），不足以判定「GAAP 揭露下顯著縮水」與否，維持觀察中，到期時直接讀 S-1 財報附註。",
-   "lastReviewed": "2026-11-01"
+   "reviewNote": "2026-11-01 回訪：All-In 11-01 集稱 S-1 中約 800 億美元淨損主要來自可轉債隨估值重估的帳面損失、累計淨燒錢約 90–100 億、毛利率約 85%（節目口述，未取得 S-1 原文核對 GAAP 毛利與分潤、訓練成本的口徑），不足以判定「GAAP 揭露下顯著縮水」與否，維持觀察中，到期時直接讀 S-1 財報附註。\n2026-12-18 互動回訪：WebSearch／WebFetch：Renaissance Capital 2026-11-02、Fortune 2026-11-02、theaiinsider〈Anthropic's S-1, Dissected, Part 3〉（Q2 營業利益 974、Q3 營業虧損 567 百萬美元）、fourweekmba（前 9 月收入 33,242、營業成本 4,812 百萬美元，毛利率 85.5%）。使用者在互動對話中核准照字面改判應驗。",
+   "lastReviewed": "2026-12-18",
+   "verdict": "Anthropic 於 2026-10-26 公開送件 S-1（11/2、11/17 修正）。GAAP 營業損益：第二季獲利 9.74 億美元、第三季虧損 5.67 億美元（公司歸因於 50 億短期算力與 20 億非現金捐贈配對費用），依檢驗方式「或營業損益為負」記應驗；但毛利率那一半沒有成立——依 S-1/A 收入與營業成本計算，前 9 月 GAAP 毛利率約 85.5%，仍高於 80%。",
+   "verdictDate": "2026-12-18"
   },
   {
    "id": "obs-20260917-1",
@@ -1468,9 +1494,13 @@
    "id": "obs-20260917-2",
    "date": "2026-09-17",
    "due": "2026-12-17",
-   "status": "觀察中",
+   "status": "應驗",
    "source": "Bloomberg Surveillance｜The Fed, Rate Hikes, and AI（Jay Goldberg）；All-In Podcast｜Satya Nadella（買方側佐證）",
-   "text": "第二，Jay Goldberg 給 Nvidia 劣於大盤評等，理由不尋常——不是需求不好，是好到沒有貨可賣。他說這是任何人見過最強的一次半導體上升循環、成長無所不在，同時給賣出評等，三個理由是公司已經太大、市場預期永遠很高、今年大概連明年的產能都已經賣光：「一旦你已經賣光了，上檔還能在哪裡？」同一天 Satya Nadella 從買方側確認異質化採購（輝達為主，加上自研晶片、OpenAI 自製晶片與 AMD）。檢驗方式：2026-12-17 當日比較 2026-09-16 收盤起算的 NVDA 累積報酬與費城半導體指數（SOX）的累積報酬——NVDA 落後 SOX 逾 2 個百分點記應驗；兩者差距在 2 個百分點以內記部分應驗；NVDA 領先 SOX 逾 2 個百分點記落空。（到期 2026-12-17）"
+   "text": "第二，Jay Goldberg 給 Nvidia 劣於大盤評等，理由不尋常——不是需求不好，是好到沒有貨可賣。他說這是任何人見過最強的一次半導體上升循環、成長無所不在，同時給賣出評等，三個理由是公司已經太大、市場預期永遠很高、今年大概連明年的產能都已經賣光：「一旦你已經賣光了，上檔還能在哪裡？」同一天 Satya Nadella 從買方側確認異質化採購（輝達為主，加上自研晶片、OpenAI 自製晶片與 AMD）。檢驗方式：2026-12-17 當日比較 2026-09-16 收盤起算的 NVDA 累積報酬與費城半導體指數（SOX）的累積報酬——NVDA 落後 SOX 逾 2 個百分點記應驗；兩者差距在 2 個百分點以內記部分應驗；NVDA 領先 SOX 逾 2 個百分點記落空。（到期 2026-12-17）",
+   "verdict": "2026-09-16 收盤至 2026-12-17：NVDA 213.90 美元→約 126 美元（12/10 收 125.57、12/16 創 2025 年 5 月以來收盤新低、12/17 +3.41%），累積約 −41%；費城半導體指數 SOX 11,246.11→9,369.93，−16.7%。NVDA 落後 SOX 逾 20 個百分點，遠超 2 個百分點門檻。",
+   "verdictDate": "2026-12-18",
+   "lastReviewed": "2026-12-18",
+   "reviewNote": "2026-12-18 互動回訪：WebSearch：Nasdaq indexes／Yahoo Finance（SOX 9/16 11,246.11）、techflowpost（SOX 12/17 收 9,369.93、NVDA +3.41%）、ad-hoc-news／Seeking Alpha（NVDA 9/16 收 213.90）、fourweekmba／financefeeds（NVDA 12/10 收 125.57）。12/17 NVDA 確切收盤未取得，但差距遠大於門檻、不影響結論。依檢驗方式改判應驗。"
   },
   {
    "id": "obs-20260917-3",

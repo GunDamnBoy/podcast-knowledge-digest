@@ -305,7 +305,7 @@ python3 ~/kb-core/scripts/podcast/healthcheck.py  # 一次跑完所有機械式�
 > 而前三個都是發布閘門的必要輸入（**`minutes` 缺了會 FAIL，`trackId` 缺了金句閘門
 > 會安靜判成 SKIPPED**），照著它做會做錯事。範例已於 08-30 刪除。
 > 重播規則見 `anchors.reruns`；受控詞表與觀察點收錄標準見 `anchors.topics_vocabulary`
-> 與 `anchors.observations`；配色、節目異動與除役色見 `anchors.shows_lifecycle`。
+> （`anchors.observations` 已於 2026-12-18 隨驗證機制退場移除）；配色、節目異動與除役色見 `anchors.shows_lifecycle`。
 
 目錄結構（這一份還沒有第二個家，所以留著）：
 
@@ -315,7 +315,7 @@ podcast-knowledge-digest/
 ├── data/
 │   ├── index.json            # 日期清單（manifest）
 │   ├── YYYY-MM-DD.json       # 每天一個檔
-│   └── observations.json     # 觀察點記分板
+│   └── observations.json     # 舊觀察點帳本（2026-12-18 起凍結，不再更新）
 ├── robots.txt                # 全站 noindex
 ├── README.md                 # GitHub 門面（Public，改動系統時記得同步）
 ├── AGENT_BRIEF.md            # 本檔
@@ -323,7 +323,7 @@ podcast-knowledge-digest/
 └── .github/workflows/deploy.yml
 ```
 
-**日報那一輪只寫兩個東西**：草稿 `outbox/podcast/<date>.draft.json` 與帳本 `data/observations.json`；
+**日報那一輪只寫一個東西**：草稿 `outbox/podcast/<date>.draft.json`（帳本 `data/observations.json` 2026-12-18 起凍結、不再寫）；
 `data/YYYY-MM-DD.json` 與 `data/index.json`（`days` 由新到舊）**由 publish 從草稿寫**，日報自己寫會撞 `exit 11`
 （2026-10-17 訂正：原文「每天要動三個檔」與第 5 節 09-17 的作廢橫幅、`DIGEST-PROMPT`「這一輪不做的事」直接衝突）。
 **`index.html` 不要動。**
@@ -349,7 +349,7 @@ ep["chars"] = len("".join(p for s in ep.get("sections") or [] for p in s.get("pa
 > 而下面原本的第 1–2 點明文叫他「產生當日 `data/YYYY-MM-DD.json` 與更新後的
 > `data/index.json`」「**寫入 `~/podcast-knowledge-digest/data/`**」——
 > **那兩句現在是錯的**：日檔與索引是 `tools/publish.py` 從草稿寫的，
-> 這一輪的產出只有 `~/outbox/podcast/<日期>.draft.json` 與 `data/observations.json`。
+> 這一輪的產出只有 `~/outbox/podcast/<日期>.draft.json`（帳本 2026-12-18 起凍結）。
 > **2026-09-17 那一輪就是照這兩句做的**，結果撞上 publish 的不可改寫守衛、
 > 走了 `already-published` 那條路（回執仍 `exit 0`、commit 也對，
 > **所以它在輸出上完全看不出來**）。
@@ -365,8 +365,8 @@ ep["chars"] = len("".join(p for s in ep.get("sections") or [] for p in s.get("pa
    **（2026-09-17 作廢，見上方橫幅。）** 這一輪只交草稿到 `~/outbox/podcast/<日期>.draft.json`；
    日檔與 `index.json` 由 `tools/publish.py` 從草稿寫，**不要自己寫**。
 2. ~~**寫入 `~/podcast-knowledge-digest/data/`**：連線資料夾用一般檔案工具（Write／Edit）即可。~~
-   **（2026-09-17 作廢。）** 這一輪唯一該用 Write 動到 `data/` 的是帳本
-   `data/observations.json`（回訪與新增觀察點）。
+   **（2026-09-17 作廢。）** 這一輪不用 Write 動 `data/` 的任何檔案
+   （帳本 `data/observations.json` 原本是例外，2026-12-18 驗證機制退場後凍結）。
 3. **Word 報告用腳本轉出，不由 LLM 重寫**（2026-08-08 起）：
 
    ```
@@ -415,7 +415,7 @@ ep["chars"] = len("".join(p for s in ep.get("sections") or [] for p in s.get("pa
   > 而它留著一支已退場的推送者留了三天** —— `MAIN.md` 的硬規矩在 08-21 就訂正過，
   > 沒有人回頭改這裡。**兩份規則同時存在時，改到沒在跑的那一份不會有任何徵兆。**
 - **連線資料夾**：需要**四個**——`podcast-transcripts`（讀逐字稿）、`kb-core`（讀規格與程式）、
-  `outbox`（寫草稿到 `outbox/podcast/`）、`podcast-knowledge-digest`（寫帳本；日檔與索引由 publish 寫）。
+  `outbox`（寫草稿到 `outbox/podcast/`）、`podcast-knowledge-digest`（讀前幾天日檔做跨日去重；日檔與索引由 publish 寫）。
   **連線不保證跨工作階段留存**，失敗的樣子和「podfetch 沒跑」一模一樣。**讀不到就先自己連**：
   `mcp__cowork__request_cowork_directory`，無人值守下實測不會跳核准對話框。
   **這只適用於本機 Cowork**；雲端工作階段連到 Mac 時資料夾走 `mcp__remote-devices__device_*`，

@@ -251,7 +251,6 @@
         <input id="q" type="search" placeholder="搜尋節目、來賓、關鍵字…" autocomplete="off" aria-label="搜尋"></div>
     </div>
     <div class="filters" id="nav" style="margin-bottom:2px">
-      <button class="fchip" data-go="#/obs" type="button">觀察點記分板</button>
       <button class="fchip" data-go="#/guests" type="button">來賓索引</button>
     </div>
     <div class="days" id="days"></div>
@@ -538,43 +537,11 @@
     });
   }
 
-  /* ---------- observations scoreboard ---------- */
-  function renderObs(){
-    $('readview').innerHTML = '<div class="empty">載入記分板…</div>';
-    fetch('data/observations.json', {cache:'no-cache'}).then(function(r){
-      if(!r.ok) throw new Error('觀察點資料尚未建立');
-      return r.json();
-    }).then(function(o){
-      var items = o.items||[], stat = {};
-      items.forEach(function(it){ stat[it.status] = (stat[it.status]||0)+1; });
-      var ord = {'應驗':0,'部分應驗':1,'落空':2,'觀察中':3,'無法驗證':4};
-      var col = {'應驗':'var(--teal)','部分應驗':'var(--teal)','落空':'var(--red)',
-                 '觀察中':'var(--txt3)','無法驗證':'var(--txt3)'};
-      items = items.slice().sort(function(a,b){
-        var x = (ord[a.status]!==undefined?ord[a.status]:9) - (ord[b.status]!==undefined?ord[b.status]:9);
-        return x || String(b.date).localeCompare(String(a.date));
-      });
-      var h = '<div class="rd"><h2 class="rt">觀察點記分板</h2>'+
-        '<div class="hint">每天「觀察後記」提出的可驗證觀察點，後續由日報回訪並判定。'+
-        ['應驗','部分應驗','落空','觀察中','無法驗證'].filter(function(s){ return stat[s]; })
-          .map(function(s){ return s+' '+stat[s]; }).join('｜')+'</div>';
-      items.forEach(function(it){
-        h += '<div class="tk"><div class="th"><span class="lab" style="color:'+(col[it.status]||'var(--txt3)')+'">'+
-             esc(it.status)+'</span>｜'+md(it.text)+'</div>'+
-             '<p>'+esc(it.date)+' 提出'+
-             (it.verdict? '；'+(it.verdictDate? esc(it.verdictDate)+' ':'')+'判定——'+md(it.verdict) : '')+'</p></div>';
-      });
-      h += '</div>';
-      $('readview').innerHTML = h; window.scrollTo(0,0);
-    }).catch(function(err){
-      $('readview').innerHTML = '<div class="empty">'+esc(err.message)+'</div>';
-    });
-  }
-
   /* ---------- routing ---------- */
   function route(){
     var p = (location.hash||'').replace(/^#\/?/,'').split('/').filter(Boolean);
-    var special = p.length===1 && (p[0]==='guests' || p[0]==='obs');
+    if(p.length===1 && p[0]==='obs'){ location.replace('#/'); return; }  // 記分板 2026-12-18 隨驗證機制退場
+    var special = p.length===1 && p[0]==='guests';
     var isRead = p.length>=2 || special;
     $('listview').style.display = isRead?'none':'block';
     if(isRead) $('hero').style.display = 'none';
@@ -582,7 +549,7 @@
     $('back').style.display = isRead?'flex':'none';
     $('brand').style.display = isRead?'none':'flex';
     $('prog').style.width = '0';
-    if(special){ if(p[0]==='guests'){ renderGuests(); } else { renderObs(); } }
+    if(special){ renderGuests(); }
     else if(isRead){ renderReader(p[0], p[1]); }
     else {
       S.day = p[0] || (S.manifest.days[0] && S.manifest.days[0].date);

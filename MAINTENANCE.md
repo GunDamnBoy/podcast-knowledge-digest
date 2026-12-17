@@ -1378,6 +1378,19 @@ pmset -g ps         # 應顯示 "AC Power"
 
 第 11 節是敘事體，回答「為什麼」；這一節是速查表，回答「**動了哪些檔案、能還原到哪裡、當時想解決什麼、後來成立嗎**」。找歷史先看這裡定位，再回第 11 節讀細節。
 
+### 2026-12-18（一批：驗證機制退場）
+
+**起因**：當天互動維護時，逾期觀察點逼近閘門 FAIL，為了讓閘門放行而判了 9 條，其中幾條靠事後補定義判準。使用者回頭問「當初為什麼設這個機制」，決定退場：**本站的目的是吸收不同觀點、掌握市場脈動；驗證節目說法對錯難度高，而且不是目的。**
+
+| 動的檔案 | 想解決什麼 | 後來成立嗎 |
+|---|---|---|
+| `kb-core/podcast/BRIEF.md`（第二節頂層欄位去掉 `postscript`、第七節成功句與失敗判準第 4 條移除、第八節改為退場說明）＋`anchors.json`（移除 `observations` 區塊與 `per_episode.observations_per_day`／`observations_low_episode_day`，留 `_observations_retired`） | 帳本要求「每天新增 2–3 條、到期必判」，到期時常拿不到結算數字，只能在空轉與硬判之間二選一；閘門反過來驅動判決 | 待驗：12-19 起的日報不應再出現 `postscript` 或碰帳本 |
+| `kb-core/checks/podcast.py`（移除 `podcast.ledger_advanced`／`podcast.ledger_no_overdue`）＋`checks.lock` 手動刪這兩個 id（**只刪這兩行，沒有跑 `--write-lock`**，因為 lock 裡還欠別場的兩條 `chart.*` 新 id，那不是本場的事）＋`systems/podcast.py`（payload 不再帶 `ledger`、`REQUIRED` 去掉 `observations`） | 帳本不再擋發布 | `verify.py --selftest` OK；以 12-18 日檔去掉 `postscript` 跑 suite=podcast：4 PASS、1 SKIPPED（VM 讀不到逐字稿，非本場造成） |
+| `kb-core/scripts/podcast/DIGEST-PROMPT.md`（第 5 步改為退場說明、第 4 步 `postscript` 段改為「不帶」、「不做的事」與必答項同步、資料夾用途改寫）＋`healthcheck.py`（移除 `check_observations` 記分板） | 每日流程不再讀寫帳本 | 待驗：12-19 03:00 那一輪 |
+| `podcast-knowledge-digest/index.html`（移除記分板 chip 與 `renderObs`；舊 `#/obs` 連結導回首頁；歷史日檔的「觀察後記」照常顯示）＋`README.md`＋`AGENT_BRIEF.md` 六處同步 | 網站不再顯示記分板 | 待驗：Pages 部署後首頁無記分板 chip |
+
+**刻意不動的**：`data/observations.json` 凍結保留（含 12-18 當天新開的 3 條與當天判的 14 條），不刪不改；Word／Notion 轉檔對沒有 `postscript` 的日檔本來就容錯（`.get` 加 `if`），不必改。
+
 ### 2026-09-17（六批：交件載體／日檔寫入者／回執可分辨／循環重複偵測／帳本欄位／`shows.json` 訂正）
 
 **起因是當天的日報那一輪自己踩了三個洞**，而三個都是規格沒寫、不是執行者失職。
