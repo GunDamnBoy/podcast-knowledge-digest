@@ -289,7 +289,7 @@
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g, function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   /* 資料裡的行內 Markdown：只認 **粗體** 與 `程式碼`。先跳脫再轉換，資料內容不會被當成 HTML。
-     2026-12-16 盤點：12 個欄位帶 **，其中 8 個會上畫面（後記、交叉主線、重點標題、主持人、來源、品質註記、觀察帳本）。 */
+     2026-12-16 盤點：12 個欄位帶 **，其中 8 個會上畫面（後記、交叉主線、重點標題、主持人、來源、品質註記、觀察帳本等；觀察帳本 2026-12-18 起不再上畫面，後記只出現在舊日檔）。 */
   function md(s){ return esc(s).replace(/\*\*([^*\n]+?)\*\*/g,'<strong>$1</strong>').replace(/`([^`\n]+?)`/g,'<code>$1</code>'); }
   function plain(s){ return String(s==null?'':s).replace(/\*\*([^*\n]+?)\*\*/g,'$1').replace(/`([^`\n]+?)`/g,'$1'); }
   function hl(s, q){
@@ -495,9 +495,9 @@
 
   /* ---------- guests index ---------- */
   function guestList(e){
-    // 新 schema 有結構化 guests:[{name,org}]；舊集數退回解析自由文字的 guest 欄位
+    // 新 schema 有結構化 guests:[{name,affiliation}]（較早幾期用 org，兩者都讀）；舊集數退回解析自由文字的 guest 欄位
     if(e.guests && e.guests.length){
-      return e.guests.map(function(g){ return {name:(g.name||'').trim(), org:(g.org||'').trim()}; });
+      return e.guests.map(function(g){ return {name:(g.name||'').trim(), org:(g.affiliation||g.org||'').trim()}; });
     }
     if(!e.guest) return [];
     return String(e.guest).split('、').map(function(s){
@@ -577,7 +577,7 @@
   }, {passive:true});
   $('totop').onclick = function(){ window.scrollTo({top:0,behavior:'smooth'}); };
 
-  bindCards($('nav'));   // 不能等 manifest——載入失敗時 chip 也要能點（#/obs 不依賴 manifest）
+  bindCards($('nav'));   // 不能等 manifest——載入失敗時 chip 也要能點（#/guests 不依賴 manifest）
 
   (EMB ? Promise.resolve(EMB.manifest)
        : fetch('data/index.json', {cache:'no-cache'}).then(function(r){ return r.json(); })
