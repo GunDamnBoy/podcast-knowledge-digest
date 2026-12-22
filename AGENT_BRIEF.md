@@ -3,7 +3,7 @@
 > 2026-08-20 這套系統接上了 `kb-core` 的共用底盤，**每一個數字的家搬走了**，
 > 但這份沒有跟著改，於是同一組門檻同時存在於兩個地方 ——
 > 例如篇幅層級（1,200–1,800／2,000–3,000／2,500–4,000／4,000–6,500）
-> 在本文第 3 節與 `kb-core/podcast/anchors.json` 的 `length_tiers` **逐字相同**，
+> 當時在本文第 3 節與 `kb-core/podcast/anchors.json` 的 `length_tiers` **逐字相同**（第 3 節那份已於 08-30 刪除），
 > 而**沒有任何機制在維持那個相同**。
 >
 > | 要找什麼 | 現在的權威 |
@@ -37,7 +37,7 @@
 
 ## 0. 這個系統在做什麼
 
-每天早上（含週末）自動偵測 `shows.json` 裡全部現役 Podcast 的新集數，取得**全文**，為每一集撰寫繁體中文完整摘譯（**字數依節目長度分層，見第 3 節**）＋3–5 個核心重點，同時交付兩種形式：
+每天早上（含週末）自動偵測 `shows.json` 裡全部現役 Podcast 的新集數，取得**全文**，為每一集撰寫繁體中文完整摘譯（**字數依節目長度分層，見 `anchors.json` 的 `length_tiers`**）＋3–5 個核心重點，同時交付兩種形式：
 
 1. **Word 報告**（.docx）— **由 `~/kb-core/tools/podcast_docx.py` 從已發布的當日 JSON 機械轉出**（內容以 JSON 為唯一來源，不由 LLM 重寫一遍）。**執行者是 launchd `com.kenny.kbdocx.podcast`（04:00／07:00／10:00／13:00），不是日報那一輪**——日報這一輪不做 Word（權威在 `kb-core/scripts/podcast/DIGEST-PROMPT.md` 第 8 步；2026-09-28 訂正，原寫「交付到對話中」）。**不要存進 repo 目錄**，該 repo 是 Public。
 2. **網站**（本 repo）— 每天新增一個 `data/YYYY-MM-DD.json`，供隨時閱讀與全文搜尋。
@@ -50,7 +50,7 @@
 | 01:00 | launchd `com.kenny.podfetch` | 抓音檔、Gemini 轉錄、寫出逐字稿 |
 | 03:00 | 雲端排程「Podcast daily 0300」（`CRON_TZ=Asia/Taipei 0 3 * * *`，實際約 03:10 觸發；2026-10-05 起，舊為桌面排程 `podcast-daily-300`） | 讀逐字稿、寫摘譯、發布 |
 
-**03:00 這個時段有一個必須知道的結構性取捨**：台北 03:00 ＝ 美東前一天 15:00，而主要節目集中在台北 04:00–06:30 落地（All-In 約 06:23）。所以**前一晚的美東晚間集數在今天這一版必定收不到，會出現在明天凌晨那一版**——All-In 約在發布後 21 小時進日報。**這是設計，不是故障，不要去追，也不必每天在回報中解釋。** 沒有任何集數會遺失：podfetch 視窗以 `last_run_utc` 為起點、日報又會去重，順延的集數下一版必定收得到。動機與完整代價見 `MAINTENANCE.md` 第 7 節。
+**03:00 這個時段有一個必須知道的結構性取捨**：台北 03:00 ＝ 美東前一天 15:00，而主要節目集中在台北 04:00–06:30 落地（All-In 約 06:23）。所以**前一晚的美東晚間集數在今天這一版必定收不到，會出現在明天凌晨那一版**——All-In 約在發布後 21 小時進日報。**這是設計，不是故障，不要去追，也不必每天在回報中解釋。** 順延的集數下一版收得到：podfetch 視窗以 `last_run_utc` 為起點、日報又會去重。會真的掉集數的情況見第 1 節末。動機與完整代價見 `MAINTENANCE.md` 第 7 節。
 
 **排程機制備忘**：雲端排程的 cron 帶 `CRON_TZ=Asia/Taipei`，直接寫 03:00，不要換算 UTC。每次執行都是全新工作階段、讀不到任何過往對話，因此任務 prompt 必須自包含。**現行做法不是「先完整讀過本檔」了**（2026-08-30 訂正，那句話從 08-21 降級起就過期了）：日常執行讀的是 `kb-core` 那四份規格，本檔**只在當日有 A 類節目時讀第 1 節**取官方稿入口，權威在 `kb-core/scripts/podcast/DIGEST-PROMPT.md` 第 0 步。**排程在雲端觸發，資料夾經 Mac 上的 Claude 桌面 App 連進工作階段**——App 沒開或 Mac 離線時資料夾連不上，那一輪會在第 0 步停下（2026-10-17 訂正：舊寫「只在桌面 App 開著時執行、錯過的下次啟動補跑」，那是桌面排程器時代的行為）。
 
@@ -58,7 +58,7 @@
 
 ## 1. 節目清單與全文來源
 
-**A. 官方逐字稿——永遠優於機器轉錄，這類節目每天都要去抓**（**唯一例外：片長超過 120 分鐘的集數直接用 podfetch 稿，見第 2 節退援順序第 1 層**）
+**A. 官方逐字稿——永遠優於機器轉錄，這類節目每天都要去抓**（**例外：片長超過 120 分鐘的集數直接用 podfetch 稿，見第 2 節退援順序第 1 層；下表標「排程輪次不走本列」的節目**）
 
 | 節目 | 取得方式 |
 |---|---|
@@ -84,12 +84,12 @@ All-In／**Prof G Markets**／Hard Fork／20VC／No Priors／Invest Like the Bes
 > **語速尚未校準**：沿用全域 200 字/分，累積幾集後再決定要不要在 `shows.json` 補 `wpm`。
 >
 > **Money Stuff: The Podcast（2026-08-16 加入，取代 Business Breakdowns）** 是 Bloomberg Opinion 的 Matt Levine 與 Katie Greifeld，**每週五一集**、約 30 分鐘，談市場結構、證券法、ETF 與金融怪事，是同題材裡影響力最高的來源之一。**偶爾會發 `Re-Run:` 開頭的重播**（08-14 那集是 3 月訪談 Boaz Weinstein 的重播），遇到要在 `published` 與 `source` 標明原始播出日，處理方式同 Unhedged 的重播規則。
+> **與 Odd Lots 同屬 Bloomberg**，題材偶有交集，交叉觀察比照 Compound 的處理。
 >
 > **Forward Guidance（2026-08-20 加入，取代 Sharp Tech）** 是 Blockworks 的總經節目，主持人 **Felix Jauvin**。**走 B 類**：集數頁（`blockworks.com/podcast/forwardguidance/<id>`）只有摘要與時間戳，**沒有逐字稿**，2026-08-20 實地確認過，不要浪費一次抓取去試。
 > **主持人換過人**，舊集數與網路上的資料可能仍寫前任；`shows.json` 的 `hosts` 以節目頁的 Behind the Brand 欄位為準。
 > **語速尚未校準**：沿用全域 200 字/分，累積幾集後再決定要不要在 `shows.json` 補 `wpm`。
 > **與 Macro Voices／Bloomberg／Unhedged 題材重疊**（利率、聯準會、債市），交叉觀察時注意不要在同一天重複同一件事。
-> **與 Odd Lots 同屬 Bloomberg**，題材偶有交集，交叉觀察比照 Compound 的處理。
 >
 > **In Good Company** 是挪威主權基金 CEO Nicolai Tangen 訪談各大企業 CEO，約 25 分鐘，節奏比其他節目快很多。
 >
@@ -133,7 +133,7 @@ https://itunes.apple.com/lookup?id=<AppleID>&media=podcast&entity=podcastEpisode
 
 - 保留 `config.json` 的 `show_priority` 排比較前面的那一個節目，完整摘譯。
 - 被略過的那一集**不另外寫一集**，改在保留那集的 `meta` 加一欄 `{"k":"同源推送","v":"同日亦推送於 {另一個節目名}"}`。**這一欄由主代理在第 4 步組檔時補上，不是子代理寫的**（2026-08-16 補指定執行者）——子代理讀不到本檔，任務卡的 `meta` 模板也只有「節目標題」「原始連結」兩欄；合併與否是第 1 步主代理的判斷，資訊只在它手上。**規則有了執行者才算數。**
-- `episodeCount`、`index.json` 的 `shows`、**以及交叉觀察的「當日 ≥3 集」門檻（第 3 節）**，一律按**去重後**的集數計算。
+- `episodeCount`、`index.json` 的 `shows`、**以及交叉觀察的「當日 ≥3 集」門檻（`anchors.per_episode.crosscut_min_episodes`）**，一律按**去重後**的集數計算。
 - 在回報中列出被合併的集數。
 - **走 iTunes 退援路徑時這一項做不了**（2026-08-16 補進本檔，原本只寫在排程 `SKILL.md`）——那天沒有 manifest，只有 iTunes 的 `trackName` 與 `trackTimeMillis`。**可以改用這兩個欄位比，但比不出來就算了、不要硬猜**，在回報中註明當天沒做同源檢查。（失敗方向的取捨同下：漏判只是重複，誤判會弄丟內容。）
 
@@ -155,7 +155,7 @@ https://itunes.apple.com/lookup?id=<AppleID>&media=podcast&entity=podcastEpisode
 
 **注意窗口接縫**：**iTunes 退援路徑**的 26 小時窗口以每天固定同一時刻執行為前提，某天沒跑或延後跑就會在兩次窗口之間留下空隙（主路徑沒有這個問題，它以 `last_run_utc` 為準）。**但這個空隙通常不會真的掉集數**，因為真正決定「有哪幾集」的是 podfetch，而 podfetch 的視窗以 `last_run_utc` 為起點（上限 168 小時）、下次執行會自動往回補（見第 2 節）。
 
-**會掉集數的有兩種情況：（一）podfetch 也一起漏跑，而且中斷超過 168 小時；（二）同一集每天都 FAILED，約 168 小時後滑出視窗**（上限 2026-12-22 由 72 改為 168）（2026-11-25 補第二種：10-27～11-10 latentspace 五集就是這樣遺失的，處置見 `kb-core/scripts/podcast/DIGEST-PROMPT.md` 第 1 之一步）。 此外走 iTunes 退援路徑時沒有 `last_run_utc` 兜底，26 小時窗口就是硬邊界——**這種時候才需要手動把窗口往前延伸到接上前一份檔案為止**。補跑時一律回頭確認前一份檔案的實際涵蓋範圍，別假設它蓋滿整個日曆日。
+**會掉集數的有三種情況：（一）podfetch 也一起漏跑，而且中斷超過 168 小時；（二）同一集每天都 FAILED，約 168 小時後滑出視窗；（三）那天沒出現在 iTunes 查詢結果裡，起點卻已推進**（第三種由每日漏集對帳報出來；上限 2026-12-22 由 72 改為 168）（2026-11-25 補第二種：10-27～11-10 latentspace 五集就是這樣遺失的，處置見 `kb-core/scripts/podcast/DIGEST-PROMPT.md` 第 1 之一步）。 此外走 iTunes 退援路徑時沒有 `last_run_utc` 兜底，26 小時窗口就是硬邊界——**這種時候才需要手動把窗口往前延伸到接上前一份檔案為止**。補跑時一律回頭確認前一份檔案的實際涵蓋範圍，別假設它蓋滿整個日曆日。
 
 ---
 
@@ -196,10 +196,10 @@ https://itunes.apple.com/lookup?id=<AppleID>&media=podcast&entity=podcastEpisode
 **podfetch 自己的四個設計（視窗算法、字數檢查、模型池、503 冷卻）已移到 `MAINTENANCE.md` 第 4C 節**——每日執行不執行 podfetch，只讀它的輸出。**動 `podfetch.py` 之前一定要先讀完那一節。** 這裡只留讀輸出時要懂的三件事：
 
 - **完整度 ＝ 實際字數 ÷ 以該節目語速基準估出的期望字數，正常 ≈ 1.0。** 低於 55% 會先自動重試該段，仍不足才標 `DEGRADED`。
-- **「超標」不會產生 warning。** 完整度 1.4 這種值本身不代表有問題：`status` 只看 `warnings`，而 warnings 只有三個來源——字數低於門檻、段級語速偏離**本集中位數**、跳針剔除。**所以回報第 3 項講 `DEGRADED` 的原因時，語速基準不是候選答案**（它只決定分母，不決定 status）；真正要分辨的是跳針、掉字、截斷這三種。
+- **「超標」不會產生 warning。** 完整度 1.4 這種值本身不代表有問題：`status` 只看 `warnings`，而 warnings 有五個來源——字數低於門檻、段級語速偏離**本集中位數**、跳針剔除、整段複製、輸出截斷。**所以回報第 3 項講 `DEGRADED` 的原因時，語速基準不是候選答案**（它只決定分母，不決定 status）；真正要分辨的是跳針、整段複製、掉字、截斷這四種。
 - **跳針**（同一 token 連續重複 20 次以上）在計字前就被剔除，剔除量記在 `warnings` 並標明集中在第幾段。**看到這則警告，跳針處的內容是缺的，不要當成有內容**——沒有這一步，完整度在這個失效態下會完全反向（08-08 實例：一行 28,122 個「I」讓完整度顯示成 3.36，實際只有 1.10）。
 
-**`config.json` 現行值**：`segment_seconds: 1200`、`max_chunk_mb: 48`、`min_request_interval_seconds: 10`、`avoid_preview_models: true`、`flash_slots: 3`／`lite_slots: 3`、`max_output_tokens: 32768`、`default_window_hours: 48`、`max_lookback_hours: 168`。
+**`config.json` 現行值**：`segment_seconds: 1200`、`max_chunk_mb: 48`、`min_request_interval_seconds: 10`、`avoid_preview_models: true`、`flash_slots: 3`／`lite_slots: 3`、`max_output_tokens: 32768`、`default_window_hours: 48`、`max_lookback_hours: 168`、`missed_audit_days: 14`。
 
 另有 `overload_cooldown_seconds: 300`（500／503 的冷卻秒數，語意見 `MAINTENANCE.md` 第 4C 節第 4 項）、`episode_budget_seconds: 3600`（單集牆鐘上限）、`run_budget_seconds: 6000`（整場執行上限）、`stale_feed_hours: 72`（0 集健全性對照門檻，見下）與 `prefer_lite: true`（模型池是否 Lite 優先）。**`prefer_lite` 與 `avoid_preview_models` 都是布林值，`healthcheck.py` 的數值比對抓不到**（2026-08-17 補上後者），改動時要自己確認 `config.json` 與本節一致。**連同下面兩個清單型設定，需要人工比對的一共四項。**
 
@@ -287,12 +287,10 @@ python3 ~/kb-core/scripts/podcast/healthcheck.py  # 一次跑完所有機械式�
 > **本節先前抄了一份完整的分層表與十幾條寫作規則，那些抄本已於 2026-08-30 刪除**
 > —— 同一條規則存在兩個地方，改到沒在跑的那一份不會有任何徵兆。
 
-**只有這兩條規則的家在本節，別處沒有**（2026-08-30 刪節時逐條 grep 清點出來的，
-所以刻意留在原地，不要順手也搬走）：
+**原本只住在本節的兩條規則，2026-12-22 都已搬到執行者讀得到的地方**，這裡只留指路：
 
-- **排序**：All-In 永遠在最前，其後依對總經／AI／資本市場的重要性排序。
-- **寫作紀律**：機器轉錄存在語音辨識誤差（人名、專有名詞），須依上下文校正，
-  不確定處採保守表述並標註。**數字一律不四捨五入、不概括。** 引述為中譯非逐字引文。
+- **排序**：照 `kb-core/scripts/podcast/config.json` 的 `show_priority`，見 `DIGEST-PROMPT.md` 第 4 步。
+- **寫作紀律**（辨識誤差校正、數字不四捨五入）：見 `kb-core/scripts/podcast/preamble.md` 第四之二節。
 
 ---
 
@@ -444,6 +442,7 @@ ep["chars"] = len("".join(p for s in ep.get("sections") or [] for p in s.get("pa
 
 ### 2026-12-22
 
+- **全檔與 kb-core 對齊一批**：第 0 節「沒有任何集數會遺失」、第 1 節 A 類例外、第 2 節 warnings 來源、第 3 節兩條規則搬家（排序→DIGEST、寫作紀律→preamble）、「與 Odd Lots 同屬 Bloomberg」由 Forward Guidance 段移回 Money Stuff 段。
 - **第 1 節視窗與去重四處、第 2 節 `config.json` 現行值與漏跑說明**：podfetch 視窗上限由 72 改為 168 小時（7 天），跨日去重往回看的天數隨之改為七天；來歷見 `MAINTENANCE.md` 第 12 節 12-22 列。12-18 那場條目已歸檔至 `MAINTENANCE.md` 第 11 節。
 
 > **維護規則（不要刪這段）**：本檔改動都要在本節加一筆。**排程（雲端「Podcast daily 0300」）2026-10-17 起是指標式 prompt，只叫執行者讀 `kb-core/scripts/podcast/DIGEST-PROMPT.md`，跟本檔沒有同步關係**（同日訂正：原文寫本檔與排程 SKILL.md「一組兩份」，與檔頭橫幅矛盾）。**事故經過寫進 `MAINTENANCE.md` 第 7 節，不要寫進這裡**——本節只記「改了什麼、為什麼改」。日期由新到舊。

@@ -1,11 +1,11 @@
 # MAINTENANCE — 節目知識庫・維護說明
 
 **這份文件是給「要修改這套系統」的人（或 Claude）看的，不是給執行每日產出的人看的。**
-每日產出請看 `AGENT_BRIEF.md`。
+每日產出請看 `kb-core/podcast/BRIEF.md` 與 `kb-core/scripts/podcast/DIGEST-PROMPT.md`。
 
 想改動任何東西時，最快的方式是開一個新對話輸入 `/podcast-maintain`，或直接說「讀 MAINTENANCE.md」。
 
-**分工原則（2026-08-03 確立）**：`AGENT_BRIEF.md` 只寫**現在的規格與判斷規則**，本檔負責**為什麼會變成這樣**——事故經過、誤判過程、被否決的選項。brief 是每日排程每天完整讀一次的東西，塞事故史會讓它越長越慢，而且執行者根本不需要知道當初誰誤判了什麼。歷史寫在這裡，brief 用一行指過來。
+**分工原則（2026-08-03 確立）**：`AGENT_BRIEF.md` 只寫**現在的規格與判斷規則**，本檔負責**為什麼會變成這樣**——事故經過、誤判過程、被否決的選項。規格檔是每日排程每天要讀的東西（2026-08-21 起是 kb-core 那幾份；`AGENT_BRIEF.md` 只在有 A 類節目時讀第 1 節），塞事故史會讓它越長越慢，而且執行者根本不需要知道當初誰誤判了什麼。歷史寫在這裡，brief 用一行指過來。
 
 ---
 
@@ -13,7 +13,7 @@
 
 | # | 檔案／位置 | 角色 | 誰會讀它 |
 |---|---|---|---|
-| 1 | `~/podcast-knowledge-digest/AGENT_BRIEF.md` | **完整規格**：各節目的全文來源與取得方式、podfetch 管線、內容規格、資料格式、發布流程。**現役節目名單本身不在裡面**——唯一的家是 `~/.podfetch/shows.json` | 每日排程在第 0 步完整讀過 |
+| 1 | `~/podcast-knowledge-digest/AGENT_BRIEF.md` | **完整規格**：各節目的全文來源與取得方式、podfetch 管線、內容規格、資料格式、發布流程。**現役節目名單本身不在裡面**——唯一的家是 `~/.podfetch/shows.json` | 當日有 A 類節目時讀第 1 節；其餘維護時讀 |
 | 2 | 雲端排程「Podcast daily 0300」的 prompt（2026-10-05 起；舊為桌面排程 `podcast-daily-300` 的 SKILL.md；**2026-10-17 起改為指標式，只叫執行者讀 `DIGEST-PROMPT.md`，不再是副本**） | **執行骨架**：流程順序與分支判斷，**正本是 `kb-core/scripts/podcast/DIGEST-PROMPT.md`**（2026-10-17 之前排程那份是整份複製的副本，之後改成指標）。<br>**2026-08-23 訂正**：本列原本寫舊 taskId，且「唯一例外是第 3 步的子代理任務卡（抄了 brief 第 3／4 節）」整句已過期——任務卡 08-22 起是獨立檔 `kb-core/scripts/podcast/preamble.md`，而數字的家是 `anchors.json` 不是 brief 第 3／4 節。 | 排程觸發時直接執行 |
 | 3 | `~/podcast-knowledge-digest/index.html` | 前端外殼：CSS、渲染邏輯、節目徽章 | 瀏覽器 |
 | 4 | `~/podcast-knowledge-digest/data/*.json` | 每日內容 | `index.html` |
@@ -131,7 +131,7 @@ brief 第 6 節只留每日執行需要的，完整版在這裡：
   > **2026-08-31 訂正**：本行原本寫「`~/.dashpush/auto-push.sh`……launchd `com.kenny.dashpush` 每 180 秒觸發」。dashpush 在 2026-08-20 重建時就退場了（殘骸在 `chart-of-the-day/tools/_to_delete/dashpush-auto-push.sh`）。
   > **第 2 節第 9 條（不要跑 git 指令）在 08-30 就訂正過同一個錯，而且當場把散佈情況數了一遍**：`MAIN.md` 08-21 改、`AGENT_BRIEF` 第 6 節 08-23 改、維護流程那一份留到 08-30，結論是「同一個錯誤在三份文件裡各活了不同長度，**因為每次都只修被指出來的那一處**」。
   > **而本行就是沒有被指出來的第四處，又多活了一天。** 這次的觸發點同樣不是有人來讀它，是 `healthcheck.py` 抄了同一個錯、在 publish 卡住那兩小時四十分叫人不要動作（見第 7 節 2026-08-31）。**所以修這類錯誤時要當場 `grep -rn` 全庫，不要只修被指到的那一處**——08-30 那條註記自己就寫出了病因，然後同一場維護沒有照它做。
-- **podfetch 排程**：launchd `com.kenny.podfetch` 每天 01:00；`~/.podfetch/fix-schedule.sh` 可把 plist 寫回 01:00（驗證／還原用，不是例行修復）。
+- **podfetch 排程**：launchd `com.kenny.podfetch` 每天 01:00；`~/kb-core/scripts/podcast/fix-schedule.sh` 可把 plist 寫回 01:00（驗證／還原用，不是例行修復）。
 - **電源設定**：見第 9 節（`pmset -c sleep 0` 主保障＋00:55 排定喚醒後備、AlDente 否決理由、FileVault 單點）。
 - **每日轉檔**：`~/kb-core/tools/podcast_docx.py`（**實際在跑的那一支**，依 `launchd/kbdocx-podcast.sh` 確認；`scripts/podcast/json2docx.py` 是 08-08 的舊腳本） 把 `data/YYYY-MM-DD.json` 轉成 Word（python-docx；沙箱用 `pip install python-docx --break-system-packages`）。**內容以 JSON 為唯一來源**，不要讓 LLM 重寫一遍。
 
@@ -148,7 +148,7 @@ brief 第 6 節只留每日執行需要的，完整版在這裡：
 >
 > **原本全域 165 太低，後果是幾乎每一集的完整度都顯示 1.2–1.3**——「超標」變成常態，這個數字因此不再有可讀性。**指標要讓「正常 ≈ 1.0」，偏離才有意義。** 校準後 15 檔節目全部落在 0.87–1.09。
 >
-> **但要分清楚它影響什麼（2026-08-09 訂正一個曾寫錯的因果）：** `wpm` 只決定 ① 完整度分母（使用者看到的那個倍數）、② 段級重試門檻（**上修 wpm 會讓門檻變嚴、更容易重試**）、③ `median_rate` 的後備值。**它不決定 `DEGRADED`。** status 只看 `warnings`，而 warnings 只有三個來源：字數低於 `MIN_RATIO`、段級語速偏離**本集中位數**（`REL_RATIO`／`HIGH_RATIO`，不看 wpm）、跳針剔除。**完整度 1.4 這種「超標」不會產生任何 warning。** 08-09 那兩集的 `DEGRADED` 來自段級相對檢查，與 wpm 無關。
+> **但要分清楚它影響什麼（2026-08-09 訂正一個曾寫錯的因果）：** `wpm` 只決定 ① 完整度分母（使用者看到的那個倍數）、② 段級重試門檻（**上修 wpm 會讓門檻變嚴、更容易重試**）、③ `median_rate` 的後備值。**它不決定 `DEGRADED`。** status 只看 `warnings`，而 warnings 有五個來源：字數低於 `MIN_RATIO`、段級語速偏離**本集中位數**（`REL_RATIO`／`HIGH_RATIO`，不看 wpm）、跳針剔除、整段複製、輸出被 token 上限截斷。**完整度 1.4 這種「超標」不會產生任何 warning。** 08-09 那兩集的 `DEGRADED` 來自段級相對檢查，與 wpm 無關。
 >
 > 新增節目時若語速明顯偏離 200，累積幾集後在 `shows.json` 補 `wpm`。
 
@@ -182,7 +182,7 @@ brief 第 6 節只留每日執行需要的，完整版在這裡：
 
 ## 5. 新增一檔節目的完整步驟
 
-> **移出一檔節目走同一張表，但第 4 步反過來：`index.html` 的三組 CSS 一律保留不刪**（2026-08-16 立）。歷史日檔仍然帶著舊 `showKey`，刪掉色碼那些集數就會掉回預設藍。`healthcheck.py` 的 showKey 檢查早就寫明「歷史檔案含已移除的節目是正常的」，只比對**最新一份**——所以留著不會製造 FAIL。目前有三組屬於這種狀態：`capitalallocators`、`bg2`、`breakdowns`。
+> **移出一檔節目走同一張表，但第 4 步反過來：`index.html` 的三組 CSS 一律保留不刪**（2026-08-16 立）。歷史日檔仍然帶著舊 `showKey`，刪掉色碼那些集數就會掉回預設藍。`healthcheck.py` 的 showKey 檢查早就寫明「歷史檔案含已移除的節目是正常的」，只比對**最新一份**——所以留著不會製造 FAIL。目前有哪幾組屬於這種狀態，以 `anchors.json` 的 `shows_lifecycle` 為準。
 > **另外第 6 步有可能「不需要動」**：一進一出時總數不變，SKILL.md 的 `description` 就不必改。**這種時候要在登記簿明寫「因總數不變而未動」**——不然事後看，「不必動」與「忘了動」長得一模一樣。
 
 1. `AGENT_BRIEF.md` 第 1 節：加進節目清單（A／B 類歸屬、官方逐字稿來源若有、排序位置）。**AppleID 只寫進下一步的 `shows.json`，不要抄進 brief**——2026-08-17 ② 刪掉了 brief 裡那份無機械把關的 AppleID 抄本，本步原本寫「含 AppleID」，照舊做會把它復活。
@@ -190,7 +190,7 @@ brief 第 6 節只留每日執行需要的，完整版在這裡：
 3. `~/.podfetch/config.json` 的 `show_priority`：插到適當位置（額度不足時先犧牲排在後面的）。
 4. `index.html`：補 `.ep.s-<key>::before`、`.b-<key>`、`html[data-theme="dark"] .b-<key>` 三處。**撞色要三處分別檢查**——08-10 只查了色條就宣稱查過，結果徽章文字色與現役的 `unhedged` 只差 12（RGB 距離），等於同一個顏色。實務門檻：**與最近鄰的 RGB 距離至少 25，低於 20 一定要換。**
 5. **`README.md` 兩處**：開頭的「偵測 N 檔節目」與「追蹤的節目」清單。**這一步 08-10 漏了**——數字改了、清單沒補，而 `healthcheck.py` 只比對 brief 與 `shows.json`，**看不到 README**。它是 Public repo 唯一會被外部讀者看到的檔案。
-6. 排程 SKILL.md：節目數變動一定會動到 `description`（「N 檔財經 Podcast」）；流程或排序規則有變才動 prompt 本體。
+6. 排程 prompt 是指標式，節目變動不必動它；流程或排序規則有變改 `DIGEST-PROMPT.md`。
 7. brief 第 8 節加變更紀錄，`MAINTENANCE.md` 第 12 節登記簿補一列。
 8. 跑 `healthcheck.py` 確認相關檢查都 PASS。**2026-08-20 起，第 1、2、4、5 步有機械把關**：`節目在文件裡`（第 1、5 步：現役節目的名稱在 brief 與 README 都要找得到）、`showKey CSS` 的「現役節目沒有色條」（第 4 步）、`shows.json 兩份`（`~/.podfetch` 與版控那份的對帳）。**仍然涵蓋不到的只剩撞色（第 4 步的第二半）與第 3、6、7 步。**
   > 這四項會補上，是因為這張清單**失敗過兩次而且是同一種**：08-10 加 TIP 漏了 README（第 12 節登記簿有紀錄），08-20 加 fwdguidance 漏了 brief 與 CSS。**清單沒有錯，錯的是「靠人記得走完清單」這件事本身。**
@@ -203,7 +203,7 @@ brief 第 6 節只留每日執行需要的，完整版在這裡：
 >
 > 當初留的退路仍然有效，記在這裡備用：**若時序保證連續失效**，就別再靠它，改成讓日報容忍 podfetch 尚未跑完（短暫等待後重讀，或改用前一天的 manifest 並在回報中標明）。
 
-- **🟡 有集數不留任何紀錄就漏掉（2026-12-22 查證，未處理）。** 拿 iTunes 對全庫 manifest，11-20～12-21 約 210 集漏 2 集：markethuddle 1000806224189（12-07 發布）、bloomberg 1000804404214（11-27 發布），兩集都沒進過任何 manifest。成因未確認，候選兩個：`discover()` 查詢失敗只記日誌就 `continue`、而 `last_run_utc` 照樣推進；或 Apple 上架晚於 `releaseDate`。要分辨得看 Mac 上 `~/.podfetch/podfetch.log` 那兩天的紀錄。
+- **🟡 有集數不留任何紀錄就漏掉（2026-12-22 查證；同日已加每日對帳，漏掉會出聲，但不會自動補收）。** 拿 iTunes 對全庫 manifest，11-20～12-21 約 210 集漏 2 集：markethuddle 1000806224189（12-07 發布）、bloomberg 1000804404214（11-27 發布），兩集都沒進過任何 manifest。成因未確認，候選兩個：`discover()` 查詢失敗只記日誌就 `continue`、而 `last_run_utc` 照樣推進；或 Apple 上架晚於 `releaseDate`。要分辨得看 Mac 上 `~/.podfetch/logs/` 那兩天的紀錄（12-22 沒看成）；之後的查詢失敗會寫進 manifest 的 `lookupFailed`。對帳的盲點：只看得到 iTunes 回的最近幾筆（預設 8、bloomberg 20）。
 - **🔴 反覆 FAILED 的集數會永久遺失，而「沒有集數會遺失」寫在四個地方（2026-11-25 查證）。** 10-27～11-10 的 latentspace 五集（trackId 1000798199855、1000799047817、1000799675179、1000799863974、1000800362839；片長 16–102 分）每天都回 `HTTP 400 INVALID_ARGUMENT`，各在 manifest 出現 2–3 天後滑出 72 小時視窗，**全庫日檔一集都沒有**，當時每一輪都照前例「FAILED 不收」，而沒有人數它連續失敗了幾天。11-10、11-11 的 latentspace 轉成 DEGRADED、11-12 起才是 OK，**成因沒查**（只有這一檔、跨片長都會，可能是音檔格式或取樣率那一層，`~/kb-core/scripts/podcast/podfetch.py` 第 441 行 `_SR` 附近）。
   已改：`anchors.schedule.structural_tradeoff` 與 `anchors.window.source` 改成「晚到的不會遺失、反覆 FAILED 的會」；DIGEST 新增第 1 之一步：FAILED 不收但逐集具名，**`releaseDate` 早於明天 podfetch 執行時刻 − 72 小時（12-22 起為 168）、或錯誤是 400 類**就在回報第一段升級（不數天數：1000799863974 只出現兩天就滑出）；`anchors.fallback_order` 第 1、4 層註記補上 FAILED 例外。
   同場也改了本 repo 的三處：`README.md` 第 9 行（原「沒有任何集數會掉」）、本檔第 4C 節「下次執行接續」那句、`AGENT_BRIEF.md` 第 2 節「真正會掉集數的只有一種情況」。
@@ -1684,6 +1684,7 @@ cp ~/.podfetch/snapshots/<時間戳>/podfetch.py ~/.podfetch/   # 還原
 | 12-12 | **排程輪次不走 Chrome／帳本規則四邊對齊／A 類入口新失效形態／補登記與清單**（四批，使用者於互動場指定；同日先跑完日報） | `DIGEST-PROMPT.md`（第 1 之二步退回原因表與瀏覽器規則、第 5 步「唯一防線」留例外口與 FRED 截斷）、`dispatch-common.md`（禁所有瀏覽器）、`anchors.json`（`fallback_order` 第 3 層、新增 `observations._unverifiable_exit`）、`BRIEF.md` 第八節一句、`checks/podcast.py`（`ledger_no_overdue` blind_to 文字）、`AGENT_BRIEF.md`（第 1 節 Latent Space／MacroVoices／Unhedged 三列、第 2 節 FT 特例與 YouTube 層、第 8 節）、`skills/maintain/podcast/SYNC-CHECKLIST.md`、本檔第 11、12 節 | Unhedged 的 Chrome 路徑在 12-10、12-12 因擴充讀頁權限提示無人核准而逾時；12-05 例外只在 DIGEST 一邊；Latent Space 12-06 起 robots_disallowed、MacroVoices 列表空表格不在文件裡；11-25／11-26／12-05 三場沒進速查表 | ⏳ 下一輪日報：Unhedged 不碰 Chrome、`source` 寫入口失效；latentspace／macrovoices 的 `source` 照入口失效寫；技能副本要重新安裝 `.skill` 才不會亮 `check_skill_copy` |
 | 12-18 | **驗證機制（觀察點帳本）退場／退場收尾／來賓單位顯示／A 類排程輪次直接退回／主持人名單**（使用者於互動場指定；同日先跑完日報；詳述見上方 `### 2026-12-18` 區塊） | `BRIEF.md` 第二、七、八節、`anchors.json`（移除 `observations` 與兩個 `per_episode` 鍵）、`checks/podcast.py`＋`checks.lock`（移除兩條 ledger 檢查）、`systems/podcast.py`、`DIGEST-PROMPT.md`（第 4、5 步、回報、第 1 之二步）、`healthcheck.py`、`index.html`（記分板移除、來賓單位讀 `affiliation`）、`README.md`、`AGENT_BRIEF.md`、`shows.json`（主持人名單） | 帳本到期常拿不到結算值，閘門反過來驅動「為放行而判」；使用者決定本站目的是吸收觀點不是對答案。A 類三檔官方稿在排程輪次結構性取不到 | ✅ 12-22 查核：12-19～12-22 四期日檔都沒有 `postscript`、`observations.json` 停在 12-18、12-19 與 12-22 的 latentspace 都直接退第二層 |
 | 12-22 | **下載標頭／視窗上限 72→168 小時／回報用繁中／12-22 日檔破例更正**（使用者於互動場指定；同日先跑完日報） | `podfetch.py`（新增 `DOWNLOAD_UA`，只用在 `download()`）、`config.json`、`anchors.json`（`window`）、`DIGEST-PROMPT.md`（第 1 之一步、第 2 步、回報）、`README.md`、`AGENT_BRIEF.md`、本檔第 4C、6 節、`data/2026-12-22.json` | markethuddle 1000808396213 連三天 `Remote end closed connection`，實測是對方擋掉過期的 Chrome UA；72 小時不夠人發現並修好。日檔更正歸屬錯誤：「泡沫破裂是最理智的結局」原文是「I heard you earlier on saying…」、說話者在引述對方，誤歸 Tooze；交叉觀察「共識是升息週期接近尾聲」Prof G 沒有這樣說；同段把 Ed Elson 自己的推論掛在 Mark Zandi 名下，一併改正。**日檔原則上仍不可改寫**，這次因涉及真人發言歸屬、由使用者核准 | ⏳ 待 12-23 那一輪驗：markethuddle 該集進 manifest 且不是 FAILED、沒有重收舊集 |
+| 12-22 ② | **漏集對帳／規格對齊一批**（使用者於互動場指定） | `podfetch.py`（`discover(audit=…)`）、`config.json`、`tools/podcast_verify.py`、`anchors.json`、`BRIEF.md`、`DIGEST-PROMPT.md`、`preamble.md`、`dispatch-common.md`、`checks/podcast.py`、`healthcheck.py`、`README.md`、`AGENT_BRIEF.md`、本檔、技能 `MODIFY.md`／`SYNC-CHECKLIST.md`；詳列見 `kb-core/podcast/CHANGELOG.md` | 約 210 集漏 2 集沒有紀錄；同步比對抓到 21 處不一致。**未改**：`sentinel.yml` 檔頭註解仍寫舊時刻（改 workflow 檔需要另外的推送權限，怕卡住發布） | ⏳ 待 12-23 那一輪驗：manifest 有 `missed`／`lookupFailed` 兩鍵、verify 印得出對帳結果 |
 
 > **`subagent_tokens_k ÷ transcript_kb` 這個判準立了兩天，08-18 第一次算得出來——而它一算出來就顯示自己有缺陷（2026-08-18）。**
 > | 日期 | 子代理 | 逐字稿 KB | `subagent_tokens_k` | 每 KB |
