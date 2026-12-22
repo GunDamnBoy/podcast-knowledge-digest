@@ -141,7 +141,7 @@ brief 第 6 節只留每日執行需要的，完整版在這裡：
 
 **為什麼移進來**：每日排程完整讀 brief 一次，而**執行者不執行 podfetch，只讀它的輸出**——視窗怎麼算、模型池怎麼排、503 怎麼冷卻，它一項都用不到。留在 brief 只是佔掉每天都要付的 context。**四條規則本身完全有效，動 `podfetch.py` 之前一定要先讀完這一節。** brief 第 2 節保留的是「品質指標怎麼讀」——那一段才是執行者每天要用的。
 
-1. **視窗以 `last_run_utc` 為準，不是固定 26 小時。** 從上次成功執行時間往前推 30 分鐘重疊開始抓，上限 72 小時。**不要改回固定窗口**——舊版在漏跑一天時會產生無法察覺的缺口。
+1. **視窗以 `last_run_utc` 為準，不是固定 26 小時。** 從上次成功執行時間往前推 30 分鐘重疊開始抓，上限 168 小時（2026-12-22 前是 72）。**不要改回固定窗口**——舊版在漏跑一天時會產生無法察覺的缺口。
 2. **字數檢查是防「安靜失效」的唯一機制。** Gemini 是 LLM 不是機械式辨識器，長音檔上可能改寫、壓縮或跳過整段而不報錯。腳本以該節目的語速基準估算期望值，低於 55% 就重試該段；仍不足則標 `DEGRADED` 並寫進 front matter 與 manifest。**不要拿掉。**
 
 > **語速基準是 per-show 的**（2026-08-09 校準）：全域預設 `WORDS_PER_MIN = 200`，個別節目可在 `shows.json` 用 `"wpm"` 覆寫（目前 7 檔有覆寫，如 In Good Company 160、ILTB 140、Odd Lots 185）。
@@ -203,6 +203,7 @@ brief 第 6 節只留每日執行需要的，完整版在這裡：
 >
 > 當初留的退路仍然有效，記在這裡備用：**若時序保證連續失效**，就別再靠它，改成讓日報容忍 podfetch 尚未跑完（短暫等待後重讀，或改用前一天的 manifest 並在回報中標明）。
 
+- **🟡 有集數不留任何紀錄就漏掉（2026-12-22 查證，未處理）。** 拿 iTunes 對全庫 manifest，11-20～12-21 約 210 集漏 2 集：markethuddle 1000806224189（12-07 發布）、bloomberg 1000804404214（11-27 發布），兩集都沒進過任何 manifest。成因未確認，候選兩個：`discover()` 查詢失敗只記日誌就 `continue`、而 `last_run_utc` 照樣推進；或 Apple 上架晚於 `releaseDate`。要分辨得看 Mac 上 `~/.podfetch/podfetch.log` 那兩天的紀錄。
 - **🔴 反覆 FAILED 的集數會永久遺失，而「沒有集數會遺失」寫在四個地方（2026-11-25 查證）。** 10-27～11-10 的 latentspace 五集（trackId 1000798199855、1000799047817、1000799675179、1000799863974、1000800362839；片長 16–102 分）每天都回 `HTTP 400 INVALID_ARGUMENT`，各在 manifest 出現 2–3 天後滑出 72 小時視窗，**全庫日檔一集都沒有**，當時每一輪都照前例「FAILED 不收」，而沒有人數它連續失敗了幾天。11-10、11-11 的 latentspace 轉成 DEGRADED、11-12 起才是 OK，**成因沒查**（只有這一檔、跨片長都會，可能是音檔格式或取樣率那一層，`~/kb-core/scripts/podcast/podfetch.py` 第 441 行 `_SR` 附近）。
   已改：`anchors.schedule.structural_tradeoff` 與 `anchors.window.source` 改成「晚到的不會遺失、反覆 FAILED 的會」；DIGEST 新增第 1 之一步：FAILED 不收但逐集具名，**`releaseDate` 早於明天 podfetch 執行時刻 − 72 小時、或錯誤是 400 類**就在回報第一段升級（不數天數：1000799863974 只出現兩天就滑出）；`anchors.fallback_order` 第 1、4 層註記補上 FAILED 例外。
   同場也改了本 repo 的三處：`README.md` 第 9 行（原「沒有任何集數會掉」）、本檔第 4C 節「下次執行接續」那句、`AGENT_BRIEF.md` 第 2 節「真正會掉集數的只有一種情況」。
@@ -1024,6 +1025,11 @@ pmset -g ps         # 應顯示 "AC Power"
 
 ## 11. 變更紀錄歸檔（自 `AGENT_BRIEF.md` 第 8 節移入）
 
+### 2026-12-18
+
+- **第 5 節目錄樹 `observations.json` 註解、第 4 節「日報只寫…」、第 5 節作廢橫幅兩處、第 5 節第 2 點、第 6 節資料夾清單、第 7 節 anchors 指路**：驗證機制退場，日報不再寫帳本，`data/observations.json` 凍結；來歷見 `MAINTENANCE.md` 第 12 節 12-18 列。
+- **第 1 節 MacroVoices 列**補 12-18 列表頁經 `WebFetch` 回登入頁的新失效形態；**A 類三檔（MacroVoices、Latent Space、Exchanges at Goldman Sachs）排程輪次改為不抓官方稿、直接退第二層**（比照 Unhedged），官方稿留待互動對話補。
+
 ### 2026-12-12
 
 - **第 1 節 Unhedged 列、第 2 節 FT 特例與 YouTube 層、第 6 節兩條 Chrome 備忘**：排程輪次不走 Chrome（擴充讀頁會跳出要人按的權限提示，12-10、12-12 都逾時），只在互動對話補跑。
@@ -1676,7 +1682,8 @@ cp ~/.podfetch/snapshots/<時間戳>/podfetch.py ~/.podfetch/   # 還原
 | 11-26 | **（12-12 補登，原場沒有留列）`exit 0` 之後查 Pages 部署** | `DIGEST-PROMPT.md` 第 7 之一步、「回報」必答項 | 11-26 回執 `exit 0` 但 `deploy-pages` 失敗，網站停在前一天、回報卻寫已發布 | ✅ 12-12 實跑：run 48856426430 success、線上 `days[0]`＝12-12 |
 | 12-05 | **（12-12 補登，原場沒有留列）帳本「錯過時窗」例外（使用者於互動對話核准）** | `DIGEST-PROMPT.md` 第 5 步一段 | obs-2026-08-26-1 逾期超過寬限期，條件（三）永遠補不回來，12-03～12-05 擋住發布兩天 | ⚠️ 只改了 DIGEST 一邊，12-12 才補齊 anchors／BRIEF／checks（見下一列）；12-08 已有兩條依此改判 |
 | 12-12 | **排程輪次不走 Chrome／帳本規則四邊對齊／A 類入口新失效形態／補登記與清單**（四批，使用者於互動場指定；同日先跑完日報） | `DIGEST-PROMPT.md`（第 1 之二步退回原因表與瀏覽器規則、第 5 步「唯一防線」留例外口與 FRED 截斷）、`dispatch-common.md`（禁所有瀏覽器）、`anchors.json`（`fallback_order` 第 3 層、新增 `observations._unverifiable_exit`）、`BRIEF.md` 第八節一句、`checks/podcast.py`（`ledger_no_overdue` blind_to 文字）、`AGENT_BRIEF.md`（第 1 節 Latent Space／MacroVoices／Unhedged 三列、第 2 節 FT 特例與 YouTube 層、第 8 節）、`skills/maintain/podcast/SYNC-CHECKLIST.md`、本檔第 11、12 節 | Unhedged 的 Chrome 路徑在 12-10、12-12 因擴充讀頁權限提示無人核准而逾時；12-05 例外只在 DIGEST 一邊；Latent Space 12-06 起 robots_disallowed、MacroVoices 列表空表格不在文件裡；11-25／11-26／12-05 三場沒進速查表 | ⏳ 下一輪日報：Unhedged 不碰 Chrome、`source` 寫入口失效；latentspace／macrovoices 的 `source` 照入口失效寫；技能副本要重新安裝 `.skill` 才不會亮 `check_skill_copy` |
-| 12-18 | **驗證機制（觀察點帳本）退場／退場收尾／來賓單位顯示／A 類排程輪次直接退回／主持人名單**（使用者於互動場指定；同日先跑完日報；詳述見上方 `### 2026-12-18` 區塊） | `BRIEF.md` 第二、七、八節、`anchors.json`（移除 `observations` 與兩個 `per_episode` 鍵）、`checks/podcast.py`＋`checks.lock`（移除兩條 ledger 檢查）、`systems/podcast.py`、`DIGEST-PROMPT.md`（第 4、5 步、回報、第 1 之二步）、`healthcheck.py`、`index.html`（記分板移除、來賓單位讀 `affiliation`）、`README.md`、`AGENT_BRIEF.md`、`shows.json`（主持人名單） | 帳本到期常拿不到結算值，閘門反過來驅動「為放行而判」；使用者決定本站目的是吸收觀點不是對答案。A 類三檔官方稿在排程輪次結構性取不到 | ⏳ 待 12-19 那一輪驗：日檔無 `postscript`、不碰帳本、A 類三檔不去抓；網站要等推上 origin |
+| 12-18 | **驗證機制（觀察點帳本）退場／退場收尾／來賓單位顯示／A 類排程輪次直接退回／主持人名單**（使用者於互動場指定；同日先跑完日報；詳述見上方 `### 2026-12-18` 區塊） | `BRIEF.md` 第二、七、八節、`anchors.json`（移除 `observations` 與兩個 `per_episode` 鍵）、`checks/podcast.py`＋`checks.lock`（移除兩條 ledger 檢查）、`systems/podcast.py`、`DIGEST-PROMPT.md`（第 4、5 步、回報、第 1 之二步）、`healthcheck.py`、`index.html`（記分板移除、來賓單位讀 `affiliation`）、`README.md`、`AGENT_BRIEF.md`、`shows.json`（主持人名單） | 帳本到期常拿不到結算值，閘門反過來驅動「為放行而判」；使用者決定本站目的是吸收觀點不是對答案。A 類三檔官方稿在排程輪次結構性取不到 | ✅ 12-22 查核：12-19～12-22 四期日檔都沒有 `postscript`、`observations.json` 停在 12-18、12-19 與 12-22 的 latentspace 都直接退第二層 |
+| 12-22 | **下載標頭／視窗上限 72→168 小時／回報用繁中／12-22 日檔破例更正**（使用者於互動場指定；同日先跑完日報） | `podfetch.py`（新增 `DOWNLOAD_UA`，只用在 `download()`）、`config.json`、`anchors.json`（`window`）、`DIGEST-PROMPT.md`（第 1 之一步、第 2 步、回報）、`README.md`、`AGENT_BRIEF.md`、本檔第 4C、6 節、`data/2026-12-22.json` | markethuddle 1000808396213 連三天 `Remote end closed connection`，實測是對方擋掉過期的 Chrome UA；72 小時內沒人來得及發現。日檔更正兩處：「泡沫破裂是最理智的結局」原文是「I heard you earlier on saying…」、說話者在引述對方，誤歸 Tooze；交叉觀察「共識是升息週期接近尾聲」Prof G 沒有這樣說。**日檔原則上仍不可改寫**，這次因涉及真人發言歸屬、由使用者核准 | ⏳ 待 12-23 那一輪驗：markethuddle 該集進 manifest 且不是 FAILED、沒有重收舊集 |
 
 > **`subagent_tokens_k ÷ transcript_kb` 這個判準立了兩天，08-18 第一次算得出來——而它一算出來就顯示自己有缺陷（2026-08-18）。**
 > | 日期 | 子代理 | 逐字稿 KB | `subagent_tokens_k` | 每 KB |

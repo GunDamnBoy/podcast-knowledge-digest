@@ -123,11 +123,11 @@ https://itunes.apple.com/lookup?id=<AppleID>&media=podcast&entity=podcastEpisode
 
 ### 時間窗口與去重
 
-**每天**（含週末）抓新發布的集數。**視窗以 `last_run_utc` 為準**（設計理由見 `MAINTENANCE.md` 第 4C 節第 1 項），往前重疊 30 分鐘、上限 72 小時；**正常情況下大約是 24–26 小時，但那是結果不是設定**。重疊的代價是**相鄰兩天會重複命中同一集**。
+**每天**（含週末）抓新發布的集數。**視窗以 `last_run_utc` 為準**（設計理由見 `MAINTENANCE.md` 第 4C 節第 1 項），往前重疊 30 分鐘、上限 168 小時（7 天）；**正常情況下大約是 24–26 小時，但那是結果不是設定**。重疊的代價是**相鄰兩天會重複命中同一集**。
 
 **所以產檔前必須去重，而且是兩種去重：**
 
-**① 跨日去重**：讀 `data/` 裡**最近幾份**日檔（視窗上限 72 小時，所以至少往回看三天；0 集日不產檔，不一定是昨天），比對 **`url`（含 `?i=<trackId>`）**，已收錄過的一律略過。**不要比日檔的 `title`**——那是子代理擬的中譯，同一集兩天會生出兩個標題。（2026-09-28 訂正：原寫「日期最大的那一份、比對 `url` 與 `title`」，與 `DIGEST-PROMPT.md` 第 2 步不一致。）**podfetch 主路徑與 iTunes 退援路徑都要做這件事。**
+**① 跨日去重**：讀 `data/` 裡**最近幾份**日檔（視窗上限 168 小時，所以至少往回看七天；0 集日不產檔，不一定是昨天），比對 **`url`（含 `?i=<trackId>`）**，已收錄過的一律略過。**不要比日檔的 `title`**——那是子代理擬的中譯，同一集兩天會生出兩個標題。（2026-09-28 訂正：原寫「日期最大的那一份、比對 `url` 與 `title`」，與 `DIGEST-PROMPT.md` 第 2 步不一致。）**podfetch 主路徑與 iTunes 退援路徑都要做這件事。**
 
 **② 同日同源去重（2026-08-10 新增）**：同一支音檔會被**同一天內的不同節目**推送。比對**當天 manifest 的原文 `title` 與 `durationMs`**——兩者都相同就是同一支，**只留一集**：
 
@@ -153,9 +153,9 @@ https://itunes.apple.com/lookup?id=<AppleID>&media=podcast&entity=podcastEpisode
 
 **檔名慣例**：`data/YYYY-MM-DD.json` 的日期是**執行當天**（台北），內容是該時點往前、`last_run_utc` 之後發布的集數（正常 24–26 小時，與第 1 節「時間窗口與去重」同一組數字）。**窗口的兩端都由 podfetch（01:00）決定，不是日報（03:00）**：起點是上次 `last_run_utc` 往前 30 分鐘、終點是 podfetch 本次的執行時刻。所以 `2026-08-14.json` 實際涵蓋的是 `2026-08-12T16:30Z → 2026-08-13T17:00Z`，換算台北是 **8/13 00:30 至 8/14 01:00、24.5 小時**——不是「8/13 01:00 至 8/14 03:00」。實際值一律看 manifest 的 `windowStartUtc`／`windowEndUtc`，補跑歷史某天時沿用同一慣例。
 
-**注意窗口接縫**：**iTunes 退援路徑**的 26 小時窗口以每天固定同一時刻執行為前提，某天沒跑或延後跑就會在兩次窗口之間留下空隙（主路徑沒有這個問題，它以 `last_run_utc` 為準）。**但這個空隙通常不會真的掉集數**，因為真正決定「有哪幾集」的是 podfetch，而 podfetch 的視窗以 `last_run_utc` 為起點（上限 72 小時）、下次執行會自動往回補（見第 2 節）。
+**注意窗口接縫**：**iTunes 退援路徑**的 26 小時窗口以每天固定同一時刻執行為前提，某天沒跑或延後跑就會在兩次窗口之間留下空隙（主路徑沒有這個問題，它以 `last_run_utc` 為準）。**但這個空隙通常不會真的掉集數**，因為真正決定「有哪幾集」的是 podfetch，而 podfetch 的視窗以 `last_run_utc` 為起點（上限 168 小時）、下次執行會自動往回補（見第 2 節）。
 
-**會掉集數的有兩種情況：（一）podfetch 也一起漏跑，而且中斷超過 72 小時；（二）同一集每天都 FAILED，約 72 小時後滑出視窗**（2026-11-25 補第二種：10-27～11-10 latentspace 五集就是這樣遺失的，處置見 `kb-core/scripts/podcast/DIGEST-PROMPT.md` 第 1 之一步）。 此外走 iTunes 退援路徑時沒有 `last_run_utc` 兜底，26 小時窗口就是硬邊界——**這種時候才需要手動把窗口往前延伸到接上前一份檔案為止**。補跑時一律回頭確認前一份檔案的實際涵蓋範圍，別假設它蓋滿整個日曆日。
+**會掉集數的有兩種情況：（一）podfetch 也一起漏跑，而且中斷超過 168 小時；（二）同一集每天都 FAILED，約 168 小時後滑出視窗**（上限 2026-12-22 由 72 改為 168）（2026-11-25 補第二種：10-27～11-10 latentspace 五集就是這樣遺失的，處置見 `kb-core/scripts/podcast/DIGEST-PROMPT.md` 第 1 之一步）。 此外走 iTunes 退援路徑時沒有 `last_run_utc` 兜底，26 小時窗口就是硬邊界——**這種時候才需要手動把窗口往前延伸到接上前一份檔案為止**。補跑時一律回頭確認前一份檔案的實際涵蓋範圍，別假設它蓋滿整個日曆日。
 
 ---
 
@@ -199,7 +199,7 @@ https://itunes.apple.com/lookup?id=<AppleID>&media=podcast&entity=podcastEpisode
 - **「超標」不會產生 warning。** 完整度 1.4 這種值本身不代表有問題：`status` 只看 `warnings`，而 warnings 只有三個來源——字數低於門檻、段級語速偏離**本集中位數**、跳針剔除。**所以回報第 3 項講 `DEGRADED` 的原因時，語速基準不是候選答案**（它只決定分母，不決定 status）；真正要分辨的是跳針、掉字、截斷這三種。
 - **跳針**（同一 token 連續重複 20 次以上）在計字前就被剔除，剔除量記在 `warnings` 並標明集中在第幾段。**看到這則警告，跳針處的內容是缺的，不要當成有內容**——沒有這一步，完整度在這個失效態下會完全反向（08-08 實例：一行 28,122 個「I」讓完整度顯示成 3.36，實際只有 1.10）。
 
-**`config.json` 現行值**：`segment_seconds: 1200`、`max_chunk_mb: 48`、`min_request_interval_seconds: 10`、`avoid_preview_models: true`、`flash_slots: 3`／`lite_slots: 3`、`max_output_tokens: 32768`、`default_window_hours: 48`、`max_lookback_hours: 72`。
+**`config.json` 現行值**：`segment_seconds: 1200`、`max_chunk_mb: 48`、`min_request_interval_seconds: 10`、`avoid_preview_models: true`、`flash_slots: 3`／`lite_slots: 3`、`max_output_tokens: 32768`、`default_window_hours: 48`、`max_lookback_hours: 168`。
 
 另有 `overload_cooldown_seconds: 300`（500／503 的冷卻秒數，語意見 `MAINTENANCE.md` 第 4C 節第 4 項）、`episode_budget_seconds: 3600`（單集牆鐘上限）、`run_budget_seconds: 6000`（整場執行上限）、`stale_feed_hours: 72`（0 集健全性對照門檻，見下）與 `prefer_lite: true`（模型池是否 Lite 優先）。**`prefer_lite` 與 `avoid_preview_models` 都是布林值，`healthcheck.py` 的數值比對抓不到**（2026-08-17 補上後者），改動時要自己確認 `config.json` 與本節一致。**連同下面兩個清單型設定，需要人工比對的一共四項。**
 
@@ -255,7 +255,7 @@ python3 ~/kb-core/scripts/podcast/healthcheck.py  # 一次跑完所有機械式�
 
 **三項都要看，不要查到一項就收手。** 兩類成因（設定值錯、機器睡著）會產生一模一樣的症狀，而且**先查到的那一項若已經被人改過，很容易把「修改後的狀態」誤讀成「修改前的證據」**。若 plist 正確而時間戳仍偏晚，才往喚醒方向查；環境設定全貌見 `MAINTENANCE.md` 第 9 節。
 
-漏跑一天不會造成缺口：podfetch 視窗以 `last_run_utc` 為起點（上限 72 小時），下次執行會自動補回。
+漏跑一天不會造成缺口：podfetch 視窗以 `last_run_utc` 為起點（上限 168 小時），下次執行會自動補回。
 
 ### 退援順序
 
@@ -442,10 +442,9 @@ ep["chars"] = len("".join(p for s in ep.get("sections") or [] for p in s.get("pa
 
 ## 8. 變更紀錄（CHANGELOG）
 
-### 2026-12-18
+### 2026-12-22
 
-- **第 5 節目錄樹 `observations.json` 註解、第 4 節「日報只寫…」、第 5 節作廢橫幅兩處、第 5 節第 2 點、第 6 節資料夾清單、第 7 節 anchors 指路**：驗證機制退場，日報不再寫帳本，`data/observations.json` 凍結；來歷見 `MAINTENANCE.md` 第 12 節 12-18 列。
-- **第 1 節 MacroVoices 列**補 12-18 列表頁經 `WebFetch` 回登入頁的新失效形態；**A 類三檔（MacroVoices、Latent Space、Exchanges at Goldman Sachs）排程輪次改為不抓官方稿、直接退第二層**（比照 Unhedged），官方稿留待互動對話補。
+- **第 1 節視窗與去重三處、第 2 節 `config.json` 現行值、第 6 節漏跑說明**：podfetch 視窗上限由 72 改為 168 小時（7 天），跨日去重往回看的天數隨之改為七天；來歷見 `MAINTENANCE.md` 第 12 節 12-22 列。12-18 那場條目已歸檔至 `MAINTENANCE.md` 第 11 節。
 
 > **維護規則（不要刪這段）**：本檔改動都要在本節加一筆。**排程（雲端「Podcast daily 0300」）2026-10-17 起是指標式 prompt，只叫執行者讀 `kb-core/scripts/podcast/DIGEST-PROMPT.md`，跟本檔沒有同步關係**（同日訂正：原文寫本檔與排程 SKILL.md「一組兩份」，與檔頭橫幅矛盾）。**事故經過寫進 `MAINTENANCE.md` 第 7 節，不要寫進這裡**——本節只記「改了什麼、為什麼改」。日期由新到舊。
 > 2026-08-09 發現這條規則在 08-08 隨紀錄被搬進 MAINTENANCE 第 7 節後，**brief 本體整整一天沒有任何一句要求雙邊同步**——而 08-04 的 SKILL.md 整份覆寫事故正是這類漏抄造成的。**歸檔時要分辨哪些是紀錄、哪些是規則；規則不跟著走。**
