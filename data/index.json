@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-23T19:08:35+00:00",
- "updatedLabel": "12/24 03:08",
+ "updated": "2026-12-24T19:09:25+00:00",
+ "updatedLabel": "12/25 03:09",
  "days": [
+  {
+   "date": "2026-12-25",
+   "label": "2026年12月25日（週五）",
+   "short": "12/25 週五",
+   "episodeCount": 6,
+   "shows": [
+    "All-In Podcast",
+    "MacroVoices",
+    "Bloomberg Surveillance",
+    "Odd Lots",
+    "We Study Billionaires (TIP)",
+    "Masters in Business"
+   ],
+   "file": "data/2026-12-25.json"
+  },
   {
    "date": "2026-12-24",
    "label": "2026年12月24日（週四）",
@@ -2135,5 +2150,5 @@
    ]
   }
  ],
- "count": 146
+ "count": 147
 }
