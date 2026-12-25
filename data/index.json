@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T19:09:25+00:00",
- "updatedLabel": "12/25 03:09",
+ "updated": "2026-12-25T19:08:18+00:00",
+ "updatedLabel": "12/26 03:08",
  "days": [
+  {
+   "date": "2026-12-26",
+   "label": "2026年12月26日（週六）",
+   "short": "12/26 週六",
+   "episodeCount": 5,
+   "shows": [
+    "Unhedged (FT)",
+    "Odd Lots",
+    "Latent Space",
+    "In Good Company",
+    "Masters in Business"
+   ],
+   "file": "data/2026-12-26.json"
+  },
   {
    "date": "2026-12-25",
    "label": "2026年12月25日（週五）",
@@ -2150,5 +2164,5 @@
    ]
   }
  ],
- "count": 147
+ "count": 148
 }
