@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-27",
+ "label": "2026年12月27日（週日）",
+ "generatedAt": "2026-12-26T19:06:08.059963Z",
+ "crossCut": null,
+ "episodes": [
+  {
+   "id": "hardfork-1",
+   "trackId": "1000809451874",
+   "showKey": "hardfork",
+   "show": "Hard Fork",
+   "title": "Hard Fork｜《You Can See Everything》劇透解析：Billy Evans 的驗血新創，與 Holmes 從未認的錯（重播）",
+   "meta": [
+    {
+     "k": "節目標題",
+     "v": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]"
+    },
+    {
+     "k": "原始連結",
+     "v": "https://podcasts.apple.com/us/podcast/id1528594034?i=1000809451874"
+    }
+   ],
+   "published": "2026年10月23日｜片長 49 分鐘",
+   "minutes": 49.3,
+   "sourceLayer": 2,
+   "hosts": "Max Read",
+   "guest": "《紐約時報》財經記者 Rob Copeland、科技記者 Erin Griffith，以及揭發 Theranos 案的記者、《Bad Blood》作者 John Carreyrou",
+   "source": "本集為 2026 年 10 月 23 日的重播（原題 What’s the Deal With Billy Evans? A Spoiler-Filled Guide to ‘You Can See Everything’），片頭另有新錄說明。依 podfetch 機器逐字稿撰寫，本節目無官方稿；未採用的可疑區間：第 1 段 [15:47]–[16:36] 的重複與脫漏句、第 2 段標為 [29:03] 那一行關於私家偵探的末句。",
+   "url": "https://podcasts.apple.com/us/podcast/id1528594034?i=1000809451874",
+   "chars": 3678,
+   "summary": "Theranos 騙局被揭發十年後，Elizabeth Holmes 的伴侶 Billy Evans 又拿著一台外觀相似的驗血機器去募資，還讓紀錄片團隊跟拍。這一集的張力在於，同一套故事能不能再賣一次：Erin Griffith 認為詐欺定罪可能是創投的底線，除非有特赦；Rob Copeland 則提醒，華爾街很愛證明記者錯了。John Carreyrou 隨後逐一拆解片中替 Holmes 開脫的說法。他承認她創業時並非存心行騙，也同情她的處境，但堅持她清楚自己在說謊，而且至今沒有認錯。",
+   "guests": [
+    {
+     "name": "Rob Copeland",
+     "affiliation": "The New York Times"
+    },
+    {
+     "name": "Erin Griffith",
+     "affiliation": "The New York Times"
+    },
+    {
+     "name": "John Carreyrou",
+     "affiliation": "《Bad Blood》作者、前《華爾街日報》記者"
+    }
+   ],
+   "topics": [
+    "創投與私募",
+    "科技產業"
+   ],
+   "quality": {
+    "completeness": 0.93,
+    "status": "OK",
+    "speakerNote": "講者標籤不穩定：第 1 段 Speaker 1 混有 Max Read、Rob Copeland、Erin Griffith 的發言（如 [07:56]–[08:53]、[12:13]–[13:03]、[16:40]–[17:25]）；第 2 段訪談 Carreyrou 時問答標籤多次對調（如 [32:17]–[32:48]、[35:07]–[36:43]）；第 3 段自 [40:17] 起沒有講者標記。已依內容判定，並以 10 月首播稿核對；[06:50] 的反駁與 [08:11] 起的創投慣例等不易確認處不具名。shows.json 候選中的 Kevin Roose、Casey Newton 未出現在本集。專有名詞校正：Reed→Read、Brier→Breyer、Schultz→Shultz、Davola→Davila、Hemanthus／Humanthea→Haemanthus。",
+    "timestampNote": "[12:28] 後出現 [01:37]、[01:40]；[30:37] 後出現 [29:03]–[29:36]，再接 [30:41]，[30:55] 後跳 [32:00]，分鐘數疑有誤，已依語意排序。第 3 段後半的 [07:59]–[09:02] 為段內相對時間（約 47:59–49:02），未溢出片長。[15:47]、[16:27]、[16:36] 三處重複同一句 FTX 2.0，且 [15:47] 與 [16:00] 之間脫漏了卡車公司與創辦人的名稱，內文因此不具名。[29:03] 行末稱 Theranos 雇私家偵探跟蹤 Tyler，10 月首播稿同一處卻是另一段內容，疑為轉錄錯誤，未採用。片尾製作名單之後沒有自編內容。"
+   },
+   "takeaways": [
+    {
+     "title": "創投圈的沉默會讓壞消息傳不出來",
+     "body": "投資人看過案子不投，通常不會公開說明，怕被貼上對創辦人不友善的標籤；節目指出，這正是當年 Theranos 的疑慮沒有浮上檯面的原因。對投資人來說，沒聽到負面意見不代表沒有人發現問題。做盡職調查時，應主動去問那些看過卻放棄的專業投資人。"
+    },
+    {
+     "title": "要驗證的是產品現在能做什麼",
+     "body": "Holmes 對外宣稱一滴血可做數百項檢驗，Edison 實際只能做 12 種，結果還全數作廢；上線 Walgreens 後還得改裝西門子機器來跑樣本。投資人評估深度科技公司時，應要求看到自家技術在實際條件下的獨立驗證，並分清楚「已經能做」與「將來可能做到」。"
+    },
+    {
+     "title": "控制權集中加上知名股東，不等於有人把關",
+     "body": "Holmes 身兼執行長與董事長，握有約九成投票權；最大單一投資人 Murdoch 投入 1.25 億美元，董事會也有 George Shultz 這樣的名人。吹哨者向內部反映時仍然碰壁。投資人應把投票權結構、董事的專業背景和內部通報管道當成風險指標，不要拿名人背書代替治理。"
+    },
+    {
+     "title": "爭議創辦人的募資，特赦可能是分水嶺",
+     "body": "Griffith 觀察到創投願意押注有爭議的創辦人，但很少投給詐欺定罪者；她認為特赦會讓創投更容易向 LP 交代。這是來賓的推測，不是已發生的交易。對基金出資人的含義是，要留意經理人投的是生意，還是一種對媒體與輿論的表態。"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "片頭：為什麼重播這一集",
+     "paragraphs": [
+      "主持人 Max Read 在新錄的片頭說，節目本週休息，所以重播年度討論度最高的題材之一：以 Theranos 創辦人 Elizabeth Holmes 為主角的紀錄片《You Can See Everything》。內容分兩段，先與《紐約時報》記者 Rob Copeland、Erin Griffith 談 Holmes 的伴侶 Billy Evans，再請當年揭發 Theranos 的 John Carreyrou 回答聽眾提問。全集有劇透。"
+     ]
+    },
+    {
+     "heading": "一家不肯明說的「Theranos 2.0」",
+     "paragraphs": [
+      "Read 認為，這部三小時的電影搶走戲份的既不是 Holmes，也不是導演 Nathan Fielder，而是 Evans。Copeland 去年 5 月寫過 Evans 的驗血新創。他說最初聽到線報時以為自己被騙，後來得知有人真的被 Evans 開口要錢，才開始打電話查證。他原以為會吃閉門羹，結果對方非常迷人，還反問：「哪一家新創？」",
+      "公司名為 Haemanthus（逐字稿拼作 Hemanthus），取自俗稱「血百合」的花，從寵物驗血切入：去獸醫院驗一次血可能要 500 美元，它聲稱每項檢測只要 1 美元。Read 推測先做寵物是因為監管門檻較低。Copeland 手上有一份 Evans 提供、日期為 2024 年 10 月的美國農業部（USDA）往來文件，Evans 說這證明公司獲准這樣做；Copeland 打去農業部，得到的回答是文件並不是那個意思。",
+      "Copeland 採訪時的印象是 Holmes 與公司無關：募資會議不提她，簡報裡沒有她的名字，但產品照片和 Theranos 的機器像得可疑。電影裡兩人卻大方展示她的參與。他本來以為自己挖到科技史上最大的獨家，後來才知道 Evans 早已讓人跟拍了兩年。報導刊出前，Evans 一再拖延，邀他去看實驗室，又承認實驗室還沒開始運作。電影有 2023 年兩人在聖地牙哥致電潛在投資人的畫面，Copeland 對此存疑，因為公司到 2024 年前後才真正起步，2023 年並沒有在募資，那些可能只是隨意的通話。Griffith 補充，公司有一項專利，上面沒有 Holmes 的名字。"
+     ]
+    },
+    {
+     "heading": "300 萬美元，以及願意具名說不的創投",
+     "paragraphs": [
+      "這家公司募到約 300 萬美元，Copeland 認為遠不足以做驗血公司。節目裡也有人反駁，Theranos 最早的支票大概也很小。Copeland 沒能訪到任何投資人，只從紀錄中找到一位，是在奧斯汀市中心開西班牙小菜餐廳的老闆，Evans 稱他是朋友。被問到這算不算真公司，Copeland 說，就確實募到錢而言算，就產品能做任何事而言不算。",
+      "Evans 找過的對象卻是頂級投資人，包括 Facebook 早期投資人 Jim Breyer 和 Michael Dell。談話中指出，矽谷有條不成文規矩：投資人看過案子不投，私下或許會告訴朋友，但不會對媒體公開說，怕顯得對創辦人不友善。當年 Theranos 沒通過某些投資人的嗅覺測試，他們就是因此沒有出聲。這次 Breyer 願意具名說看過、覺得不行、所以放棄，非常罕見。另一個解讀是，沒有人覺得需要維護和 Evans 的未來關係。"
+     ]
+    },
+    {
+     "heading": "這段關係是真的嗎",
+     "paragraphs": [
+      "Griffith 覺得兩人的關係很像 Holmes 與前男友 Sunny Balwani，因為他們等於把同一家公司再開一次。她重讀 Evans 在量刑前寫給法院的八頁求情信，發現他當時就在鋪陳電影延續的說法：Holmes 與常人不同、不擅溝通，「沒有能力推銷任何東西」，只是信念深到令人著迷。",
+      "Copeland 沒有完全買單。他注意到 Evans 會主動回答沒人問的問題，例如被問到認識 Holmes 時是否在和別人交往，馬上自陳同時和三個人約會，像是只受過一天公關訓練的二線主管。Griffith 則說，自己也許是被帶著走的傻瓜，但這段感情可能是全片最真實的部分。"
+     ]
+    },
+    {
+     "heading": "矽谷還會再給她錢嗎",
+     "paragraphs": [
+      "Griffith 說，近幾年大型創投流行一種近乎挑釁的投資，把大支票開給被抵制或捲入爭議的人，許多出自 Andreessen Horowitz。她舉的例子是因不當性行為指控離開 Google 的 Andy Rubin，以及為住宅公司 Flow 拿到逾 3 億美元的 Adam Neumann。這類投資是在表態：不管媒體怎麼說，我們都挺創辦人。",
+      "但她查了一輪，很少看到創投把錢投給真正被判詐欺罪的人。有位創辦人的公司曾發布卡車自動行駛的影片，其實車子是沿坡滑下；他獲川普特赦後替新公司募資，Griffith 不確定他是否真的募到大筆資金。Fyre Fest 的 Billy McFarland 也不順利。她判斷，定罪可能就是創投的底線。",
+      "Copeland 不完全同意，認為外界低估了華爾街多愛證明記者和評論者錯了，電影掀起的譏諷反而會激起反彈，他已聽到有人替 Holmes 說話。Griffith 認為關鍵在特赦：有了特赦，創投才容易向自己的出資人（LP）交代。Read 同意，並指出 Evans 在片中逐漸變成持槍、替 Charlie Kirk 辯護的保守派，外界也有人想把 Holmes 塑造成川普陣營或科技右派的人物。",
+      "電影還揭露，Holmes 服刑期間愈來愈好鬥、愈來愈保守的 Twitter 帳號由 Evans 操作，他的說法介於替她轉發原話與代她發文之間。三人玩起猜作者遊戲，大致認為網路味重的出自 Evans，幸運餅乾式的勵志句像 Holmes，但最後一則就沒有共識。"
+     ]
+    },
+    {
+     "heading": "Carreyrou：她不可能不知情",
+     "paragraphs": [
+      "Carreyrou 說，電影爆紅後的關注度超過他 2015、2016 年在《華爾街日報》報導時，也超過 2018 年新書宣傳與後來的審判；出版社剛為《Bad Blood》加印 1 萬本。電影後半的懸念，是 Holmes 知不知道 Evans 與 A24 的原始協議會讓兩人從片中獲利。他的結論是，她不可能不知道。",
+      "最無可辯駁的詐欺證據是什麼？他說，Holmes 在 2014、2015 年明確告訴媒體和投資人，新裝置只靠指尖一滴血就能做數百項檢驗。實際上名為 Edison 的機器只能做 12 種，而且錯誤多到所有結果都得作廢。他還引述吹哨者 Tyler Shultz 的說法：片中她拆箱展示的並非 Edison，而是下一代的 miniLab。那台機器從未完成，也沒有用在病人身上。",
+      "「會不會全是 Sunny 的錯？」Carreyrou 說絕無可能。政府調出的數千則簡訊顯示，兩人以情侶檔的方式共同經營公司。他甚至認為 Holmes 責任更重，因為她是執行長兼董事長，握有約九成投票權，也主導了掩蓋行動。"
+     ]
+    },
+    {
+     "heading": "掩蓋行動的代價",
+     "paragraphs": [
+      "Carreyrou 的第一位主要消息來源是前實驗室主任 Adam Rosendorff，對方在首次談話就提到 Tyler Shultz，也就是董事 George Shultz 的孫子。Tyler 先向 Holmes 反映問題，被推給 Balwani 和律師；再告訴祖父，祖父不相信。離職後他仍活在訴訟威脅下，父母幾乎被律師費拖垮，整個夏天枕頭下放著刀睡覺。Holmes 也想從上面壓下報導。約 2015 年 9 月，距刊出不到一個月，她到紐約 News Corp 大樓找 Rupert Murdoch，要求封殺，地點就在 Carreyrou 的編輯室樓上三層。Murdoch 是 Theranos 最大的單一投資人，投入 1.25 億美元，Carreyrou 當時並不知情。"
+     ]
+    },
+    {
+     "heading": "不是一開始就想騙，但 2013 年秋天越線",
+     "paragraphs": [
+      "片中 Fielder 給 Holmes 看 Abbott and Costello 的經典段子〈Who's on First〉，她說好笑，卻答不出一壘手叫什麼。Carreyrou 認為她在裝傻：Fielder 前面才提出她可能以不同方式理解世界，她便順勢強化這個有利說法。他的依據是多年觀察，包括她連續三天接受證管會（SEC）詢問、出庭作證，以及首篇報導刊出約十天後在科技會議上公然說謊。",
+      "他也保留一層細節：Holmes 大二從史丹佛輟學時並沒有打算行騙，她真心想追隨 Steve Jobs，之後才開始抄捷徑、說謊，並發現自己能脫身。他把全面詐欺的起點定在 2013 年秋天，當時檢驗服務在尚未準備好的情況下進駐 Walgreens。Theranos 改裝西門子機器來跑指尖血，先把樣本稀釋一次，機器又稀釋一次，因此可能影響準確度，而且用的根本不是自家技術。",
+      "被問到是否同情 Holmes，他說有。11 年 3 個月的刑期很重，或許與罪行不成比例；她聽律師說明獄中生活而落淚的那一幕，他認為是真的。至於 Evans，他既是被利用的對象，也是投機者：愛她、相信她無辜，同時也看到替自己事業和電影獲利的機會。",
+      "為什麼還要談她？Carreyrou 說，是 Holmes 在入獄前 34 天邀攝影團隊進家門，想改寫故事、博取同情，結果電影並沒有讓兩人好看。他最後提到法官 Davila（逐字稿拼作 Davola）量刑時的提問：詐欺的病理，是否就在於無法或拒絕承擔責任。Holmes 有很多機會認錯，對病人、員工、醫師和投資人表示歉意，卻一次也沒有。他當場抄下這段話，後來寫進書的後記。"
+     ]
+    }
+   ],
+   "quotes": [
+    {
+     "text": "說它不是真公司，是因為它沒有一個能做任何事的產品。",
+     "by": "Rob Copeland",
+     "original": "It's not a real company in the sense that it has a product that does anything."
+    },
+    {
+     "text": "而我看完之後認為，她不可能不知道。",
+     "by": "John Carreyrou",
+     "original": "And I came away thinking that there's no way she didn't know."
+    },
+    {
+     "text": "其中的細微差別在於，我不認為她大二從史丹佛輟學時，就計畫好要去騙全世界。",
+     "by": "John Carreyrou",
+     "original": "The nuance is I don't think she dropped out of Stanford as a sophomore with uh a plan to go and con the world."
+    },
+    {
+     "text": "說到底，你用的根本不是自己的技術。",
+     "by": "John Carreyrou",
+     "original": "And the bottom line is you're not using your own technology."
+    },
+    {
+     "text": "是她自己做的。這一波討論就是她促成的。",
+     "by": "John Carreyrou",
+     "original": "She did this. She's the one who made this moment happen."
+    }
+   ]
+  }
+ ]
+}
