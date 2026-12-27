@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-26T19:06:39+00:00",
- "updatedLabel": "12/27 03:06",
+ "updated": "2026-12-27T19:07:12+00:00",
+ "updatedLabel": "12/28 03:07",
  "days": [
+  {
+   "date": "2026-12-28",
+   "label": "2026年12月28日（週一）",
+   "short": "12/28 週一",
+   "episodeCount": 2,
+   "shows": [
+    "Latent Space",
+    "We Study Billionaires (TIP)"
+   ],
+   "file": "data/2026-12-28.json"
+  },
   {
    "date": "2026-12-27",
    "label": "2026年12月27日（週日）",
@@ -2174,5 +2185,5 @@
    ]
   }
  ],
- "count": 149
+ "count": 150
 }
