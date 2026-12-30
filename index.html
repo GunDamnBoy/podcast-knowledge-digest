@@ -11,7 +11,7 @@
 <title>節目知識庫 · Podcast Knowledge Digest</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎧</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Schibsted+Grotesk:wght@500;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&family=Noto+Serif+TC:wght@900&family=Bodoni+Moda:opsz,wght@6..96,500&display=swap" rel="stylesheet">
 <style>
   /* KB 設計系統 v1（2026-12-01，比照「三庫合一晨報」；本站站色 紫 #9b7cf0）
      VOICE: 晨間交班單，結論先行，一句一件事
@@ -225,9 +225,14 @@
   @media(min-width:700px){ .wrap{padding:0 24px} }
   @media(prefers-reduced-motion:no-preference){ .prog{transition:width .1s} }
 </style>
+<link rel="stylesheet" href="stage.css?v=1"><link rel="stylesheet" href="skin.css?v=1"><meta name="theme-color" content="#120735">
 </head>
 <body>
-<header>
+<!-- 2026-12-30 改版：首屏「聲音的光柱」。stage.css、stage.js 是共用鏡頭，scene.js 是造型，skin.css 是下半頁外觀 -->
+<section class="s-stage" aria-label="今天的節目"><div class="s-view k-hero" id="sview"><canvas role="img" aria-label="一圈圈光柱。一圈是一集節目，一根光柱是一句摘譯，愈高代表句子愈長。"></canvas></div>
+<div class="s-steps" id="steps"><div class="s-step" data-k="hero"><div class="s-top"><span class="s-mark">Podcast 摘譯</span><nav id="nav"></nav></div>
+<h2 class="s-h1" id="h1"><span>讀取中</span></h2><div class="s-ld"><p><span id="lead"></span><small id="date"></small></p><div class="s-big"><b class="s-n" id="big">—</b><span id="bigt">字摘譯</span></div></div></div></div></section>
+<header id="full">
   <div class="wrap hd">
     <button class="backbtn" id="back" style="display:none" type="button">‹ 返回</button>
     <div class="brand" id="brand">
@@ -543,6 +548,7 @@
     if(p.length===1 && p[0]==='obs'){ location.replace('#/'); return; }  // 記分板 2026-12-18 隨驗證機制退場
     var special = p.length===1 && p[0]==='guests';
     var isRead = p.length>=2 || special;
+    document.documentElement.classList.toggle('reading', isRead);   // 讀單集時收起首屏
     $('listview').style.display = isRead?'none':'block';
     if(isRead) $('hero').style.display = 'none';
     $('readview').style.display = isRead?'block':'none';
@@ -554,7 +560,7 @@
     else {
       S.day = p[0] || (S.manifest.days[0] && S.manifest.days[0].date);
       renderList();
-      window.scrollTo(0,0);
+      if(p[0]) $('full').scrollIntoView(); else window.scrollTo(0,0);   // 選了日期就留在節目區
     }
   }
   $('back').onclick = function(){
@@ -590,5 +596,8 @@
   });
 })();
 </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="stage.js?v=1"></script>
+<script src="scene.js?v=1"></script>
 </body>
 </html>
