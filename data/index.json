@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29T19:07:34+00:00",
- "updatedLabel": "12/30 03:07",
+ "updated": "2026-12-30T19:08:21+00:00",
+ "updatedLabel": "12/31 03:08",
  "days": [
+  {
+   "date": "2026-12-31",
+   "label": "2026年12月31日（週四）",
+   "short": "12/31 週四",
+   "episodeCount": 6,
+   "shows": [
+    "The Market Huddle",
+    "Bloomberg Surveillance",
+    "Unhedged (FT)",
+    "Latent Space",
+    "In Good Company"
+   ],
+   "file": "data/2026-12-31.json"
+  },
   {
    "date": "2026-12-30",
    "label": "2026年12月30日（週三）",
@@ -2209,5 +2223,5 @@
    ]
   }
  ],
- "count": 152
+ "count": 153
 }
