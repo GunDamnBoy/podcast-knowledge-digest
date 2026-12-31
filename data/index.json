@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T19:08:21+00:00",
- "updatedLabel": "12/31 03:08",
+ "updated": "2026-12-31T19:08:40+00:00",
+ "updatedLabel": "1/1 03:08",
  "days": [
+  {
+   "date": "2027-01-01",
+   "label": "2027年1月1日（週五）",
+   "short": "1/1 週五",
+   "episodeCount": 6,
+   "shows": [
+    "All-In Podcast",
+    "MacroVoices",
+    "Bloomberg Surveillance",
+    "Odd Lots",
+    "Latent Space"
+   ],
+   "file": "data/2027-01-01.json"
+  },
   {
    "date": "2026-12-31",
    "label": "2026年12月31日（週四）",
@@ -2223,5 +2237,5 @@
    ]
   }
  ],
- "count": 153
+ "count": 154
 }
