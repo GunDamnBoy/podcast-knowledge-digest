@@ -1,4 +1,4 @@
-# 節目知識庫 · Podcast Knowledge Digest
+# 弦外 Overtone｜財經節目日報（原名：節目知識庫）
 
 把每天沒時間聽完的頂級財經 Podcast，變成可以在手機上讀完的完整中文摘譯。
 
