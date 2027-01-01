@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-31T19:08:40+00:00",
- "updatedLabel": "1/1 03:08",
+ "updated": "2027-01-01T19:08:26+00:00",
+ "updatedLabel": "1/2 03:08",
  "days": [
+  {
+   "date": "2027-01-02",
+   "label": "2027年1月2日（週六）",
+   "short": "1/2 週六",
+   "episodeCount": 9,
+   "shows": [
+    "Bloomberg Surveillance",
+    "Unhedged (FT)",
+    "The Compound and Friends",
+    "Odd Lots",
+    "Money Stuff: The Podcast",
+    "Latent Space",
+    "In Good Company",
+    "Masters in Business",
+    "Hard Fork"
+   ],
+   "file": "data/2027-01-02.json"
+  },
   {
    "date": "2027-01-01",
    "label": "2027年1月1日（週五）",
@@ -2237,5 +2255,5 @@
    ]
   }
  ],
- "count": 154
+ "count": 155
 }
