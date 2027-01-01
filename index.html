@@ -217,7 +217,7 @@
   .hint{font-size:14px;color:var(--txt3);padding:2px 0 12px}
   mark{background:#e8e0ff;color:inherit;padding:0 2px}
   html[data-theme="dark"] mark{background:#4a3a8a;color:#fff}
-  footer{border-top:1.5px solid var(--line);margin-top:34px;padding:18px 0 40px;font-size:13px;color:var(--txt3);line-height:1.85}
+  footer{border-top:1.5px solid var(--line);margin-top:34px;padding:18px 0 96px;font-size:13px;color:var(--txt3);line-height:1.85}
   .totop{position:fixed;right:14px;bottom:calc(18px + env(safe-area-inset-bottom));width:46px;height:46px;
     border:1.5px solid var(--txt);background:var(--site);color:#0b0b0b;font-size:18px;font-weight:800;
     cursor:pointer;display:none;place-items:center;z-index:70}
@@ -225,7 +225,7 @@
   @media(min-width:700px){ .wrap{padding:0 24px} }
   @media(prefers-reduced-motion:no-preference){ .prog{transition:width .1s} }
 </style>
-<link rel="stylesheet" href="stage.css?v=2"><link rel="stylesheet" href="skin.css?v=1"><meta name="theme-color" content="#120735">
+<link rel="stylesheet" href="stage.css?v=2"><link rel="stylesheet" href="skin.css?v=2"><meta name="theme-color" content="#120735">
 </head>
 <body>
 <!-- 2026-12-30 改版：首屏「聲音的光柱」。stage.css、stage.js 是共用鏡頭，scene.js 是造型，skin.css 是下半頁外觀 -->
@@ -255,7 +255,7 @@
       <div class="search"><span class="ic" aria-hidden="true">⌕</span>
         <input id="q" type="search" placeholder="搜尋節目、來賓、關鍵字…" autocomplete="off" aria-label="搜尋"></div>
     </div>
-    <div class="filters" id="nav" style="margin-bottom:2px">
+    <div class="filters" id="gnav" style="margin-bottom:2px">
       <button class="fchip" data-go="#/guests" type="button">來賓索引</button>
     </div>
     <div class="days" id="days"></div>
@@ -364,8 +364,13 @@
       '<div class="sm clamp">'+hl(e.summary,q)+'</div>'+
       '<div class="ft"><span>重點 '+(e.takeaways||[]).length+' 項</span>'+
       '<span>摘譯 '+(e.chars||0).toLocaleString()+' 字</span>'+
-      ((e.guest||'') ? '<span>來賓 '+esc(e.guest.split('、')[0].split('（')[0])+'</span>' : '')+
+      ((e.guest||'') ? '<span>來賓 '+esc(guestShort(e))+'</span>' : '')+
       '</div></article>';
+  }
+  /* 卡片上只放第一位來賓；不只一位時寫人數，不從名單中間切斷 */
+  function guestShort(e){
+    var first = e.guest.replace(/^[^：]{0,12}：/,'').split(/[、；]/)[0].split('（')[0], n = (e.guests||[]).length;
+    return first + (n > 1 ? ' 等 '+n+' 位' : '');
   }
   function bindCards(root){
     Array.prototype.forEach.call(root.querySelectorAll('[data-go]'), function(el){
@@ -384,9 +389,9 @@
     if(cc && cc.intro) h += '<p class="intro">'+md(cc.intro)+'</p>';
     if(pts.length){
       h += '<div class="lines">'+pts.map(function(p, i){
-        var m = String(p.title||'').match(/^(共識|對撞|分歧|背離|呼應)[：:]\s*(.*)$/);
+        var m = String(p.title||'').match(/^(共識|收斂|對照|對撞|分歧|背離|呼應)[：:]\s*(.*)$/);
         var kind = m ? m[1] : '', title = m ? m[2] : (p.title||'');
-        var cls = kind==='共識'||kind==='呼應' ? 'agree' : 'clash';
+        var cls = kind==='共識'||kind==='收斂'||kind==='呼應' ? 'agree' : 'clash';
         return '<div class="ln" id="ln-'+i+'"><button type="button" aria-expanded="false" data-ln="'+i+'">'+
           (kind ? '<span class="k '+cls+'">'+esc(kind)+'</span>' : '<span class="k">'+(i+1)+'</span>')+
           '<span class="t">'+esc(title)+'</span><span class="tg" aria-hidden="true">＋</span></button>'+
@@ -467,9 +472,9 @@
       if(e.hosts){ mrows += '<div class="r"><div class="k">主持人</div><div class="v">'+md(e.hosts)+'</div></div>'; }
       if(e.guest){ mrows += '<div class="r"><div class="k">來賓</div><div class="v">'+esc(e.guest)+'</div></div>'; }
       if(e.quality){
-        var ql = (e.quality.completeness!=null ? '完整度 '+esc(e.quality.completeness) : '');
-        if(e.quality.status && e.quality.status!=='OK') ql += '（'+esc(e.quality.status)+'）';
-        if(e.quality.speakerNote) ql += (ql?'　':'')+'⚠ '+md(e.quality.speakerNote);
+        var cp = +e.quality.completeness, ql = cp>0 && cp<=1 ? '逐字稿完整度 '+Math.round(cp*100)+'%' : '';   // 大於 1 是語速估計造成的，不是真的超過 100%，不顯示
+        if(e.quality.status && e.quality.status!=='OK') ql += (ql?'，':'')+'機器轉錄，人名與數字可能有誤';
+        if(e.quality.speakerNote) ql += (ql?'　':'')+'<details style="margin-top:6px"><summary style="cursor:pointer">看講者辨識與轉錄備註</summary>'+md(String(e.quality.speakerNote).replace(/。{2,}/g,'。'))+'</details>';
         if(ql) mrows += '<div class="r"><div class="k">轉錄品質</div><div class="v">'+ql+'</div></div>';
       }
       if(e.summary){ h += '<h3 class="sh">一句話總結</h3><div class="sumbox">'+esc(e.summary)+'</div>'; }
@@ -583,7 +588,7 @@
   }, {passive:true});
   $('totop').onclick = function(){ window.scrollTo({top:0,behavior:'smooth'}); };
 
-  bindCards($('nav'));   // 不能等 manifest——載入失敗時 chip 也要能點（#/guests 不依賴 manifest）
+  bindCards($('gnav'));   // 不能等 manifest——載入失敗時 chip 也要能點（#/guests 不依賴 manifest）
 
   (EMB ? Promise.resolve(EMB.manifest)
        : fetch('data/index.json', {cache:'no-cache'}).then(function(r){ return r.json(); })
@@ -598,6 +603,6 @@
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="stage.js?v=2"></script>
-<script src="scene.js?v=2"></script>
+<script src="scene.js?v=3"></script>
 </body>
 </html>
